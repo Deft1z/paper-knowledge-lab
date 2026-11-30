@@ -1,0 +1,9 @@
+# Local development and deployment output
+.DS_Store
+*.log
+*.tar
+*.tgz
+node_modules/
+.sites/
+.env
+.env.*
