@@ -33,6 +33,11 @@
           <h2>论文目录</h2>
           <p id="library-count" class="subtle"></p>
         </div>
+        <div class="folder-control">
+          <button class="secondary-button" id="connect-folder" type="button">连接本地论文文件夹</button>
+          <input id="folder-input" type="file" accept="application/pdf,.pdf" webkitdirectory directory multiple hidden />
+          <p id="folder-status">选择“参考论文”文件夹后，可在本站直接阅读其中的 PDF。文件只在本机打开，不会上传。</p>
+        </div>
         <label class="search-wrap">
           <span class="sr-only">搜索论文</span>
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.7"></circle><path d="m16 16 5 5"></path></svg>

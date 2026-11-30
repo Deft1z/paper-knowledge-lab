@@ -33,6 +33,18 @@ const state = {
 
 let noteSaveTimer;
 let toastTimer;
+let localPdfFiles = new Map();
+let localPdfUrls = new Map();
+const pathKey = (path) => String(path || "").replaceAll("\\", "/").normalize("NFC").toLocaleLowerCase();
+
+function pdfUrlFor(paper) {
+  const path = pathKey(paper.sourcePath);
+  if (path && localPdfFiles.has(path)) {
+    if (!localPdfUrls.has(path)) localPdfUrls.set(path, URL.createObjectURL(localPdfFiles.get(path)));
+    return localPdfUrls.get(path);
+  }
+  return paper.pdfUrl || "";
+}
 
 function saveNotebook() {
   try {
@@ -82,7 +94,7 @@ function filteredPapers() {
   const query = state.search.trim().toLocaleLowerCase();
   return state.papers.filter((paper) => {
     const matchesTags = [...state.filterTags].every((tag) => paperTags(paper).includes(tag));
-    const haystack = [paper.titleOriginal, paper.titleTranslated, paper.venue, ...(paper.authors || []), ...paperTags(paper)].join(" ").toLocaleLowerCase();
+    const haystack = [paper.titleOriginal, paper.titleTranslated, paper.venue, paper.sourcePath, ...(paper.authors || []), ...paperTags(paper)].join(" ").toLocaleLowerCase();
     return matchesTags && (!query || haystack.includes(query));
   });
 }
@@ -107,13 +119,13 @@ function renderHero(paper) {
     <header class="paper-hero">
       <div class="paper-kind"><span class="kind-pill">${escapeHtml(paper.type || "论文")}</span>${paper.level ? `<span class="level-pill">${escapeHtml(paper.level)}</span>` : ""}<span class="paper-year">${escapeHtml(paper.year)}</span></div>
       <h1>${escapeHtml(paper.titleOriginal)}</h1>
-      <p class="translated-title"><span>${/[\u3400-\u9fff]/.test(paper.titleOriginal || "") ? "英文标题：" : "中文译名："}</span>${escapeHtml(paper.titleTranslated)}</p>
-      <div class="metadata"><span><b>来源：</b>${escapeHtml(paper.venue || "—")}</span><span><b>作者：</b>${escapeHtml((paper.authors || []).join("、"))}</span></div>
+      <p class="translated-title"><span>${/[\u3400-\u9fff]/.test(paper.titleOriginal || "") ? "英文标题：" : "中文译名："}</span>${escapeHtml(paper.titleTranslated || "待翻译、待校对")}</p>
+      <div class="metadata"><span><b>来源：</b>${escapeHtml(paper.venue || "待核对")}</span><span><b>作者：</b>${escapeHtml((paper.authors || []).join("、") || "待核对")}</span></div>
       <div class="hero-actions">
         <button class="primary-button" type="button" data-view="read">查看逐段讲解</button>
         <button class="secondary-button" type="button" data-view="pdf">阅读原文PDF</button>
         <button class="secondary-button" type="button" data-open-notes="paper">论文笔记</button>
-        <a class="secondary-button" href="${escapeHtml(paper.paperUrl || paper.pdfUrl)}" target="_blank" rel="noopener noreferrer">打开来源页</a>
+        ${paper.paperUrl ? `<a class="secondary-button" href="${escapeHtml(paper.paperUrl)}" target="_blank" rel="noopener noreferrer">打开来源页</a>` : ""}
       </div>
       <div class="summary-card"><h2>这篇论文讲什么</h2><p>${escapeHtml(paper.summary || "简介整理中。")}</p></div>
       <div class="paper-tags">${tags.map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join("")}<button type="button" class="tag-add" id="add-tag">＋ 添加标签</button></div>
@@ -137,12 +149,14 @@ function renderReader(paper) {
   const sections = paper.sections || [];
   const paragraphTotal = sections.reduce((count, section) => count + (section.paragraphs || []).length, 0);
   if (state.view === "pdf") {
-    const url = paper.pdfUrl || paper.paperUrl;
+    const url = pdfUrlFor(paper);
+    if (!url) return `<div class="empty-section"><strong>原文 PDF 尚未连接</strong><p>点击左侧“连接本地论文文件夹”，选择本项目的“参考论文”目录，即可在这里阅读该文件。${paper.paperUrl ? `也可通过论文来源页查找原文。` : "在线原文入口仍待核对。"}</p></div>`;
     return `<div class="pdf-panel"><div class="pdf-panel-head"><div><strong>论文原文</strong><p>如果预览未显示，请使用“打开原文”在新窗口阅读。</p></div><a class="small-button" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">打开原文</a></div><iframe class="pdf-frame" src="${escapeHtml(url)}#toolbar=1" title="${escapeHtml(paper.titleOriginal)} 原文PDF" loading="lazy"></iframe></div>`;
   }
   if (state.view === "notes") return `<div class="paper-notes-page"><h2>论文笔记</h2><p>按段落添加批注和评论；右侧面板会保存整篇论文的研究笔记。</p><button class="primary-button" type="button" data-open-notes="paper">打开笔记面板</button></div>`;
+  if (!sections.length) return `<div class="empty-section"><strong>这篇论文已纳入目录，逐段译文与讲解待整理。</strong><p>你可以先阅读原文 PDF，给整篇论文添加笔记、评论和标签。标题、作者和出处中标为“待核对”的信息尚未人工确认。</p></div>`;
   return `<div class="reader-grid"><nav class="section-nav" aria-label="章节导航"><h2>章节导航</h2>${sections.map((section) => `<a href="#${escapeHtml(section.id)}">${escapeHtml(displaySectionTitle(section))}</a>`).join("")}</nav>
-    <div class="section-stream">${sections.map((section) => `<section class="section-block" id="${escapeHtml(section.id)}"><div class="section-title-wrap"><p class="eyebrow">SECTION</p><h2>${escapeHtml(displaySectionTitle(section))}</h2><p class="section-english">${escapeHtml(secondarySectionTitle(section))}</p></div><p class="section-overview">${escapeHtml(section.overview || "")}</p>${(section.paragraphs || []).length ? section.paragraphs.map((paragraph, index) => renderParagraph(paragraph, section, index)).join("") : `<div class="empty-section">本章已提供导读。请通过上方“阅读原文PDF”查看学校发布的完整内容，并使用论文笔记记录想法。</div>`}</section>`).join("")}</div></div>
+    <div class="section-stream">${sections.map((section) => `<section class="section-block" id="${escapeHtml(section.id)}"><div class="section-title-wrap"><p class="eyebrow">SECTION</p><h2>${escapeHtml(displaySectionTitle(section))}</h2><p class="section-english">${escapeHtml(secondarySectionTitle(section))}</p></div><p class="section-overview">${escapeHtml(section.overview || "")}</p>${(section.paragraphs || []).length ? section.paragraphs.map((paragraph, index) => renderParagraph(paragraph, section, index)).join("") : `<div class="empty-section">本章已提供导读；逐段译文待整理。请通过上方“阅读原文PDF”查看完整内容，并使用论文笔记记录想法。</div>`}</section>`).join("")}</div></div>
     ${paper.licenseUrl ? `<p class="source-note">原文署名与许可：${escapeHtml((paper.authors || []).join("、"))}，${escapeHtml(paper.venue)}。<a href="${escapeHtml(paper.paperUrl)}" target="_blank" rel="noopener noreferrer">论文来源</a> · <a href="${escapeHtml(paper.licenseUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(paper.license)}</a>。本站译文和讲解为整理后的学习材料。</p>` : ""}`;
 }
 
@@ -151,7 +165,7 @@ function renderMain() {
   if (!paper) return;
   state.paperId = paper.id;
   const paragraphTotal = (paper.sections || []).reduce((count, section) => count + (section.paragraphs || []).length, 0);
-  $("#paper-content").innerHTML = `<div class="paper-inner">${renderHero(paper)}<div class="reader-toolbar"><div class="segmented" role="group" aria-label="阅读视图"><button class="segment-button ${state.view === "read" ? "active" : ""}" type="button" data-view="read" aria-pressed="${state.view === "read"}">逐段精读</button><button class="segment-button ${state.view === "pdf" ? "active" : ""}" type="button" data-view="pdf" aria-pressed="${state.view === "pdf"}">原文全文</button><button class="segment-button ${state.view === "notes" ? "active" : ""}" type="button" data-view="notes" aria-pressed="${state.view === "notes"}">我的笔记</button></div><span class="reader-count">${paragraphTotal ? `${paragraphTotal} 段双语精读 · ` : "章节导读 · "}${(paper.sections || []).length} 个章节</span></div>${renderReader(paper)}</div>`;
+  $("#paper-content").innerHTML = `<div class="paper-inner">${renderHero(paper)}<div class="reader-toolbar"><div class="segmented" role="group" aria-label="阅读视图"><button class="segment-button ${state.view === "read" ? "active" : ""}" type="button" data-view="read" aria-pressed="${state.view === "read"}">逐段精读</button><button class="segment-button ${state.view === "pdf" ? "active" : ""}" type="button" data-view="pdf" aria-pressed="${state.view === "pdf"}">原文全文</button><button class="segment-button ${state.view === "notes" ? "active" : ""}" type="button" data-view="notes" aria-pressed="${state.view === "notes"}">我的笔记</button></div><span class="reader-count">${paragraphTotal ? `${paragraphTotal} 段双语精读 · ` : (paper.sections || []).length ? "章节导读 · " : "逐段内容待整理 · "}${(paper.sections || []).length ? `${paper.sections.length} 个章节` : "可先阅读原文"}</span></div>${renderReader(paper)}</div>`;
   document.title = `${paper.titleTranslated || paper.titleOriginal} · 论文知识实验室`;
 }
 
@@ -325,6 +339,21 @@ document.addEventListener("click", (event) => {
 });
 
 $("#paper-search").addEventListener("input", (event) => { state.search = event.target.value; renderSidebar(); });
+$("#connect-folder").addEventListener("click", () => $("#folder-input").click());
+$("#folder-input").addEventListener("change", (event) => {
+  for (const url of localPdfUrls.values()) URL.revokeObjectURL(url);
+  localPdfUrls = new Map();
+  localPdfFiles = new Map();
+  for (const file of event.target.files || []) {
+    if (!file.name.toLocaleLowerCase().endsWith(".pdf")) continue;
+    const path = file.webkitRelativePath || file.name;
+    localPdfFiles.set(pathKey(path.includes("/") ? path.slice(path.indexOf("/") + 1) : path), file);
+  }
+  const matched = state.papers.filter((paper) => localPdfFiles.has(pathKey(paper.sourcePath))).length;
+  $("#folder-status").textContent = `已连接 ${localPdfFiles.size} 份本地 PDF，匹配目录 ${matched} 篇。文件只在本机阅读，不会上传。`;
+  if (state.view === "pdf") renderMain();
+  toast(`已连接 ${matched} 篇论文原文。`);
+});
 $("#notes-content").addEventListener("input", (event) => {
   if (event.target.id !== "note-input") return;
   const key = currentNoteKey();

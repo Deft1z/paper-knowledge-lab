@@ -7,3 +7,4 @@ node_modules/
 .sites/
 .env
 .env.*
+data/catalog-*.json

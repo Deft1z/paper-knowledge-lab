@@ -12,16 +12,17 @@ const requiredText = (value, label) => {
 if (!Array.isArray(papers) || papers.length === 0) problems.push("论文目录必须是非空数组");
 for (const [paperIndex, paper] of (Array.isArray(papers) ? papers : []).entries()) {
   const label = `论文 ${paperIndex + 1}`;
-  for (const field of ["id", "titleOriginal", "titleTranslated", "type", "venue", "summary", "paperUrl", "pdfUrl", "sourceNote"]) {
+  for (const field of ["id", "titleOriginal", "type", "summary"]) {
     requiredText(paper[field], `${label}.${field}`);
   }
-  if (!Number.isInteger(Number(paper.year)) || Number(paper.year) < 1900) problems.push(`${label}.year 必须是有效年份`);
+  if (paper.year && paper.year !== "待核" && (!Number.isInteger(Number(paper.year)) || Number(paper.year) < 1900 || Number(paper.year) > 2027)) problems.push(`${label}.year 必须是有效年份或待核`);
   if (paperIds.has(paper.id)) problems.push(`${label}.id 重复：${paper.id}`);
   paperIds.add(paper.id);
-  if (!Array.isArray(paper.authors) || paper.authors.length === 0) problems.push(`${label}.authors 必须非空`);
-  if (!Array.isArray(paper.tags) || paper.tags.length === 0) problems.push(`${label}.tags 必须非空`);
-  if (!Array.isArray(paper.sections) || paper.sections.length === 0) problems.push(`${label}.sections 必须非空`);
-  if (!paper.paperUrl?.startsWith("https://")) problems.push(`${label}.paperUrl 应为 HTTPS 来源`);
+  if (!Array.isArray(paper.authors)) problems.push(`${label}.authors 必须是数组`);
+  if (!Array.isArray(paper.tags)) problems.push(`${label}.tags 必须是数组`);
+  if (!Array.isArray(paper.sections)) problems.push(`${label}.sections 必须是数组`);
+  if (paper.paperUrl && !paper.paperUrl.startsWith("https://")) problems.push(`${label}.paperUrl 应为 HTTPS 来源`);
+  if (paper.sourcePath && !paper.sourcePath.toLowerCase().endsWith(".pdf")) problems.push(`${label}.sourcePath 应指向 PDF`);
   if (paper.pdfUrl?.startsWith("./") && !existsSync(resolve(root, "dist", paper.pdfUrl))) {
     problems.push(`${label}.pdfUrl 指向的本地文件不存在：${paper.pdfUrl}`);
   }

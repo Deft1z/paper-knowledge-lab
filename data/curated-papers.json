@@ -1,0 +1,765 @@
+[
+  {
+    "id": "neusym-rag-2025",
+    "titleOriginal": "NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering",
+    "titleTranslated": "NeuSym-RAG：面向 PDF 问答的多视角结构化神经—符号混合检索",
+    "year": 2025,
+    "type": "会议论文",
+    "venue": "ACL 2025 主会长文（Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics, Volume 1）",
+    "level": "CCF A 类会议",
+    "authors": [
+      "Ruisheng Cao",
+      "Hanchong Zhang",
+      "Tiancheng Huang",
+      "Zhangyi Kang",
+      "Yuxin Zhang",
+      "Liangtai Sun",
+      "Hanqi Li",
+      "Yuxun Miao",
+      "Shuai Fan",
+      "Lu Chen",
+      "Kai Yu"
+    ],
+    "paperUrl": "https://aclanthology.org/2025.acl-long.311/",
+    "pdfUrl": "./papers/NeuSym-RAG_ACL2025.pdf",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "RAG",
+      "智能体",
+      "学术 PDF",
+      "多视角解析",
+      "混合检索",
+      "关系数据库",
+      "向量数据库"
+    ],
+    "summary": "这篇 ACL 2025 主会长文研究如何对整篇学术 PDF 做可靠问答。作者把 PDF 按页、章节、文本块及图表等视角解析，把可精确查询的信息放进关系数据库，把需要模糊匹配的信息建立向量索引，再让一个问答智能体按需多轮调用检索、看图和计算工具。作者在三个基于完整 PDF 的问答数据集上与经典 RAG 等方法比较。它对文献知识库的启示是保留论文结构和来源位置，并让结构化查询与语义检索互补；它本身并未解决领域 35 表的实体对齐与跨论文数据治理。",
+    "sourceNote": "来源：ACL Anthology，DOI 10.18653/v1/2025.acl-long.311，论文集页码 6211–6239。下方 page 是本地 PDF 从 1 开始的页序，不是论文集页码。下方提供主文正文逐段导读，覆盖摘要、引言、方法、实验、相关工作、结论、局限及伦理声明；图表、参考文献和附录请在官方 PDF 阅读。原文换行断词已按原词复原，中文译文与讲解为本站编写。本文为迭代问答智能体，不应归为多智能体系统。原文按 CC BY 4.0 使用，译文属于改编，应保留署名、原文链接与许可说明。",
+    "sections": [
+      {
+        "id": "abstract",
+        "titleOriginal": "Abstract",
+        "titleTranslated": "摘要",
+        "overview": "先看作者要解决的矛盾：向量检索擅长找语义相关内容，数据库查询擅长精确筛选与计算；论文尝试把两者统一到学术 PDF 问答流程中。",
+        "paragraphs": [
+          {
+            "id": "a1",
+            "page": 1,
+            "original": "The increasing number of academic papers poses significant challenges for researchers to efficiently acquire key details. While retrieval augmented generation (RAG) shows great promise in large language model (LLM) based automated question answering, previous works often isolate neural and symbolic retrieval despite their complementary strengths. Moreover, conventional single-view chunking neglects the rich structure and layout of PDFs, e.g., sections and tables. In this work, we propose NeuSym-RAG, a hybrid neural symbolic retrieval framework which combines both paradigms in an interactive process. By leveraging multi-view chunking and schema-based parsing, NeuSym-RAG organizes semi-structured PDF content into both the relational database and vectorstore, enabling LLM agents to iteratively gather context until sufficient to generate answers. Experiments on three full PDF-based QA datasets, including a self-annotated one AIRQA-REAL, show that NeuSym-RAG stably defeats both the vector-based RAG and various structured baselines, highlighting its capacity to unify both retrieval schemes and utilize multiple views.",
+            "translation": "学术论文数量增长，让研究人员难以高效找到关键细节。检索增强生成虽适合大模型问答，已有研究却常把神经检索和符号检索分开处理，也常用单一方式切分 PDF，忽略章节、表格等结构。作者提出 NeuSym-RAG：用多视角切分和按模式解析，把 PDF 内容同时组织进关系数据库与向量库；语言模型智能体反复检索，直到信息足够回答问题。作者在三个完整 PDF 问答数据集上评估，报告其效果优于向量 RAG 和若干结构化基线。",
+            "explanation": "这是整篇论文的路线图。关系库便于“第几页的哪张表、哪条记录”这类精确定位，向量库便于处理表述不一致的语义搜索。迁移到我们的 35 表时，可以把证据索引和正式候选记录分开：先找到论文证据，再把有证据支持的字段写入对应表；该论文没有直接完成后一步。"
+          }
+        ]
+      },
+      {
+        "id": "introduction",
+        "titleOriginal": "1 Introduction",
+        "titleTranslated": "1 引言",
+        "overview": "作者从长 PDF 与跨文档问答说起，指出固定文本块和单独使用 SQL 各有盲区。",
+        "paragraphs": [
+          {
+            "id": "i1",
+            "page": 1,
+            "original": "With the exponential growth in academic papers, large language model (LLM) based question answering (QA) systems show great potential to help researchers extract key details from emerging studies. However, individual PDFs often exceed prompt limits, and user queries may span multiple documents. To tackle these challenges, retrieval-augmented generation (RAG, Huang and Huang, 2024) is effective for knowledge-intensive QA.",
+            "translation": "随着学术论文快速增长，基于大语言模型的问答系统有望帮助研究人员获取新研究中的关键细节。但单篇 PDF 可能超出提示词长度限制，问题还可能涉及多篇论文。对于这种需要外部知识的问答，检索增强生成是一种有效方法。",
+            "explanation": "这解释了为何不能把整篇论文一次交给模型。知识库应为段落、表格和图注建立可定位的索引，再按问题取证。我们的抽取工作也需要这种能力，尤其是同一性能指标分散在正文、图注与表格时。"
+          },
+          {
+            "id": "i2",
+            "page": 1,
+            "original": "Despite its wide application, the classic neural retrieval (Guu et al., 2020) often fails when handling precise queries involving mathematical operations, comparisons, or aggregations. For example, in the top-left of Figure 1, the total number of tables cannot be determined through retrieved chunks as they are scattered across the document. On the other hand, symbolic retrieval such as TAG (Biswal et al., 2024) relies on semantic parsing (Berant et al., 2013) techniques, e.g., text-to-SQL (Li et al., 2024b), to directly extract the target information from the structured database. Unfortunately, such precise queries often break down in semantic fuzzy matching or morphological variations, e.g., “graph-based RAG” versus “GraphRAG”. Previous literature investigates these two paradigms in isolation.",
+            "translation": "尽管神经检索应用广泛，它处理数学运算、比较或汇总等精确问题时常会失效。例如，相关表格分散在不同位置时，检回几个文本块不一定能回答“实验部分共有多少张表”。另一边，依靠 Text-to-SQL 等语义解析的符号检索可以查询结构化数据库，却容易被术语变体和模糊表达难住，例如同一概念写成“graph-based RAG”或“GraphRAG”。过去的研究通常分开处理这两类检索。",
+            "explanation": "可以把它理解为“语义上找得到”和“数值上算得准”的区别。对 35 表数据，向量检索适合寻找“量子效率”“QE”等写法对应的证据；结构化查询适合筛选同一测试温度、波长和器件结构下的记录，以及统计缺失字段。"
+          },
+          {
+            "id": "i3",
+            "page": 1,
+            "original": "Furthermore, the most widely utilized scheme to segment documents into chunks is based on a fixed length of consecutive tokens, possibly considering sentence boundaries or more delicate granularities (Yang, 2023). However, for semi-structured PDF documents of research papers, this common practice neglects the intrinsic structure of sections and the salient features of paratextual tables and figures (illustrated at the bottom of Figure 1). The distinct layout of PDF files offers a more structured view towards segmenting and arranging content.",
+            "translation": "此外，常见的文档切块方法按固定 token 长度截取连续文本，有时只兼顾句子边界。面对具有半结构的学术 PDF，这种方法会忽略章节层级，以及表格、图片等附属内容的重要特征。PDF 的版式本身提供了更有结构的组织视角。",
+            "explanation": "论文中的“表 2”“图 4”和对应图注往往比附近的固定长度文本块更重要。我们的证据块应保留章节、页码、图表编号及图注之间的关联，避免把测试条件与测量值切散。"
+          },
+          {
+            "id": "i4",
+            "page": 1,
+            "original": "To this end, we propose a hybrid Neural Symbolic retrieval framework (NeuSym-RAG) for PDF-based question answering, which combines both retrieval paradigms into an interactive procedure. During pre-processing, the PDF file of each paper is fed into a pipeline of parsing functions (§ 2.2) to complete the metadata, segment raw texts based on different views, and extract various embedded paratextual elements (e.g., tables and figures). These identified elements are populated into a relational database, specifically designed for semi-structured PDF. Then, we select encodable column values from the populated database for storage into the vectorstore (§ 2.3). These cell values present diverse views in interpreting PDF content. Moreover, the database schema graph is leveraged to organize the vectors into a well-formed structure. To answer the user question, LLM agents can adaptively predict executable actions (§ 2.4.1) to retrieve desired information from either backend environment (database or vectorstore) in a multi-round fashion. This agentic retrieval terminates when the collected information suffices to answer the input question, in which case LLM agent will predict a terminal “GENERATEANSWER” action.",
+            "translation": "为此，作者提出用于 PDF 问答的神经—符号混合检索框架 NeuSym-RAG，在交互过程中结合两类检索。预处理先补齐元数据，从多个视角切分文本并提取表格、图片等元素，把结果存入为半结构化 PDF 设计的关系数据库；再挑选可编码的字段值写入向量库。数据库模式组织这些不同视角的向量。问答时，语言模型智能体多轮选择动作，从数据库或向量库取得信息；证据足够后执行生成答案动作。",
+            "explanation": "这是方法总览。对我们的 35 表项目，PDF 通用解析库负责保存论文结构与原始证据，领域库负责保存材料、器件、工艺、测试记录；二者需用主键和来源位置相连。停止条件也应具体化为字段证据与实体关联是否足够，而不仅是能否回答一句自然语言问题。"
+          },
+          {
+            "id": "i5",
+            "page": 2,
+            "original": "To validate NeuSym-RAG, we convert and annotate three full PDF-based academic QA datasets, including a self-curated one AIRQA-REAL with 553 samples and 18 instance-specific evaluation metrics (§ 3.1). Experiments on both closed- and open-source LLMs demonstrate that it remarkably outperforms the classic neural RAG (17.3% points on AIRQA-REAL) and various structured methods like HybridRAG (Sarmah et al., 2024) and GraphRAG (Edge et al., 2024). The ablation study highlights: 1) the positive impact of model size increase on agentic retrieval, 2) the superiority of integrating multiple chunking perspectives, and 3) the low sensitivity to LLM choice for pre-processing and high sensitivity for subjective evaluation.",
+            "translation": "作者用三个基于完整 PDF 的学术问答数据集验证方法，其中自行整理的 AIRQA-REAL 有 553 个样本和 18 种针对单题的评价指标。在闭源和开源模型上的实验显示，该方法相较经典神经 RAG 与若干结构化方法表现更好；在 AIRQA-REAL 上报告了 17.3 个百分点的提升。消融实验还考察模型规模、多视角切分、预处理模型和主观评价模型的影响。",
+            "explanation": "作者把系统能力拆成可测模块，而不是只给一个最终分数。我们的验证也应分别评估原文定位、候选字段抽取、关联校验和入库质量；问答分数不等于 35 表构建质量。"
+          },
+          {
+            "id": "i6a",
+            "page": 2,
+            "original": "To sum up, our contributions are three-fold:",
+            "translation": "作者把贡献概括为三项。",
+            "explanation": "下面三项分别对应检索机制、PDF 表示方式和实验验证；写自己的研究贡献时也应明确每项的验证方式。"
+          },
+          {
+            "id": "i6b",
+            "page": 2,
+            "original": "• We are the first to integrate both vector-based neural retrieval and SQL-based symbolic retrieval into a unified and interactive NeuSym-RAG framework through executable actions.",
+            "translation": "第一，利用可执行动作，把向量神经检索和基于 SQL 的符号检索统一为交互式 NeuSym-RAG 框架。",
+            "explanation": "这项创新聚焦检索与问答。我们若研究 35 表数据构建，需要把字段抽取和证据校验写成不同于问答的核心任务。"
+          },
+          {
+            "id": "i6c",
+            "page": 2,
+            "original": "• We incorporate multiple views for parsing and vectorizing PDF documents, and adopt a structured database schema to systematically organize both text tokens and encoded vectors.",
+            "translation": "第二，从多种视角解析并向量化 PDF，用结构化数据库模式组织文本和向量。",
+            "explanation": "可复用的是论文页、章节、图表等多视角索引及稳定主键；35 表规范还需自己的领域实体模式。"
+          },
+          {
+            "id": "i6d",
+            "page": 2,
+            "original": "• Experiments on three realistic full PDF-based QA datasets w.r.t. academic research validate the superiority of NeuSym-RAG over various neural and symbolic baselines.",
+            "translation": "第三，在三个真实的完整学术 PDF 问答数据集上，验证该方法优于多种神经和符号检索基线。",
+            "explanation": "实验对象是 PDF 问答。我们的基线应覆盖抽取准确度、证据定位、记录关联和跨论文一致性。"
+          }
+        ]
+      },
+      {
+        "id": "framework",
+        "titleOriginal": "2 Framework of NeuSym-RAG",
+        "titleTranslated": "2 NeuSym-RAG 框架",
+        "overview": "方法分为 PDF 多视角解析、结构化内容的向量编码，以及智能体按需反复调用数据库和向量库。",
+        "paragraphs": [
+          {
+            "id": "f0a",
+            "page": 2,
+            "original": "This section presents the complete framework of NeuSym-RAG, comprising three stages (Figure 2).",
+            "translation": "本节给出 NeuSym-RAG 的完整框架，共有三个阶段，见图 2。",
+            "explanation": "建议先看图 2，再逐项追踪 PDF 如何进入关系库、向量库以及智能体。"
+          },
+          {
+            "id": "f0b",
+            "page": 2,
+            "original": "To answer user questions about a semi-structured PDF file, the entire workflow proceeds as follows:",
+            "translation": "对于半结构化 PDF 问答，完整流程依次如下。",
+            "explanation": "这是方法流程的引导句；它的目标是问答，不等同于 35 表规范入库。"
+          },
+          {
+            "id": "f0c",
+            "page": 2,
+            "original": "1) Parsing: Firstly, we pass the raw PDF file into a pipeline of functions to segment it in multi-view, extract non-textual elements, and store them in a schema-constrained database (DB).",
+            "translation": "第一，解析：把原始 PDF 送入处理流水线，从多个视角切分、提取非文本内容，并存入受模式约束的数据库。",
+            "explanation": "可对应我们的论文摄取和证据组织，保留页码、章节、图表及来源 ID。"
+          },
+          {
+            "id": "f0d",
+            "page": 2,
+            "original": "2) Encoding: Next, we identify those encodable columns in the DB, and utilize embedding models for different modalities to obtain and insert vectors of cell values into the vectorstore (VS).",
+            "translation": "第二，编码：挑选数据库中适合编码的列，按模态用嵌入模型把字段值向量化并写入向量库。",
+            "explanation": "不应把所有 35 表字段都做向量化；单位、主键和数值条件更适合结构化查询。"
+          },
+          {
+            "id": "f0e",
+            "page": 2,
+            "original": "3) Interaction: Finally, we build an iterative Q&A agent which can predict executable actions to retrieve context from the backend environment (either DB or VS) and answer the input question.",
+            "translation": "第三，交互：建立迭代问答智能体，选择动作从数据库或向量库检索上下文并回答问题。",
+            "explanation": "可借鉴为按需补证据的控制流程，输出候选记录前还要完成字段与关系校验。"
+          },
+          {
+            "id": "f1",
+            "page": 2,
+            "original": "At this stage, for each incoming PDF file, we aim to parse it with different perspectives into a relational database DuckDB (Mühleisen and Raasveldt, 2024). The pipeline of parsing functions includes (in the top middle of Figure 2): 1) Querying scholar APIs (e.g., arxiv) to obtain the metadata such as the authors and published conference, such that we can support metadata-based filtering (Poliakov and Shvai, 2024) during retrieval. 2) Splitting the text based on different granularities with tool PyMuPDF (Artifex Software, 2023), e.g., pages, sections, and fixed-length continuous tokens. 3) Leveraging OCR models to extract non-textual elements (we choose the tool MinerU, Wang et al., 2024a). 4) Asking large language models (LLMs) or vision language models (VLMs) to generate concise summaries of the parsed texts, tables, and images (Xu et al., 2023). The retrieved metadata, parsed elements and predicted summaries will all be populated into the symbolic DB. We handcraft the DB schema in advance, which is carefully designed and universal for PDF documents (see the middle part of Figure 2 or App. E for visualization).",
+            "translation": "对于输入的每篇 PDF，作者从不同视角解析，并写入 DuckDB 关系数据库。流程包括：调用学术 API 获取作者、会议等元数据；用 PyMuPDF 按页、章节和固定长度文本块切分；用 MinerU 等 OCR 工具提取非文本元素；再由语言模型或视觉语言模型为正文、表格和图片生成简要概述。元数据、解析内容和概述都写入预先设计的 PDF 通用数据库模式。",
+            "explanation": "这段对应我们的“论文摄取与证据整理”环节。可复用的是保留多种颗粒度及图表位置；35 表规范则是另一个领域模式，不能直接照搬论文中的通用 PDF 表。摄取层应记录原文位置，领域抽取层再记录样品、器件、工艺、测试等实体关系。"
+          },
+          {
+            "id": "f2",
+            "page": 3,
+            "original": "After the completion of the symbolic part, we switch to the neural encoding of parsed elements. Firstly, we label each column in the DB schema as “encodable” or not. For text modality, we mark those columns of data type “varchar” as encodable whose cell values are relatively long (e.g., column “pages.page_summary” in Figure 3); while for images, the “bounding_box” columns which record 4 coordinates of figures or tables are recognized to extract the square region in the PDF. Next, we resort to encoding models of both modalities to vectorize text snippets or cropped images.",
+            "translation": "完成结构化存储后，作者判断数据库中哪些列值得做向量编码。较长的文本字段，如页面概述，可以生成文本向量；图表的边界框坐标则用于从 PDF 裁出图像，再生成图像向量。",
+            "explanation": "向量库不需要机械复制数据库的每一列。对我们的项目，可以优先编码证据正文、图注和必要的实体描述；页码、单位、外键等更适合作为精确筛选条件保存在关系库。"
+          },
+          {
+            "id": "f3",
+            "page": 3,
+            "original": "To build a one-to-one mapping between each cell value in the DB and neural vector in the VS, we supplement each data point in the VS with its corresponding table name, column name, and primary key value for that row in the DB. This triplet can uniquely identify each value in the DB. Besides, we add 2 extra fields, namely “paper_id” and “page_number”, into the JSON dict to enable metadata filtering. These data entries will be inserted into the VS, categorized into different collections based on the encoding model and modality 1.",
+            "translation": "为了让向量库中的每个向量都能回到关系库中的原始单元格，作者为向量条目保存表名、列名与该行主键；这组三元信息可以唯一定位数据库中的值。此外还保存 paper_id 和 page_number，用于按论文及页码筛选。向量条目再按编码模型和模态分组写入向量库。",
+            "explanation": "这直接关系到证据可追溯性。检索到一句“暗电流为某值”时，应能回到具体论文、PDF 页、图表或段落，并指向候选记录的字段；否则即便抽取值看似正确，也难以审查和纠错。"
+          },
+          {
+            "id": "f3b",
+            "page": 3,
+            "original": "Through the first two stages (§ 2.2 and § 2.3), various chunking perspectives in the VS are intrinsically connected via a structured DB schema (visualized in Figure 11). Moreover, long-form texts or visual bounding boxes in the DB are vectorized into the VS to support fuzzy semantic matching.",
+            "translation": "前两个阶段之后，向量库里的不同切分视角借助结构化数据库模式建立关联；数据库中的长文本和图像边界框又被编码进向量库，以支持模糊语义匹配。",
+            "explanation": "关键是两个存储层共用可回溯标识。我们的同一篇论文可同时有段落、图注、表格和候选字段向量，但必须都能回到稳定的证据 ID 和原始页码。"
+          },
+          {
+            "id": "f3c",
+            "page": 3,
+            "original": "We create 4 collections in the Milvus (Wang et al., 2021) vectorstore: for text embeddings, we use BM25 (Robertson and Zaragoza, 2009), all-MiniLM-L6-v2 (Wang et al., 2020), and bge-large-en-v1.5 (Xiao et al., 2023), while clip-vit-base-patch32 (Radford et al., 2021) for images.",
+            "translation": "作者在 Milvus 向量库中建立四个集合：文本采用 BM25、all-MiniLM-L6-v2 与 bge-large-en-v1.5，图像采用 clip-vit-base-patch32。",
+            "explanation": "这是原文脚注中的实现细节。它说明论文不仅有一个通用向量索引，而是按模态与模型分别建集合；我们可以先从少量有效索引起步，再用证据召回实验决定是否扩展。"
+          },
+          {
+            "id": "f4",
+            "page": 3,
+            "original": "Now that the database and vectorstore have been populated, we can build an RAG agent which proactively retrieves context from both the DB and VS.",
+            "translation": "数据库与向量库准备好后，就可以建立一个主动从两者检索上下文的 RAG 智能体。",
+            "explanation": "这里的“智能体”体现在它能根据问题选择下一步检索动作，并根据返回结果继续行动；只是给固定检索流程接一个大模型，不构成这篇论文所说的主动检索。"
+          },
+          {
+            "id": "f5",
+            "page": 3,
+            "original": "Firstly, we introduce the 5 parameterized actions with arguments that agents can take during interaction, namely RETRIEVEFROMVECTORSTORE, RETRIEVEFROMDATABASE, VIEWIMAGE, CALCULATEEXPR, and GENERATEANSWER.",
+            "translation": "作者定义了五类带参数的动作：检索向量库、查询数据库、查看图像、计算表达式，以及生成答案。",
+            "explanation": "这些动作可对应我们系统中的“查相关证据”“按字段或外键查询候选数据”“核对曲线/表格图像”“单位或数值计算”“输出带证据的结论”。这篇论文使用一个迭代问答智能体；五种动作不等于五个智能体。"
+          },
+          {
+            "id": "f7",
+            "page": 3,
+            "original": "RETRIEVEFROMVECTORSTORE This action converts the classic static retrieval into real-time dynamic retrieval. It has multiple arguments which are adjustable (see Lst. 1), e.g., “query” encourages LLMs to rewrite the user intention more clearly (Ma et al., 2023), while “table_name” and “column_name” request the agent to select an appropriate perspective for retrieval. During execution, the environment will retrieve context concerning “query” with specified constraints “filter” (e.g., page_number=1) from the VS and return the observation in a tabular format (see App. F.2.3).",
+            "translation": "向量库检索动作把静态检索改为实时、可调的检索。智能体可重写查询语句，也能指定表名和列名来选择检索视角，并用筛选条件限制范围，例如只查第 1 页。环境随后以表格形式返回结果。",
+            "explanation": "可把向量查询限制在特定论文、证据类型和字段上，降低把器件参数误配到材料样品的风险。原文这段从 PDF 第 3 页跨到第 4 页；动作参数清单可在原 PDF 的 Listing 1 查看。"
+          },
+          {
+            "id": "f8",
+            "page": 4,
+            "original": "RETRIEVEFROMDATABASE This action accepts a single parameter “sql”. It operates by executing the provided SQL query against the prepared DB and fetching the resulting table to the agent. Similar to ToolSQL (Wang et al., 2024b), through iterative symbolic retrieval, agents can predict different SQLs to explore the DB and exploit multiple pre-parsed views on interpreting PDF content.",
+            "translation": "数据库检索动作只接收一个 SQL 参数，在预先建立的数据库中执行查询，并把结果表返回智能体。多轮符号检索允许智能体尝试不同 SQL，以利用 PDF 的多个解析视角。",
+            "explanation": "对 35 表系统，SQL 可以核查主外键、限定测试温度或统计缺失值。但生产系统应限制只读查询并校验 SQL，防止智能体把生成式错误写回正式数据库。"
+          },
+          {
+            "id": "f9",
+            "page": 4,
+            "original": "VIEWIMAGE To address potential PDF parsing errors during the first stage (§ 2.2) and leverage features of more advanced VLMs, we devise this action to extract a cropped region (defined by “bounding_box”) in one PDF page and send the base64 encoded image back to agents. Notably, the concrete coordinates can be obtained through retrieval from either the DB or VS during interaction. This way, the agent will acquire the desired image as observation and then reason based on it.",
+            "translation": "为弥补 PDF 初次解析可能产生的错误，并利用视觉语言模型能力，作者设计了看图动作：根据边界框裁切某页图像，编码后送回智能体。边界框坐标可先从数据库或向量库检索得到。",
+            "explanation": "红外器件论文中的曲线、结构示意图和扫描表格常不能只靠 OCR。系统可在抽取结果不确定时重新查看原图；但由曲线读出的数值应标注为估读，并保留图号和区域坐标。"
+          },
+          {
+            "id": "f10",
+            "page": 4,
+            "original": "CALCULATEEXPR Inspired by Xu et al. (2024), we also include this action which accepts a Python “expr” (e.g., 2 + 3 * 4) and returns the calculation result. This simple integration stably reduces hallucination w.r.t. math problems in our pilot study.",
+            "translation": "计算动作接受一个 Python 表达式并返回计算结果。作者在预实验中发现，加入简单计算工具能稳定减少数学问题上的幻觉。",
+            "explanation": "我们可把单位换算、温度/波长范围判断或衍生指标计算交给确定性程序；原始测量值与计算值需要分列并记录公式。"
+          },
+          {
+            "id": "f11",
+            "page": 4,
+            "original": "GENERATEANSWER This is the terminal action that returns the final answer when agents determine that the retrieved context suffices to resolve the input question. The only parameter “answer” can be of any type depending on the user requirement. Refer to App. F.2.1 for formal action definitions.",
+            "translation": "生成答案是终止动作。智能体判断已检索到足够上下文后输出最终答案；答案的类型可随用户要求变化。",
+            "explanation": "在我们的数据构建场景，终止动作不宜直接等于“入库成功”：还应经过 JSON 模式、证据引用、单位及实体关系校验，待审记录也应可输出。"
+          },
+          {
+            "id": "f6",
+            "page": 4,
+            "original": "In each turn, agents predict one action (see App. F.2.2 for different action formats) to interact with the environment and obtain the real-time observation. We adopt the popular ReAct (Yao et al., 2023) framework, which requires agents to output their thought process first (see the right part of Figure 2). This iterative retrieval (Shao et al., 2023) enables agents to leverage complementary strengths of both retrieval paradigms in continuous steps.",
+            "translation": "每一轮，智能体预测一个动作，与数据库等环境交互，并得到实时观察结果。作者采用 ReAct 框架，在动作前形成推理步骤。通过连续多轮检索，系统可以交替利用神经检索和符号检索的优势。",
+            "explanation": "可借鉴的是“检索—观察—再检索”的闭环：初次向量检索找到图注，随后用数据库查同页表格或图像，再决定是否证据已足够。论文没有证明多智能体协作必需；我们可以先用单智能体与确定性工具完成这一流程。"
+          },
+          {
+            "id": "f12",
+            "page": 4,
+            "original": "For example, agents can firstly filter relevant rows by executing a SQL program in the database. RETRIEVEFROMDATABASE is particularly adept at handling structured queries and metadata-based constraints. After extracting primary key values of rows for the intermediate output, we can further narrow down the final result set by inserting those key values into the “filter” parameter of action RETRIEVEFROMVECTORSTORE to conduct neural semantic matching, i.e., filter='primary_key in [pk values of sql exec]'.",
+            "translation": "一种混合检索路径是先执行 SQL，按结构化条件或元数据缩小范围；取出中间结果的主键后，再把主键作为向量检索的筛选条件，做语义匹配。",
+            "explanation": "例如先 SQL 限定某类器件、温度和论文年份，再语义检索“暗电流机理”的不同说法。这样避免向量检索跨到无关结构或测试条件。"
+          },
+          {
+            "id": "f13",
+            "page": 4,
+            "original": "Conversely, agents can firstly query the VS via neural search to select the most relevant entries, and then treat this transitional set as a temporary table or condition in the subsequent SQL retrieval.",
+            "translation": "另一条路径是先用向量库找到语义最相关的条目，再把这些条目作为临时表或查询条件送入后续 SQL 检索。",
+            "explanation": "例如先检索图注中“detectivity”的同义表达，取得候选证据 ID，再用 SQL 关联同一器件及测试条件。两种顺序应按任务选用，可做消融比较。"
+          }
+        ]
+      },
+      {
+        "id": "experiments",
+        "titleOriginal": "3 Experiment",
+        "titleTranslated": "3 实验",
+        "overview": "重点看实验如何定义可回答的问题、比较哪些基线，以及多视角和交互检索各自带来多少收益。",
+        "paragraphs": [
+          {
+            "id": "e0",
+            "page": 4,
+            "original": "This section introduces our human-labeled dataset AIRQA-REAL, the main experiment and ablation study. Code and data are publicly available 2.",
+            "translation": "本节介绍人工标注的 AIRQA-REAL 数据集、主要实验和消融研究。作者公开了代码和数据。",
+            "explanation": "理解实验时先明确数据集、比较方法与指标。脚注 2 指向作者项目仓库；我们若复现方法，应先核对代码版本和数据许可。"
+          },
+          {
+            "id": "e1",
+            "page": 4,
+            "original": "Previous Q&A datasets on academic papers typically focus on simple questions based on a single page or merely the abstract of the PDF, which is far from reflecting real-world scenarios. To address this, we annotate a more complex Q&A dataset regarding full and even multiple PDFs, called AIRQA-REAL. Based on published AI papers in 2023 and 2024, 16 researchers manually annotate 553 questions which span across: a) 3 task types (i.e., single-doc details, multi-doc analysis, and paper retrieval), b) 5 categories (i.e., text, table, image, formula, and metadata), and c) 2 evaluation genres (i.e., hard-coding objective metrics and LLM-based subjective assessment). We showcase one example for each category in Table 1.",
+            "translation": "已有论文问答数据集多围绕单页或摘要中的简单问题，难以代表真实阅读任务。作者因此构建 AIRQA-REAL，覆盖整篇及多篇 PDF。16 名研究人员基于 2023—2024 年的 AI 论文标注 553 道题，涉及单篇细节、多篇分析、论文检索三种任务；文本、表格、图像、公式、元数据五类内容；并使用客观与主观两类评估方式。表 1 给出了各内容类别的示例。",
+            "explanation": "他们的评测对象是“能否从完整 PDF 回答问题”，不是“能否按领域规范填好 35 表”。我们的评测应另设字段正确率、证据定位率、实体关联准确率，以及跨论文去重和单位统一的结果。该段原文从 PDF 第 4 页跨到第 5 页。"
+          },
+          {
+            "id": "e1b",
+            "page": 5,
+            "original": "Other Benchmarks To validate the universality, we also convert two other full-PDF-based Q&A datasets, namely M3SciQA (Li et al., 2024a) and SciDQA (Singh et al., 2024). These two benchmarks have 452 and 2937 test samples, respectively. And we adjust them into the data format of AIRQA-REAL. See App. A for more details about datasets.",
+            "translation": "为了检验通用性，作者还转换了 M3SciQA 和 SciDQA 两个完整 PDF 问答数据集，分别包含 452 和 2937 个测试样本，并把它们整理成与 AIRQA-REAL 相同的数据格式。",
+            "explanation": "统一数据格式后才能做横向比较。我们的不同来源论文也需先统一字段、单位、缺失值和证据标识；不过领域数据的“统一”不能抹掉生长方法、结构或测试条件差异。"
+          },
+          {
+            "id": "e1c",
+            "page": 5,
+            "original": "Evaluation Metrics While most long-form Q&A datasets utilize LLMs or human experts for accuracy (including the aforementioned M3SciQA and SciDQA), we propose more flexible and precise evaluation metrics. Specifically, we 1) adopt answer formatting similar to DABench (Hu et al., 2024), which imposes Python-style restrictions on output (e.g., “Your answer should be a Python list of two strings.”), and 2) implement instance-specific, execution-based evaluation by designing 18 functions with optional parameters. These functions are categorized as either subjective or objective, depending on whether they involve the judgement from LLMs (see App. D).",
+            "translation": "许多长答案问答集依赖大模型或人工判断正确性。作者则要求答案遵循明确的数据格式，并设计了 18 个带可选参数、针对不同题目的可执行评价函数；这些函数按是否需要模型判断分为客观和主观两类。",
+            "explanation": "对 35 表可借鉴“按题型选指标”的办法：数值字段检查值与单位，分类字段检查枚举，关系字段检查外键，证据字段检查页码与原文对应。不能只用一个大模型裁判给总体分。"
+          },
+          {
+            "id": "e2",
+            "page": 5,
+            "original": "We implement 11 methods (partly illustrated in Figure 4), ranging from trivial input questions, to more advanced structured models. The main differences lie in: a) Single-view or Multi-view: the Classic RAG only has access to text chunks, while the others can select from multiple pre-parsed perspectives; b) Two-stage or Iterative: the major distinction between the two rows in Figure 4 is whether agentic retrieval is permitted; c) Composition of the environment: the complete backend contains relational database, vectorstore, image viewer and calculator. Different baselines may only include part of them, which further restricts the permissible actions (see App. F.2.1).",
+            "translation": "作者设置 11 种方法作比较，从仅输入问题到更复杂的结构化方案。比较重点有三项：只使用一种文本块还是可以选择多个视角；固定两阶段流程还是允许多轮检索；以及系统能否使用关系库、向量库、看图工具和计算器。不同基线只开放其中部分能力。",
+            "explanation": "这提供了可复用的消融设计：我们的平台可比较“固定任务抽取”“加证据检索”“加结构化查询”“加图像核验”，再观察哪些模块真正改善 35 表字段和记录关联。"
+          },
+          {
+            "id": "e2b",
+            "page": 5,
+            "original": "LLMs and Hyper-parameters We evaluate NeuSym-RAG with various LLMs. For closed-source ones, we use GPT-4o-mini-2024-07-18 and GPT-4-1106-vision-preview. Regarding state-of-the-art open-source LLMs, we include InternLM2.5 (Cai et al., 2024), Llama-3.3-70B-Instruct (Hugging Face Team, 2023), Qwen2.5-VL-72B-Instruct (Team, 2025), and DeepSeek-R1 (Guo et al., 2025). As for hyper-parameters, the temperature is set to 0.7 and top_p is fixed to 0.95. The maximum retrieved tokens in each turn and the cutoff for full-text input are both limited to 5k. And the threshold of interaction turns is 20.",
+            "translation": "作者在多种闭源和开源语言模型上评估方法，包括 GPT、InternLM、Llama、Qwen 和 DeepSeek 系列。生成温度设为 0.7，top_p 为 0.95；每轮检索内容及全文输入截断上限均为 5000 个 token，交互最多 20 轮。",
+            "explanation": "模型与预算是实验条件的一部分。我们的抽取实验也应记录模型版本、温度、每任务证据长度、最大轮数和调用成本，否则结果难以复现或解释。"
+          },
+          {
+            "id": "e2c1",
+            "page": 6,
+            "original": "Detailed resource consumption, including running time and LLM API cost, is presented in App. B.",
+            "translation": "运行时间与模型 API 成本的细节见附录 B。",
+            "explanation": "系统论文应报告成本和延迟；文献处理量增大时，这些指标直接影响可用性。"
+          },
+          {
+            "id": "e2c2",
+            "page": 6,
+            "original": "Based on our pilot study (Table 9 in App. B), we fix the action format to markdown and the observation format to json for all experiments below.",
+            "translation": "根据预实验，作者在后续实验中把动作格式固定为 Markdown，观察结果格式固定为 JSON。",
+            "explanation": "我们的系统可据此设计稳定的工具交互协议；正式 35 表数据输出仍应使用受模式约束的 JSON 并进行程序校验。"
+          },
+          {
+            "id": "e3",
+            "page": 6,
+            "original": "In Table 2, we show performances of our proposed method on different LLMs and datasets. Accordingly, 1) NeuSym-RAG remarkably outperforms the Classic RAG baseline across all datasets, with a minimal 17.3% improvement on AIRQA-REAL for all LLMs. With more customizable actions and more trials, NeuSym-RAG can interact with the backend environment with higher tolerance and learn through observations to retrieve proper information for question answering. 2) VLMs perform better in tasks that require vision capability, e.g., in M3SciQA where LLMs have to view an anchor image in the first place. 3) Open-source LLMs are capable of handling this complicated interactive procedure in a zero-shot paradigm, and even better than closed-source LLMs. NeuSym-RAG with Qwen2.5-VL-72B-Instruct elevates the overall accuracy by 29.1%, compared to the Classic RAG baseline. Surprisingly, it surpasses GPT-4o-mini by an impressive 8.9%, which highlights the universality of NeuSym-RAG.",
+            "translation": "表 2 比较了不同语言模型和数据集上的结果。作者报告：NeuSym-RAG 在各数据集上优于经典 RAG；在 AIRQA-REAL 上，各模型的提升至少为 17.3 个百分点。可调动作和多轮尝试有助于找到合适信息；需要看图的任务中，视觉语言模型更有优势。开源模型也能在零样本设置下完成这套交互流程；作者报告 Qwen2.5-VL-72B-Instruct 相比经典 RAG 的总体准确率提升 29.1%，并超过 GPT-4o-mini 8.9%。",
+            "explanation": "这些数值来自作者的问答基准，不能直接当成我们的抽取性能。我们的验证需要在自己的论文样本上重做，并把改善归因到具体模块。原文百分比措辞按论文保留，比较不同模型时还应对照表 2 中的具体指标列。"
+          },
+          {
+            "id": "e3b",
+            "page": 6,
+            "original": "Next, to figure out the contribution of each component in NeuSym-RAG, we compare the performances of different structured RAG agent methods described in § 3.2. From Table 3, we can observe that: 1) Two-stage Neu-RAG outperforms Classic RAG, while Hybrid RAG achieves even further improvements. This consistent increase can be attributed to the fact that agents can adaptively determine the parameters of actions, e.g., which chunking view to select for neural retrieval. 2) Iterative retrievals are superior to their two-stage variants. Through multi-turn interaction, the agent can explore the backend environment and select the most relevant information to answer the question. 3) As the number of interactions increases, objective scores rise faster than subjective scores, indicating that with more retrievals, LLMs generate more rationally. On the whole, NeuSym-RAG defeats all adversaries. It verifies that providing multiple views and combining two retrieval strategies both contribute to the eventual performance.",
+            "translation": "作者进一步用表 3 比较各组件。两阶段神经 RAG 胜过经典 RAG，混合方法进一步提升；作者认为可自适应选择动作参数和检索视角有所帮助。迭代检索总体优于对应的两阶段方法，因为多轮交互能探索环境并挑选更相关的信息。随着交互次数增加，客观指标增长更快。整体上，作者把性能提升归因于多视角信息与两类检索策略的结合。",
+            "explanation": "这是核心消融证据，但仍是问答场景。我们的系统应分别比较“单视角/多视角证据”“一次抽取/失败后补证据”“纯向量/向量加 35 表结构查询”，并报告每个模块的实际收益及额外调用成本。"
+          },
+          {
+            "id": "e4a1",
+            "page": 7,
+            "original": "For brevity, in this section, GPT denotes GPT-4o-mini and Qwen represents Qwen2.5-72B-Instruct. And unless otherwise specified, we utilize Qwen.",
+            "translation": "为简洁起见，本节 GPT 指 GPT-4o-mini，Qwen 指 Qwen2.5-72B-Instruct；未特别说明时使用 Qwen。",
+            "explanation": "阅读图表时先统一模型简称，避免把不同 Qwen 版本的结果混为一谈。"
+          },
+          {
+            "id": "e4a2",
+            "page": 7,
+            "original": "Different Model Scales In Figure 5, we show the performance changes by varying the model scales. Accordingly, we observe that: 1) The performances consistently improve as the scales of LLMs increase. 2) Unfortunately, the R1-Distill-Qwen series models lag far behind their counterparts (Qwen2.5-Instruct). Although they generate valuable thoughts during the interaction, they struggle to exactly follow the action format specified in our prompt. We hypothesize that they severely overfit the instructions during R1 post-training.",
+            "translation": "图 5 比较不同模型规模：语言模型规模增大，性能持续改善。但 R1-Distill-Qwen 落后于对应的 Qwen2.5-Instruct；尽管会生成有价值的思路，它较难严格遵循提示词指定的动作格式。作者推测这与 R1 后训练时对指令过拟合有关。",
+            "explanation": "对智能体评测，应把推理正确与工具调用格式正确分开统计；格式失效会直接阻断后续检索或抽取。"
+          },
+          {
+            "id": "e4",
+            "page": 7,
+            "original": "In the Classic RAG baseline, we segment raw documents following continuous 512 tokens. We wonder whether different chunking views lead to varied outcomes. Results in Table 4 are insightful: the classic chunking strategy is still the best in general. However, chunking views tailored to specific aspects may achieve the best results in their particular categories.",
+            "translation": "在经典 RAG 基线中，作者按连续 512 个 token 切分原文，并比较不同切分视角。表 4 显示，普通连续切块的总体效果仍最好；但面向特定内容设计的视角，可能在对应类别的问题上效果最好。",
+            "explanation": "这提醒我们不要预设“按章节切分一定优于固定长度”。对 35 表任务可分别测量正文数值、图表信息、工艺流程和跨页关联，再为各类任务选择有效的证据视角。"
+          },
+          {
+            "id": "e4b",
+            "page": 7,
+            "original": "Choices of Text Embedding Models Table 5 demonstrates the performance of NeuSym-RAG with different vector collections (i.e., encoding models). The experimental results uncover that a single BM25 text collection suffices to attain the best performance. We speculate that there might be two possible reasons for this observation: 1) existing LLMs are still not capable of exploring retrieved context from multiple encoding models and then selecting the optimal one. This behavioral pattern requires profound reasoning abilities. 2) Another potential insight is that, for different encoding models, the best practice is to directly choose the highest-performing one instead of leaving the burden to the agent. And in our preliminary experiments, we also find similar phenomena that instead of creating different DB tables to store the parsed PDF content with different auxiliary tools, directly choosing the top-performing tools, that is PyMuPDF (Artifex Software, 2023) and MinerU (Wang et al., 2024a) in § 2.2, and using a single DB table achieves the best performance.",
+            "translation": "表 5 比较不同文本编码模型的向量集合。实验中，单独使用 BM25 文本集合反而取得最佳表现。作者提出两种解释：现有语言模型不擅长在多个编码模型的检索结果之间做可靠选择；因此可能更适合先选性能较好的模型，而不是把选择压力交给智能体。作者在 PDF 解析工具的预实验中也观察到类似现象，最终选择 PyMuPDF 与 MinerU，并使用单一数据库表。",
+            "explanation": "多加向量模型不一定增益。我们的文献检索可先用 BM25、密集向量和混合检索做离线比较，按真实字段证据召回率选择；避免让智能体在缺少依据时任意切换索引。"
+          },
+          {
+            "id": "e4c",
+            "page": 7,
+            "original": "Details of Pre-processing and Evaluation Aiming to reduce the high cost of API calls, we explore the impact of using open-source v.s. closed-source LLMs during 1) PDF pre-parsing (the summary generation), and 2) subjective evaluation. As shown in Table 6, cheaper open-source LLMs appear to be a viable alternative to closed-source ones, since the final results are insensitive to element summaries produced by different LLMs. As for evaluation, we randomly sample 100 long-form answers requiring subjective assessment and recruit AI researchers to independently measure the semantic equivalence compared to the reference answer. Figure 7 indicates that, in most cases, LLM evaluations align closely with human judgments. Notably, closed-source GPT-4o aligns exactly with human judgments, whereas open-source LLMs are occasionally either too strict or too lenient. Therefore, we choose closed-source LLMs for subjective evaluation throughout the experiments.",
+            "translation": "为降低 API 成本，作者比较了开源与闭源模型在 PDF 预解析摘要生成和主观评价两个环节的影响。表 6 表明，预解析摘要换用较便宜的开源模型，对最终效果影响不大。评价环节则抽取 100 个长答案，由 AI 研究人员独立判断与参考答案的语义等价性；图 7 显示模型裁判大多接近人工判断，其中 GPT-4o 与人工结果完全一致，而开源模型有时过严或过宽。因此作者在实验中采用闭源模型做主观评价。",
+            "explanation": "这提供了成本分配思路：批量解析可用经验证足够可靠的低成本模型，关键评价需用人工样本校准。我们应先抽样人工核验 35 表字段和证据，再判断模型裁判与人工是否一致。"
+          },
+          {
+            "id": "e4d",
+            "page": 8,
+            "original": "In Figure 6, we serialize the interaction trajectory of 3 iterative methods for the same question. NeuSym-RAG firstly predicts a RETRIEVEFROMVECTORSTORE action to search chunks regarding “WER values”. After detecting relevant figures, it predicts a RETRIEVEFROMDATABASE action to access their captions and summaries. In contrast, Iterative Neu-RAG fails to exploit the figures due to the absence of the DB, and Iterative Sym-RAG struggles to locate relevant context. In this case, we can clearly observe one benefit or mode of combining both retrieval actions: the VS helps agents identify relevant context, while the DB for precise queries. This synergy achieves the accurate answer unattainable by either retrieval type alone, emphasizing the significance of their collaboration.",
+            "translation": "图 6 展示三种迭代方法回答同一道题的动作轨迹。NeuSym-RAG 先用向量库寻找涉及 WER 数值的文本块，发现相关图后再查数据库取得图注和摘要。没有数据库的纯神经迭代方法未能有效利用图片，纯符号迭代方法则难以定位相关上下文。作者认为，向量库负责发现线索、数据库负责精确查询，两者组合才得到正确答案。",
+            "explanation": "图 6 很适合迁移为我们的错误分析样例：先找到一条性能曲线或图注，再确认它属于哪个器件、哪个偏压和温度，最后读取或计算指标。页面应保留动作轨迹与证据链接，方便审查为何得出某条候选记录。"
+          }
+        ]
+      },
+      {
+        "id": "related-work",
+        "titleOriginal": "4 Related Work",
+        "titleTranslated": "4 相关工作",
+        "overview": "把 NeuSym-RAG 放在结构化 RAG、迭代检索与学术 PDF 问答数据集的研究脉络里，注意其中的多智能体工作是对比文献，不是本文系统架构。",
+        "paragraphs": [
+          {
+            "id": "r1",
+            "page": 8,
+            "original": "Structured and Iterative Retrieval Previous literature has proposed various RAG methods for structured knowledge sources. GraphRAG (Edge et al., 2024) builds a knowledge graph (KG) to summarize partial and final answers. HybridRAG (Sarmah et al., 2024) integrates KG-based and vector-based methods for financial documents. FastRAG (Abane et al., 2024) employs schema and script learning to extract structured data, combining text search with KG. Another promising line of work proves that agents can benefit from iterative retrieval. IRCoT (Trivedi et al., 2023) handles multi-step QA by interleaving retrieval with chain-of-thought. Iter-RetGen (Shao et al., 2023) integrates retrieval and generation iteratively for collective knowledge. CoA (Zhang et al., 2024) uses multiple agents for long-context tasks, with a manager agent combining their results. Our NeuSym-RAG integrates neural and symbolic retrieval in an agentic interaction to fetch multi-view context.",
+            "translation": "已有研究针对结构化知识源提出多种 RAG：GraphRAG 用知识图谱汇总答案，HybridRAG 在金融文档中结合图谱和向量方法，FastRAG 借助模式与脚本学习抽取结构化数据。另一条路线研究迭代检索：IRCoT 交替进行检索与思维链推理，Iter-RetGen 迭代结合检索和生成；CoA 使用多个智能体处理长上下文任务，并由管理智能体合并结果。NeuSym-RAG 则以智能体交互方式结合神经和符号检索，取得多视角上下文。",
+            "explanation": "这里最接近我们数据构建目标的可能是 FastRAG 的模式与脚本学习，值得另读原论文。CoA 才是这里提到的多智能体工作；NeuSym-RAG 本身是一个迭代智能体配多种工具，不能把文献综述里的架构算成其自身贡献。"
+          },
+          {
+            "id": "r2",
+            "page": 8,
+            "original": "PDF-based Q&A Benchmarks Existing question answering datasets over PDF documents often overlook the underlying structure and layout. QASPER (Dasigi et al., 2021) generate questions from merely titles and abstracts, while FinQA (Chen et al., 2021) targets single-page Q&A. QASA (Lee et al., 2023) retains section structures but misses other key elements like figures and tables. More recent works, like Visconde (Pereira et al., 2023), M3SciQA (Li et al., 2024a), and SciDQA (Singh et al., 2024), focus on long-form subjective evaluation. This work addresses these limitations by tackling questions from full PDFs of AI research papers, including objective metrics.",
+            "translation": "已有 PDF 问答数据集往往忽略文档结构与版面。QASPER 主要从标题和摘要生成问题，FinQA 侧重单页问答；QASA 保留章节，却没有充分覆盖图表等要素。较新的 Visconde、M3SciQA 和 SciDQA 更关注长答案的主观评价。本文尝试处理整篇 AI 研究论文 PDF 的问题，并加入客观指标。",
+            "explanation": "我们的场景也需要超越摘要和单页：一个器件的生长、结构与测试数据可能散在不同页面。可设计整篇论文的跨页证据组合测试，并对图表、数值、元数据分别计分。原文从 PDF 第 8 页跨到第 9 页。"
+          }
+        ]
+      },
+      {
+        "id": "conclusion",
+        "titleOriginal": "5 Conclusion",
+        "titleTranslated": "5 结论",
+        "overview": "结论概括系统贡献与后续扩展方向，也给我们界定该论文可以迁移到哪里。",
+        "paragraphs": [
+          {
+            "id": "c1",
+            "page": 9,
+            "original": "In this work, we propose a hybrid neural symbolic retrieval framework (NeuSym-RAG) for semi-structured PDF-based question-answering (Q&A). Experiments on three human-labeled realistic datasets regarding AI research, especially on the self-annotated AIRQA-REAL, show that NeuSym-RAG remarkably outperforms the Classic RAG baseline by more than 17.3% points. Future works include: 1) training a specialized LLM agent of medium size to further improve performances and efficiency, and 2) extending Q&A tasks to other vertical domains such as healthcare and law which heavily rely on external well-structured PDF files.",
+            "translation": "作者提出了面向半结构化 PDF 问答的神经—符号混合检索框架。三个由人工标注、围绕 AI 研究论文构建的数据集显示，它相对经典 RAG 有明显提升；在 AIRQA-REAL 上超过 17.3 个百分点。作者提出后续可训练更高效的专用中等规模智能体，并扩展到医疗、法律等依赖结构化 PDF 的领域。",
+            "explanation": "对我们的借鉴主要在论文解析、证据索引和主动检索。要成为“文献数据构建系统”，还须增加领域字段抽取、样品/器件关系归属、单位规范化、跨源合并和人工审查。"
+          }
+        ]
+      },
+      {
+        "id": "limitations",
+        "titleOriginal": "Limitations",
+        "titleTranslated": "局限性",
+        "overview": "作者明确指出预处理成本、检索延迟、文档结构要求及数据集领域范围，适合与我们的实际约束逐项对照。",
+        "paragraphs": [
+          {
+            "id": "l1",
+            "page": 9,
+            "original": "Despite the superiority of the proposed NeuSym-RAG framework, it still has the following limitations: 1) The pipeline of parsing and encoding the PDF content is relatively slow, especially when higher parsing accuracy is demanded. That is, we need OCR models typically with larger capacity and longer processing time. This method is suitable if all documents are pre-stored in a repository, since the pre-processing can be conducted once and for all. However, it may be unsatisfactory in scenarios where users expect real-time uploads of new PDFs. 2) The iterative chain-of-retrieval procedure incurs extra time delay compared to classic RAG. This is anticipated and Snell et al. (2024) points out that scaling inference computation is more effective than scaling model parameters. 3) Different from GraphRAG (Edge et al., 2024) which can pre-parse any free-form texts, NeuSym-RAG requires that the external documents exhibit implicit structures or layouts. And PDF files in AI research naturally conform to this constraint. Thus, integrating the two retrieval paradigms can maximize the utilization of the inherent advantages of semi-structured documents. 4) Currently, AIRQA-REAL are limited to the domain of AI research papers. We are actively working on expanding our efforts to other vertical domains, including finance and law.",
+            "translation": "作者列出四点局限：第一，高精度 PDF 解析和编码耗时，尤其需要更强 OCR 时；预先存入库的文档适合一次性预处理，实时上传体验可能较差。第二，多轮检索比经典 RAG 增加响应延迟。第三，方法依赖文档具有可利用的结构或版式。第四，AIRQA-REAL 目前主要覆盖 AI 研究论文，跨领域效果仍需检验。",
+            "explanation": "我们的论文常含复杂曲线、扫描图和不规则表格，解析成本与误差都可能更高。平台可把摄取和索引放在离线流程，交互时使用已处理证据；同时分别报告检索耗时、图表解析失败率与领域抽取质量，避免只展示最终问答准确率。"
+          }
+        ]
+      },
+      {
+        "id": "ethics",
+        "titleOriginal": "Ethics Statement",
+        "titleTranslated": "伦理声明",
+        "overview": "作者交代问答数据来源、许可、隐私范围与研究规范。该段属于正文后的声明，数据集再利用时应另行核查各源的许可条件。",
+        "paragraphs": [
+          {
+            "id": "eth1",
+            "page": 9,
+            "original": "All papers utilized in the construction of our curated Q&A dataset, AIRQA-REAL, are sourced from the websites ACL Anthology 3, arXiv.org 4, and OpenReview.net 5, which are all licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). The use of these materials complies fully with their licensing terms, strictly for academic and research purposes. No private, sensitive, or personally identifiable information is used in this work. The study adheres to the ethical guidelines outlined by ACL, ensuring integrity, transparency, and reproducibility.",
+            "translation": "作者称 AIRQA-REAL 所用论文来自 ACL Anthology、arXiv 和 OpenReview，并按 CC BY 4.0 条款用于学术研究；研究未使用私人、敏感或可识别个人的信息，并遵循 ACL 的伦理规范。",
+            "explanation": "对我们的文献知识库，公开可访问与允许整篇再发布是两件事。每篇论文应单独记录来源和许可。此页对南京大学硕士论文只提供官方入口与原创导读，因为尚未确认允许复制全文及译文的许可。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "polak-morgan-chatextract-2024",
+    "titleOriginal": "Extracting accurate materials data from research papers with conversational language models and prompt engineering",
+    "titleTranslated": "利用对话式语言模型与提示工程从研究论文中准确提取材料数据",
+    "year": 2024,
+    "type": "期刊论文",
+    "venue": "Nature Communications 15, 1569 (2024)",
+    "level": "同行评审期刊（不适用会议分级）",
+    "authors": [
+      "Maciej P. Polak",
+      "Dane Morgan"
+    ],
+    "paperUrl": "https://doi.org/10.1038/s41467-024-45914-8",
+    "pdfUrl": "./papers/ChatExtract_NatureCommunications_2024.pdf",
+    "license": "CC BY 4.0（原文可署名共享和改编；中文翻译及讲解为本站新增内容）",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "tags": [
+      "文献数据挖掘",
+      "大语言模型",
+      "ChatExtract",
+      "提示工程",
+      "信息抽取",
+      "数据治理",
+      "材料科学",
+      "评测方法"
+    ],
+    "summary": "作者提出 ChatExtract：用对话式大模型筛选含目标数据的句子，再提取“材料—数值—单位”三元组，对多值句进行追问核验。论文通过体积模量人工标注集、追问和对话记忆消融实验，以及金属玻璃临界冷却速率和高熵合金屈服强度数据库展示效果。对本项目的直接启发是构建可核验的数据抽取与治理流程；将其扩展到器件结构、工艺和测试条件等 35 表关系仍需单独设计与验证。",
+    "sourceNote": "原文：Polak, M. P. & Morgan, D. Nature Communications 15, 1569 (2024), DOI 10.1038/s41467-024-45914-8。英文节选和页码据该文官方 PDF 核对；页码为 PDF 印刷页码 1–11。节选按段落主题组织，并非论文全文。论文末页声明采用 CC BY 4.0；转载、翻译须保留作者与出处，注明改编，第三方材料以原文标示为准。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Abstract and Introduction",
+        "titleTranslated": "研究问题与核心思路",
+        "overview": "以低准备成本获取可用的材料性质数据，同时抑制语言模型把无数据文本误判为数据或编造数值。论文的直接目标是材料—数值—单位三元组。",
+        "paragraphs": [
+          {
+            "id": "problem-1",
+            "page": 1,
+            "original": "In this work, we propose the ChatExtract method that can fully automate very accurate data extraction with minimal initial effort and background, using an advanced conversational LLM.",
+            "translation": "在这项工作中，作者提出 ChatExtract 方法，借助先进的对话式大语言模型，以较少的前期投入和专业准备实现高准确度的自动化数据提取。",
+            "explanation": "作者想减少为每种材料性质重写规则或训练专门模型的成本。这里的“自动化”指论文设定的抽取任务与后处理流程，并不等于无需校验原文、数据标准化或人工构建评测真值。"
+          },
+          {
+            "id": "problem-2",
+            "page": 2,
+            "original": "In this paper we demonstrate that using conversational LLMs such as ChatGPT in a zero-shot fashion with a well-engineered set of prompts can be a flexible, accurate, and efficient method of extraction of materials properties in the form of the triplet Material, Value, Unit.",
+            "translation": "论文表明，以零样本方式使用 ChatGPT 等对话式大模型，并设计好一组提示词，可以灵活、准确且高效地提取“材料、数值、单位”形式的材料性质。",
+            "explanation": "“零样本”是没有针对目标性质再训练模型，不意味着没有人工设计提示、整理语料或制作评测集。三元组结构比我们的 35 表规范简单得多，后者还需要确定样品、器件、测试条件和不同记录之间的关系。"
+          }
+        ]
+      },
+      {
+        "id": "workflow",
+        "titleOriginal": "Description of the data extraction workflow",
+        "titleTranslated": "ChatExtract 的分步抽取流程",
+        "overview": "先把论文转成句子并判定相关性，再用标题、前一句和目标句构成短上下文；区分单值和多值情况，允许缺失，针对复杂结果逐项追问。",
+        "paragraphs": [
+          {
+            "id": "workflow-1",
+            "page": 2,
+            "original": "The initial step is preparing the data and involves gathering papers, removing html/XML syntax and dividing into sentences.",
+            "translation": "第一步是准备数据，包括收集论文、清除 HTML/XML 标记并将文本切分成句子。",
+            "explanation": "输入质量直接影响后续抽取。我们的 PDF/Markdown/结构化解析、图表标题、页码对齐和证据编号属于同一类前置工程，但因为目标字段更多，还需要保留表格、图注和跨段证据。"
+          },
+          {
+            "id": "workflow-2",
+            "page": 2,
+            "original": "This classification is crucial because, even in papers that have been extracted to be relevant by an initial keyword search, the ratio of relevant to irrelevant sentences is typically about 1:100.",
+            "translation": "这种分类至关重要，因为即使是通过关键词检索到的相关论文，真正相关与无关句子的比例通常也约为 1:100。",
+            "explanation": "若把全部内容送入昂贵的结构化抽取，成本高且容易产生误报。论文先做句子级相关性筛选。可迁移为我们按任务筛证据，但要分别测量漏掉关键段落和引入无关段落的代价。"
+          },
+          {
+            "id": "workflow-3",
+            "page": 2,
+            "original": "Then, before starting Stage (B), we expand the text on which we are operating to a passage consisting of three sentences: the paper’s title, the sentence preceding the positively classified sentence from the previous prompt, and the positive sentence itself.",
+            "translation": "开始第二阶段之前，作者把处理文本扩展成三部分：论文标题、前一步判为相关的句子的前一句，以及该相关句本身。",
+            "explanation": "目标句常有数值而没有材料名，前一句或标题可补足指代。对器件性能而言，测试温度、波长、偏压等可能离得更远，因此三句窗口不能直接照搬；应比较不同证据窗口的准确率。"
+          },
+          {
+            "id": "workflow-4",
+            "page": 3,
+            "original": "For a single-valued text, we directly ask questions about the data in the text, asking separately for the value, its unit, and the material’s name.",
+            "translation": "对于只含单个数值的文本，作者分别询问数值、单位和材料名称。",
+            "explanation": "单值句的对应关系较简单，逐字段提问即可。映射到我们的任务，可分别抽取性能数值和单位；但还需把它们绑定到具体器件、测试条件和原文证据。"
+          },
+          {
+            "id": "workflow-5",
+            "page": 3,
+            "original": "For the case of a multi-valued sentence, instead of directly asking for data, we ask the model to provide structured data in a form of a table.",
+            "translation": "对于含多个数值的句子，作者让模型先以表格形式给出结构化数据，而不是直接回答单条数据。",
+            "explanation": "多值句容易把 A 材料的性质错配给 B 材料。结构化表格使一行中的实体、数值、单位关系显式化；这与我们 35 表候选记录的思路相近，但最终还需要跨表主外键和去重检查。"
+          },
+          {
+            "id": "workflow-6",
+            "page": 3,
+            "original": "Therefore, we scrutinize each field in the provided table by asking follow-up questions (this is the redundancy of Feature (3) above) whether the data and its referencing is really included in the provided text.",
+            "translation": "因此，作者通过追问逐一检查表中的字段，确认该数据及其对应关系是否确实出现在给定文本里。",
+            "explanation": "这是论文的关键核验机制：让模型再次检查事实和对应关系。对我们的系统，应进一步把追问结果落实到可定位的原文证据，并对单位、条件、实体关联做程序校验；追问本身不能替代独立真值。"
+          }
+        ]
+      },
+      {
+        "id": "evaluation",
+        "titleOriginal": "Performance evaluation and model comparison",
+        "titleTranslated": "评测设计与消融实验",
+        "overview": "作者人工标注体积模量样本作为真值，再比较完整流程、去掉追问、去掉对话记忆等设置，区分精确率与召回率。",
+        "paragraphs": [
+          {
+            "id": "evaluation-1",
+            "page": 3,
+            "original": "We manually extracted data until we reached 100 relevant sentences, during which a corresponding number of 9164 irrelevant sentences (not containing data) was also labeled.",
+            "translation": "作者人工提取数据，直到收集到 100 个相关句子；同时也标注了 9164 个不含目标数据的无关句子。",
+            "explanation": "这不仅评估“已知含数据的句子能否抽对”，也考察大量无关文本会产生多少误报。后续作者先用数字规则将无关句缩至 1912 条用于模型评测；100 个相关句共含 179 个三元组。我们制作评测集时也要纳入负例。"
+          },
+          {
+            "id": "evaluation-2",
+            "page": 5,
+            "original": "The best LLM (ChatGPT-4) achieved 90.8% precision at 87.7% recall, which is very impressive for a zero-shot approach that does not involve any fine-tuning.",
+            "translation": "表现最好的模型 ChatGPT-4 取得 90.8% 的精确率和 87.7% 的召回率；对于无需微调的零样本方法，这是很高的结果。",
+            "explanation": "精确率表示系统报出的三元组里有多少正确，召回率表示人工真值里的三元组有多少被找回。这是特定体积模量评测集和当时模型版本上的结果，不能直接当作红外器件 35 表抽取的预期分数。"
+          },
+          {
+            "id": "evaluation-3",
+            "page": 5,
+            "original": "Specifically, removing follow-up questions decreases the overall precision to just 42.7% and 26.5% for ChatGPT-4 and ChatGPT-3.5, respectively, from the values of 90.8% and 70.1%, respectively, resulting from a full ChatExtract workflow.",
+            "translation": "具体来说，去掉追问后，ChatGPT-4 和 ChatGPT-3.5 的总体精确率分别从完整流程的 90.8% 和 70.1% 降到 42.7% 和 26.5%。",
+            "explanation": "这是消融证据，表明逐项追问主要在大量无数据文本上减少虚构结果。不过追问会影响成本和召回率，因此我们的系统应把无追问、统一追问、针对高风险字段追问作为可比较方案。"
+          },
+          {
+            "id": "evaluation-4",
+            "page": 5,
+            "original": "However, there was a significant loss in recall in all categories (e.g., overall recall dropped by 10.7% to 54.7%).",
+            "translation": "然而，去掉连续对话记忆后，各类结果的召回率都明显下降，例如总体召回率下降 10.7 个百分点至 54.7%。",
+            "explanation": "这里的比较是对 ChatGPT-3.5 的“每次提示重新开对话”消融，而不是证明所有多智能体拆分都会降分。可迁移的结论是：若模块间传递上下文不完整，核验可能误删正确结果；需要设计清楚状态与证据的传递。"
+          }
+        ]
+      },
+      {
+        "id": "tables-figures",
+        "titleOriginal": "Application to tables and figures",
+        "titleTranslated": "表格与图像的处理边界",
+        "overview": "表格可以直接参与结构化抽取，图像仅做相关性分类并留待人工提取；两者不能混同。",
+        "paragraphs": [
+          {
+            "id": "tables-figures-1",
+            "page": 6,
+            "original": "Using ChatExtract we were able to achieve a precision and recall for table classification of 95% and 98%, respectively. The precision and recall when counting structured data extraction for individual datapoints reached 91% and 89%, respectively.",
+            "translation": "使用 ChatExtract 时，表格相关性分类的精确率和召回率分别为 95% 和 98%；按单个数据点计算的结构化抽取精确率和召回率分别为 91% 和 89%。",
+            "explanation": "前一组分数衡量“找对表”，后一组衡量“表里的数据点抽对”。论文说明 XML 转文本时的表格格式损坏是主要误差来源之一；我们的平台应分别记录表格定位、解析和字段抽取的质量。"
+          },
+          {
+            "id": "tables-figures-2",
+            "page": 6,
+            "original": "While these results are very encouraging, it is worth noting that this is not full data extraction from figures, which is a very challenging task overall.",
+            "translation": "尽管这些结果很有希望，但作者明确指出，这并不是从图中完整提取数据，而图像数据提取整体上仍是非常困难的任务。",
+            "explanation": "论文对图像报告的是相关性分类（精确率 80%、召回率 82%），随后下载图片供人工处理。我们的视觉模型若读取曲线或图内数值，那是额外能力，必须单独标注与评估。"
+          }
+        ]
+      },
+      {
+        "id": "database",
+        "titleOriginal": "Different types of databases; Results of real-life data extraction",
+        "titleTranslated": "数据库层次与真实场景结果",
+        "overview": "将抽取结果区分为原始、清洗和标准化数据库，再在两类材料性质上验证规模化构建。标准化数据更适合下游计算，但会丢弃范围值、材料族等非精确记录。",
+        "paragraphs": [
+          {
+            "id": "database-1",
+            "page": 7,
+            "original": "A standardized database facilitates easy interpretation and usage by computer codes and might be well-suited to, e.g., machine learning analysis.",
+            "translation": "标准化数据库便于计算程序解释和使用，也可能很适合机器学习分析。",
+            "explanation": "关键是从“文献提到过某值”走到“机器可比较的数值记录”。对红外器件性能预测，至少要统一单位、目标定义、器件归属和测试条件；只做单位换算仍不足以保证样本可比。"
+          },
+          {
+            "id": "database-2",
+            "page": 7,
+            "original": "While the cleaned database can be done automatically, the standardized database may require some manual post-processing of the data extracted with the ChatExtract method.",
+            "translation": "清洗数据库可以自动完成，而标准化数据库可能需要对 ChatExtract 的抽取结果做一些人工后处理。",
+            "explanation": "去除同一篇论文内部重复三元组相对明确；把材料族、范围数值、成分写法变为可机器学习的标准记录需要更多判断。我们可把 35 表中的原始候选、审定记录和建模样本分层保留，避免过早删掉有价值的原始证据。"
+          },
+          {
+            "id": "database-3",
+            "page": 7,
+            "original": "To obtain source research articles we performed a search query “bulk metallic glass” + “critical cooling rate” from Elsevier’s ScienceDirect database which returned 684 papers, consisting of 110126 sentences.",
+            "translation": "作者在 Elsevier 的 ScienceDirect 中以“块体金属玻璃”加“临界冷却速率”检索，得到 684 篇论文，共 110126 个句子。",
+            "explanation": "这说明文献检索范围、入库语料和抽取结果是三种不同数量。论文还在该真实场景中以人工数据库比较，原始结果 634 条、精确率 76.9%、召回率 63.1%；不要只看较高的基准集分数。"
+          },
+          {
+            "id": "database-4",
+            "page": 8,
+            "original": "The final standardized database obtained with ChatExtract consists of 557 datapoints. Duplicate values originating from within a single paper have already been removed for the cleaned database, but duplicate triplets originating from different papers are still present.",
+            "translation": "ChatExtract 得到的最终标准化数据库包含 557 个数据点。清洗阶段已经去掉同一论文内部的重复值，但来自不同论文的重复三元组仍被保留。",
+            "explanation": "跨论文相同数值不一定是无意义重复，可能反映不同来源的报道频次；但机器学习划分训练集和测试集时需检查它们是否源自同一实验或互相转引，以免信息泄漏。应保留论文来源与出处链。"
+          },
+          {
+            "id": "database-5",
+            "page": 8,
+            "original": "The search returned 4029 research papers consisting of 840431 sentences. 10269 raw data points were extracted. The cleaned database consisted of 8900 datapoints.",
+            "translation": "该检索得到 4029 篇论文，共 840431 个句子；作者提取出 10269 个原始数据点，清洗后保留 8900 个。",
+            "explanation": "这是高熵合金屈服强度案例，与前面的临界冷却速率案例不同。论文后续标准化并筛选出 2442 个高熵合金屈服强度值，但该案例没有现成真值数据库，因此规模大不等于每条都已被独立验证。"
+          }
+        ]
+      },
+      {
+        "id": "limits",
+        "titleOriginal": "Generalization and Methods",
+        "titleTranslated": "向复杂条件扩展及迁移边界",
+        "overview": "作者讨论把性质三元组扩展成包含温度、压力等条件的多元组，但明确没有评估这种扩展的准确性。论文的真值匹配规则也值得借鉴。",
+        "paragraphs": [
+          {
+            "id": "limits-1",
+            "page": 8,
+            "original": "The second category is where we want a property value when some other property conditions hold, for example, the initial property should be considered at a certain temperature and pressure.",
+            "translation": "第二类扩展是只在其他性质条件满足时才取目标性质值，例如要求该性质对应特定温度和压力。",
+            "explanation": "这非常接近我们的性能数据问题：材料和器件相同，测试温度、波长、偏压不同，性能值不能混为一个样本。可把“器件—条件—性能—证据”作为目标多元组，再映射到 35 表。"
+          },
+          {
+            "id": "limits-2",
+            "page": 9,
+            "original": "This approach could be expanded into extracting non-numerical data as well, such as sample crystalinity or processing conditions. While these generalizations are formally straightforward we have made no assessment of their accuracy in this work, and some changes to ChatExtract might be needed to implement them effectively.",
+            "translation": "这种方法也可扩展到样品结晶性或工艺条件等非数值数据。然而，虽然形式上的推广直接，作者并未在本文评估这些扩展的准确性；有效实现可能需要修改 ChatExtract。",
+            "explanation": "这是对课题定位最重要的边界。论文没有证明复杂工艺、器件结构和测试条件能像材料—数值—单位三元组那样准确抽出。我们的创新可以落在关系抽取、跨源对齐、证据核验及面向建模的数据治理，并用自建真值集分别验证。"
+          },
+          {
+            "id": "limits-3",
+            "page": 9,
+            "original": "First, equivalent triplets had to have identical units and values (if uncertainty was present, it did not have to be extracted, but if it was extracted it had to be extracted properly as well).",
+            "translation": "首先，被判为等价的三元组，其单位与数值必须一致；原文若有不确定度，可以不抽，但一旦抽出也必须正确。",
+            "explanation": "作者采用严格匹配，使精确率和召回率更可信。我们的评测也应提前定义字段级、记录级和关系级匹配规则，以及单位换算、范围值和缺失条件如何计分，避免事后按结果调整标准。"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nju-song-ner-2024",
+    "titleOriginal": "基于数据增强与上下文学习的命名实体识别研究",
+    "titleTranslated": "Research on Named Entity Recognition based on Data Augmentation and In-Context Learning",
+    "year": 2024,
+    "type": "硕士学位论文",
+    "venue": "南京大学计算机科学与技术系",
+    "level": "学位论文（不适用会议分级）",
+    "authors": [
+      "宋斯涵"
+    ],
+    "paperUrl": "https://ai.nju.edu.cn/rinc/publish/graduate.html",
+    "pdfUrl": "https://ai.nju.edu.cn/rinc/publish/download/2024graduate/MG21330038ssh1.pdf",
+    "license": "公开可访问；未见允许再发布全文或译文的开放许可",
+    "licenseUrl": "",
+    "tags": [
+      "命名实体识别",
+      "数据增强",
+      "上下文学习",
+      "信息抽取",
+      "硕士论文",
+      "系统实现"
+    ],
+    "summary": "南京大学 2024 年计算机科学与技术硕士论文，导师申富饶。论文围绕命名实体识别中标注数据稀缺和大模型上下文学习效果不佳两个问题，提出 RoPDA 数据增强方法与 CoTIS-NER 上下文学习方法，并实现命名实体识别系统。它提供提高实体识别质量的思路；将其用于我们的文献 35 表，还须另行解决字段证据、实体关联、单位规范和记录校验。",
+    "sourceNote": "来源：南京大学 RINC 课题组公开论文列表及原文 PDF。论文原文为中文，封面附英文题目；封面日期为 2024 年 5 月 27 日。本页提供官方 PDF 入口与原创章节导读。论文虽标为“密级：公开”，但 PDF 中未见明确开放再利用许可，因此本仓库不复制其全文或全文译文。请从官方 PDF 阅读原文。",
+    "sections": [
+      {
+        "id": "ch1",
+        "titleOriginal": "第一章 绪论",
+        "titleTranslated": "Chapter 1 Introduction",
+        "overview": "交代命名实体识别的用途，以及两个核心困难：标注数据不足、语言模型用少量示例识别实体的效果不稳定。阅读时可对照我们 35 表中哪些实体或字段最缺标注样本。",
+        "paragraphs": []
+      },
+      {
+        "id": "ch2",
+        "titleOriginal": "第二章 相关工作",
+        "titleTranslated": "Chapter 2 Related Work",
+        "overview": "介绍命名实体识别、预训练模型、提示学习和上下文学习。它帮助区分领域词典/序列标注、微调与不调参数的示例提示各自承担什么任务。",
+        "paragraphs": []
+      },
+      {
+        "id": "ch3",
+        "titleOriginal": "第三章 基于数据增强的命名实体识别算法",
+        "titleTranslated": "Chapter 3 NER with Data Augmentation",
+        "overview": "介绍 RoPDA：同时扩充实体与上下文，利用自一致性筛除低质量增强样本，并通过对比及消融实验检验效果。对小规模专业文献标注集有参考意义。",
+        "paragraphs": []
+      },
+      {
+        "id": "ch4",
+        "titleOriginal": "第四章 基于上下文学习的命名实体识别算法",
+        "titleTranslated": "Chapter 4 NER with In-Context Learning",
+        "overview": "介绍 CoTIS-NER：把识别任务拆为连续子问题，结合负样本推理信息与示例选择。可参考如何为不同论文证据挑选更合适的少样本演示，而不是只按文本相似度取例子。",
+        "paragraphs": []
+      },
+      {
+        "id": "ch5",
+        "titleOriginal": "第五章 命名实体识别系统",
+        "titleTranslated": "Chapter 5 Named Entity Recognition System",
+        "overview": "介绍需求、架构、实现和界面展示。作为软件工程硕士论文，可以重点看方法研究怎样转成可运行系统及系统章节怎样组织。",
+        "paragraphs": []
+      },
+      {
+        "id": "ch6",
+        "titleOriginal": "第六章 总结与展望",
+        "titleTranslated": "Chapter 6 Conclusion and Future Work",
+        "overview": "总结方法及系统贡献。注意其评价对象主要是实体识别；35 表候选记录的关系归属、跨任务合并与来源追溯还需要独立验证。",
+        "paragraphs": []
+      }
+    ]
+  }
+]
