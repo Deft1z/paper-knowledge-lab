@@ -3728,10 +3728,10 @@
   {
     "id": "local-efeea4a57a34baf5",
     "titleOriginal": "Reading Order Matters: Information Extraction from Visually-rich Documents by Token Path Prediction",
-    "titleTranslated": "",
+    "titleTranslated": "阅读顺序很重要：通过词元路径预测从视觉信息丰富的文档中抽取信息",
     "year": 2023,
     "type": "论文",
-    "venue": "EMNLP",
+    "venue": "EMNLP 2023",
     "level": "待核对",
     "authors": [
       "Chong Zhang†∗, Ya Guo, Yi Tu, Huan Chen, Jinyang Tang,"
@@ -3746,14 +3746,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EMNLP_2023.emnlp-main.846.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "论文指出扫描文档的 OCR 结果常打乱阅读顺序，使依赖顺序标签的实体识别发生错误。作者把词元视为图节点，通过预测词元路径还原实体，并在更贴近扫描文档的基准上评估。它提醒我们先检查 PDF 文字层的阅读顺序，再评价后续抽取模型。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EMNLP_2023.emnlp-main.846.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "扫描 PDF 的 OCR 顺序可能不等于人类阅读顺序，按顺序打 BIO 标签的实体识别会受影响。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "Token Path Prediction 将文档词元组成有向图，以词元之间的路径表示一个实体，而不强依赖输入顺序。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "摘要称作者构造了修订后的扫描文档基准并验证方法有效；具体分数须看正文实验。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "把 PDF 解析顺序作为数据质量指标；抽取错误应区分来源于 OCR 排序、实体识别还是 35 表映射。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EMNLP_2023.emnlp-main.846.pdf",
     "sha256": "efeea4a57a34baf5fb674e318fbec98a70f30d89536dc7649cfbed87268a971b",
     "sizeBytes": 2399306,
     "pageCount": 15,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "ACL 首页作者行，待分词核对",
@@ -4057,10 +4086,10 @@
   {
     "id": "local-65e5745f378650d2",
     "titleOriginal": "Query-driven Document-level Scientific Evidence Extraction from Biomedical Studies",
-    "titleTranslated": "",
+    "titleTranslated": "面向问题的生物医学研究文档级科学证据抽取",
     "year": 2025,
     "type": "论文",
-    "venue": "ACL",
+    "venue": "ACL 2025",
     "level": "待核对",
     "authors": [
       "Massimiliano Pronesti,2, Joao Bettencourt-Silva, Paul Flanagan, Alessandra Pascale,"
@@ -4075,14 +4104,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1359.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "论文研究如何针对具体临床问题，从完整研究论文中抽取结论证据，尤其关注不同研究之间的冲突。作者构建含 202 张已标注森林图及关联研究全文的数据集，并提出检索增强方法 URCA；摘要报告 F1 相对现有方法最多提高 10.3%。对本课题，核心启发是先明确要回答的性能问题，再检索相关证据和测试条件。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1359.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "科学证据的有效性依赖具体研究问题；不同论文可能得出表面冲突的结论。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "用森林图、研究问题、全文和研究级结论构建数据集，并用 URCA 检索增强框架抽取问题相关证据。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "摘要列出 202 张标注森林图，报告任务 F1 最多提高 10.3%；这一数值针对医学证据抽取，不能直接迁移为材料领域性能指标。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "可以把“某类器件在某测试条件下性能如何”定义为问题，再抽取论文中支持结论的样品、测试条件和数值。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1359.pdf",
     "sha256": "65e5745f378650d2efb82fb8ae7ae9ae42762d6fc057a0774ba909bce56a617c",
     "sizeBytes": 4586849,
     "pageCount": 18,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "ACL 首页作者行，待分词核对",
@@ -4131,10 +4189,10 @@
   {
     "id": "local-7e63ba73749f4003",
     "titleOriginal": "Information Extraction from Visually Rich Documents using LLM-based Organization of Documents into Independent Textual Segments",
-    "titleTranslated": "",
+    "titleTranslated": "利用大模型把文档组织成独立语义块以抽取视觉信息丰富文档中的信息",
     "year": 2025,
     "type": "论文",
-    "venue": "ACL",
+    "venue": "ACL 2025",
     "level": "待核对",
     "authors": [
       "Aniket Bhattacharyya, Anurag Tripathi, Ujjal Das, Archan Karmakar, Amit Pathak, Maneesh Gupta"
@@ -4149,14 +4207,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.844.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "BLOCKIE 将版式复杂的文档组织成局部、可复用的语义文本块，再分别抽取信息。论文指出纯文本生成模型容易忽视布局线索，摘要报告在公开视觉文档基准上 F1 提高约 1—3 个百分点，并对未见过的版式表现出一定稳健性。对科学论文的表格、图注与正文，可借鉴其先组织证据块再抽取的思想。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.844.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；研究对象主要是表单等视觉文档，迁移到论文须另行验证。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "文档布局携带关系线索，但生成式模型读扁平化文字时可能失去这些线索。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "先把文档拆为局部语义块，再让语言模型对块进行相对独立的抽取与推理。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "摘要报告多个公开视觉文档基准的 F1 改善约 1—3 个百分点，并关注未见过的文档格式。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "对论文中的表格、图注和相邻正文建立带页码的语义块，再抽取字段；尤其需保留表头与单元格对应关系。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.844.pdf",
     "sha256": "7e63ba73749f4003ad702fbdb2573c711d6fd8d7754a23b3610e3c12d88bb67e",
     "sizeBytes": 5147302,
     "pageCount": 16,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "ACL 首页作者行，待分词核对",
@@ -4203,10 +4290,10 @@
   {
     "id": "local-ebccc216a95407b8",
     "titleOriginal": "SciEvent: Benchmarking Multi-domain Scientific Event Extraction",
-    "titleTranslated": "",
+    "titleTranslated": "SciEvent：跨领域科学事件抽取基准",
     "year": 2025,
     "type": "论文",
-    "venue": "EMNLP",
+    "venue": "EMNLP 2025",
     "level": "待核对",
     "authors": [
       "Bofu Dong, Pritesh Shah, Sumedh Sonawane, Tiyasha Banerjee, Erin Brady"
@@ -4221,14 +4308,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.871.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "SciEvent 认为孤立的实体—关系三元组会丢失研究活动的上下文，甚至使跨论文结论看起来矛盾。作者将 500 篇、五个领域的摘要标注为背景、方法、结果和结论等事件片段，并抽取触发词与论元。它提示 35 表规范除了值与实体，还要记录结论对应的实验过程与适用条件。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.871.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "只保留实体和二元关系，容易把研究背景、方法及结果拆散，造成跨论文比较失真。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "统一事件模式先划分背景、方法、结果、结论片段，再抽取事件触发词及细粒度论元。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "摘要列出五领域 500 篇人工标注摘要，并指出当前模型与人工表现仍有差距。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "把生长、制备、测试与性能报告视为有条件的事件，而不只存孤立数值；跨源合并时比较事件角色和条件。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.871.pdf",
     "sha256": "ebccc216a95407b858e847ae141d810c12bde6852fcdb04c72b8fb7b63acd259",
     "sizeBytes": 2004024,
     "pageCount": 31,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "ACL 首页作者行，待分词核对",
@@ -4388,10 +4504,10 @@
   {
     "id": "local-8844640e95221c09",
     "titleOriginal": "EXSTRUCTINY: A Benchmark for Schema-Variable Structured Information Extraction from Document Images",
-    "titleTranslated": "",
+    "titleTranslated": "EXSTRUCTINY：面向可变模式文档图像结构化信息抽取的基准",
     "year": 2026,
     "type": "论文",
-    "venue": "ACL",
+    "venue": "EACL 2026",
     "level": "待核对",
     "authors": [],
     "paperUrl": "https://aclanthology.org/2026.eacl-long.265/",
@@ -4404,14 +4520,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EACL_2026.eacl-long.265.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "论文指出现有视觉文档基准通常实体类型窄、查询简单，难以评价面对不同文档和灵活字段规范的结构化抽取。EXSTRUCTINY 结合人工与经人工验证的合成样本，统一实体、关系和视觉问答场景。其分析强调模式适配、问题欠明确和答案定位仍是视觉语言模型的困难。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EACL_2026.eacl-long.265.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "真实文档的类型和目标字段会变化，固定少量字段的基准不足以检验模式适配能力。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "作者构造覆盖多类文档和抽取场景的图像基准，结合人工样本与人工核验的合成样本。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "首页摘要总结开放与封闭视觉语言模型在模式适配、欠明确查询和答案定位方面的困难。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "为 35 表设计不同字段子集和不同文献版式的测试集，分别测模型是否找到正确字段、正确证据及正确归属。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EACL_2026.eacl-long.265.pdf",
     "sha256": "8844640e95221c0937af10a7b2ec579f761da61728cba4f3a201665debb7f9f6",
     "sizeBytes": 1691303,
     "pageCount": 20,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "待核对",
@@ -4423,10 +4568,10 @@
   {
     "id": "local-b8efc9d23442367e",
     "titleOriginal": "ANABENCH For Enhancing Scientific Table & Figure Analysis",
-    "titleTranslated": "",
+    "titleTranslated": "ANABENCH：促进科学表格与图像分析的基准",
     "year": 2026,
     "type": "论文",
-    "venue": "EMNLP",
+    "venue": "EMNLP 2026",
     "level": "待核对",
     "authors": [
       "Xuehang Guo Zhiyong Lu Tom Hope Qingyun Wang"
@@ -4441,14 +4586,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EMNLP_2026.emnlp-main.1454.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "论文构建包含九个科学领域、63178 个实例的科学表格与图像分析基准，并提出由规划、专家、求解和评审四类角色组成的 ANAGENT。摘要报告在训练前后设置下均有改善，同时揭示复杂图表推理对任务分解和上下文理解的依赖。它可供本课题借鉴图表分析的任务划分，但不能据此认定 35 表抽取必须使用多智能体或强化学习。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EMNLP_2026.emnlp-main.1454.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "跨领域科学图表格式复杂，问题往往需要整合多处证据和领域背景。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "ANABENCH 按七个复杂度维度组织任务；ANAGENT 使用规划、专家检索、求解及评审四类角色。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "摘要报告九领域 63178 个实例，并给出训练前后设置下的性能提升；这些结果属于图表分析基准。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "可把图中数值读出、曲线标签匹配、器件归属判断分开评测；只有单一流程失败的环节才考虑专门角色。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EMNLP_2026.emnlp-main.1454.pdf",
     "sha256": "b8efc9d23442367e250cda005f1dc8fcc275ec92f81d36eed95e0d552933186b",
     "sizeBytes": 48870273,
     "pageCount": 71,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "ACL 首页作者行，待分词核对",
@@ -8213,10 +8387,10 @@
   {
     "id": "local-ae5715f5f31c152d",
     "titleOriginal": "S2abEL: A Dataset for Entity Linking from Scientific Tables",
-    "titleTranslated": "",
+    "titleTranslated": "S2abEL：科学论文表格实体链接数据集",
     "year": 2023,
     "type": "论文",
-    "venue": "EMNLP",
+    "venue": "EMNLP 2023",
     "level": "待核对",
     "authors": [
       "Yuze Lou ∗, Bailey Kuehl, Erin Bransom,"
@@ -8229,14 +8403,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：近五年顶会顶刊_20261130/IE_2023_EMNLP_S2abEL.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "论文针对表格单元格名称如何映射到知识库实体，构建了含 732 张表、8429 个单元格的人工标注数据集。作者指出科学知识库常不完整，表格中的名称需结合论文正文才能消歧；所给基线优于通用表格实体链接方法，但仍低于人工表现。对本课题，跨论文同名样品和器件的合并应有证据和拒绝链接机制。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：近五年顶会顶刊_20261130/IE_2023_EMNLP_S2abEL.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；其数据集为机器学习结果表，迁移到器件文献需另行验证。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "科学表格里的名称不一定能直接与知识库条目对应，也可能根本不在现有知识库中。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "建立单元格类型、来源和实体链接的人工标注集，并设计适应知识库外提及的神经基线。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "摘要给出 732 张表、8429 个单元格；最佳基线仍低于人工表现。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "35 表中的材料、样品、器件名要区分同名异物和不同名同物，允许“不确定/不链接”，并保存表格与正文证据。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "近五年顶会顶刊_20261130/IE_2023_EMNLP_S2abEL.pdf",
     "sha256": "ae5715f5f31c152d3a159b3cf3b067d2671a549012bf04ffe71034942532806a",
     "sizeBytes": 882586,
     "pageCount": 13,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "ACL 首页作者行，待分词核对",
@@ -8248,10 +8451,10 @@
   {
     "id": "local-661d4ea40f9109f0",
     "titleOriginal": "ARXIVDIGESTABLES: Synthesizing Scientific Literature into Tables using Language Models Benjamin Newman♠* Yoonjoo Lee♡∗",
-    "titleTranslated": "",
+    "titleTranslated": "ARXIVDIGESTABLES：利用语言模型将科学文献综合成表格",
     "year": 2024,
     "type": "论文",
-    "venue": "EMNLP",
+    "venue": "EMNLP 2024",
     "level": "待核对",
     "authors": [],
     "paperUrl": "https://aclanthology.org/2024.emnlp-main.538/",
@@ -8262,14 +8465,43 @@
       "信息抽取",
       "研究阅读"
     ],
-    "summary": "目录已收录，详细内容与逐段讲解待整理。",
-    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：近五年顶会顶刊_20261130/IE_2024_EMNLP_ArxivDIGESTables.pdf。原文入口依据已有项目资料关联，访问状态可能变化。",
-    "sections": [],
+    "summary": "论文把跨论文综述表的生成拆为“确定比较字段”和“为每篇论文填写字段值”两步，并构建 2228 张综述表、涉及 7542 篇论文的数据集。作者设计了对齐同义字段的评价方法，并发现表题和正文引用等额外上下文有助于生成。其任务是综述表综合，不等同于从单篇论文抽取 35 表实验记录，但可借鉴字段规范设计和跨论文可比性评价。",
+    "sourceNote": "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。本地文件：近五年顶会顶刊_20261130/IE_2024_EMNLP_ArxivDIGESTables.pdf。原文入口依据已有项目资料关联，访问状态可能变化。 导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {
+        "id": "problem",
+        "titleOriginal": "Research problem",
+        "titleTranslated": "研究问题",
+        "overview": "不同论文的比较维度可能同义异名，自动生成综述表要先确定字段，再填各论文取值。",
+        "paragraphs": []
+      },
+      {
+        "id": "method",
+        "titleOriginal": "Method",
+        "titleTranslated": "方法",
+        "overview": "将任务拆成模式生成和值生成，并提出对齐不同表述的自动评价方法。",
+        "paragraphs": []
+      },
+      {
+        "id": "evidence",
+        "titleOriginal": "Evidence",
+        "titleTranslated": "结果证据",
+        "overview": "摘要报告 2228 张综述表涉及 7542 篇论文；补充表题与正文引用有助于生成质量。",
+        "paragraphs": []
+      },
+      {
+        "id": "transfer",
+        "titleOriginal": "For our project",
+        "titleTranslated": "对本课题的启发",
+        "overview": "35 表是预先确定的模式；可借鉴其同义字段对齐评价，但实际抽取还须逐条核验样品与测试条件。",
+        "paragraphs": []
+      }
+    ],
     "sourcePath": "近五年顶会顶刊_20261130/IE_2024_EMNLP_ArxivDIGESTables.pdf",
     "sha256": "661d4ea40f9109f0518ccef8a91b14a705e31ec41cc9bef23e2795cf5c344880",
     "sizeBytes": 1745359,
     "pageCount": 20,
-    "contentStatus": "目录收录",
+    "contentStatus": "摘要导读",
     "metadataStatus": {
       "title": "ACL 首页题名",
       "authors": "待核对",
