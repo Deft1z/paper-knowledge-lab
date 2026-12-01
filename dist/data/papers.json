@@ -2201,12 +2201,19 @@
     "venue": "npj Computational Materials, 2022",
     "level": "待核对",
     "authors": [
-      "Weiren Wang"
+      "Weiren Wang",
+      "Xue Jiang",
+      "Shaohan Tian",
+      "Pei Liu",
+      "Depeng Dang",
+      "Yanjing Su",
+      "Turab Lookman",
+      "Jianxin Xie"
     ],
-    "paperUrl": "",
-    "pdfUrl": "",
-    "license": "",
-    "licenseUrl": "",
+    "paperUrl": "https://doi.org/10.1038/s41524-021-00687-2",
+    "pdfUrl": "./papers/Superalloy_TextMining_npjCompMat_2022.pdf",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "tags": [
       "待分类"
     ],

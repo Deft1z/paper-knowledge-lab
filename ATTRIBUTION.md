@@ -15,3 +15,9 @@ Maciej P. Polak, Dane Morgan. **Extracting accurate materials data from research
 ## 南京大学硕士学位论文
 
 宋斯涵，《基于数据增强与上下文学习的命名实体识别研究》，南京大学计算机科学与技术硕士学位论文，2024。[学校原文 PDF](https://ai.nju.edu.cn/rinc/publish/download/2024graduate/MG21330038ssh1.pdf)。本站仅链接原文并提供自写导读；仓库内没有该论文 PDF 副本。
+
+## Automated pipeline for superalloy data by text mining
+
+Weiren Wang, Xue Jiang, Shaohan Tian, Pei Liu, Depeng Dang, Yanjing Su, Turab Lookman, and Jianxin Xie. *npj Computational Materials* **8**, 9 (2022). [DOI 10.1038/s41524-021-00687-2](https://doi.org/10.1038/s41524-021-00687-2).
+
+原论文 PDF 第 12 页声明以 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 发布。本站保留原作者、出处和许可说明；中文译名及后续译文和讲解为改编内容。论文中如有另行标注许可的第三方素材，以其单独许可为准。

@@ -285,6 +285,11 @@
     "relativePath": "43_Superalloy_TextMining_npjCompMat_2022.pdf",
     "titleTranslated": "通过文本挖掘自动构建高温合金数据的流程",
     "venue": "npj Computational Materials, 2022",
+    "authors": ["Weiren Wang", "Xue Jiang", "Shaohan Tian", "Pei Liu", "Depeng Dang", "Yanjing Su", "Turab Lookman", "Jianxin Xie"],
+    "paperUrl": "https://doi.org/10.1038/s41524-021-00687-2",
+    "pdfUrl": "./papers/Superalloy_TextMining_npjCompMat_2022.pdf",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
     "summary": "论文从 14425 篇高温合金文献中抽取 2531 条同时含组成和性能的记录，建立 γ′ 固溶温度预测模型，并通过合金合成与表征检验部分预测。它展示文献数据挖掘、机器学习与实验验证的完整链条，也说明最终可用的成对记录远少于论文总量。",
     "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
     "sections": [
