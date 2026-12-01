@@ -32,6 +32,15 @@ py -m http.server 8000 --directory dist
 
 先在项目目录运行 `py scripts/extract-fulltext.py`。脚本读取 `参考论文` 下的 240 份不重复 PDF，把每页可提取的文字写到被 Git 忽略的 `data/private-drafts/`，并生成 `manifest.json`；重新运行会复用已经完成且哈希一致的文件。扫描件或无文字层的 PDF 会明确标为 `image_only_or_unreadable`，需要 OCR 或人工处理。提取顺序可能受双栏排版影响，不能直接视为校对后的段落。
 
+需要按版面块保留双栏顺序时，可运行 PyMuPDF 提取器：
+
+```powershell
+& .\.venv-ocr\Scripts\python.exe scripts/extract-layout-blocks.py
+& .\.venv-ocr\Scripts\python.exe scripts/extract-layout-blocks.py --path 43_Superalloy_TextMining_npjCompMat_2022.pdf --force
+```
+
+它按 `data/catalog-inventory.json` 串行处理论文，输出到被 Git 忽略的 `data/private-drafts/layout/{PDF哈希前16位}.json`，并生成 `manifest.json`。已有且哈希一致的结果会复用；`--force` 重新提取，`--path` 可只处理指定的相对路径，`--limit N` 可试跑前 N 篇。每个文本块含 `sourcePdfSha256`、从 1 开始的 `pdfPage`、`readingOrder`、以 PDF 页面左上角为原点且单位为点的 `bbox`，以及原始文本、栏位和质量提示。图像页、表格、公式及混合排版仍需对照 PDF 核对。版面块是机器抽取的候选段落，尚不是已校对的翻译或讲解。
+
 正文提取只为逐篇阅读和核对提供页码索引，不会自动生成翻译或讲解。知识库的介绍、译名和解读需对照对应论文核实，再写入网页目录；未经核对的提取文本不应标为“精读完成”。
 
 `scripts/codex-reading-drafts.py` 可以调用当前 Codex 账号，将指定论文的可读文本按页整理成双语精读草稿，输出到被 Git 忽略的 `data/private-drafts/codex-generated/`。例如：
