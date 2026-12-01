@@ -200,5 +200,138 @@
       {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告 2228 张综述表涉及 7542 篇论文；补充表题与正文引用有助于生成质量。", "paragraphs": []},
       {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "35 表是预先确定的模式；可借鉴其同义字段对齐评价，但实际抽取还须逐条核验样品与测试条件。", "paragraphs": []}
     ]
+  },
+  {
+    "relativePath": "28_Shanghai_Text_Table_Materials_Mining_2023.pdf",
+    "titleTranslated": "融合文本与表格抽取的材料科学文献挖掘方法",
+    "venue": "Computational Materials Science, 2023",
+    "summary": "作者把材料文献的文本命名实体识别、表格中的材料组成与单位抽取，以及后续性质趋势预测连接起来。以不锈钢为例，从 11058 篇论文抽取大量实体和 7970 条组成信息，再用梯度提升树预测耐腐蚀性、延展性、强度和硬度趋势。它与本课题的“文献挖掘→结构化数据→性能分析”链路最接近，但需要核对其预测标签与验证划分。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；出版社 PDF 标为保留所有权利，本站仅提供原创导读。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "材料关键信息同时出现在正文和表格，单纯文本挖掘会漏掉组成及单位。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "用领域词向量结合 SciBERT、FastText、BiLSTM 与 CRF 识别文本实体，另设表格抽取，再将筛选后的组成、方法和性质信息送入梯度提升树。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告 11058 篇不锈钢论文、7970 条组成信息及四类性质趋势预测；具体预测误差需查正文实验。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "可把正文、表格和模型训练串成可追溯链路；35 表中的组成、工艺、测试条件和性能标签必须先明确对齐规则。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "29_SciER_EMNLP_2024.pdf",
+    "titleTranslated": "SciER：科学文档中数据集、方法与任务的实体及关系抽取数据集",
+    "venue": "EMNLP 2024",
+    "authors": ["Qi Zhang", "Zhijia Chen", "Huitong Pan", "Cornelia Caragea", "Longin Jan Latecki", "Eduard Dragut"],
+    "summary": "SciER 将信息抽取标注从摘要扩展到完整论文，包含 106 篇人工标注全文、超过 2.4 万个实体和 1.2 万条关系，并设置分布外测试集。论文通过监督模型和大模型基线显示完整论文抽取仍有挑战。虽然其实体类型是数据集、方法和任务，标注与分布外评估方式可借鉴。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "只标注摘要会漏掉全文中出现的实体、别名和关系。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "建立细粒度实体与关系标注的全文数据集，并单设分布外测试集。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要列出 106 篇全文、逾 2.4 万实体和 1.2 万关系，并比较监督及大模型基线。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "35 表抽取的人工金标准应覆盖全文，并按不同论文来源或器件类型设置分布外测试。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "32_MaterioMiner_ScientificData_2024.pdf",
+    "titleTranslated": "面向工艺—结构—性能实体抽取的本体驱动文本挖掘数据集",
+    "venue": "Scientific Data, 2024",
+    "summary": "MaterioMiner 把材料力学本体概念与论文文字中的实体对应起来，由三位标注者在四篇论文中细粒度标注 179 类概念和 2191 个实体。论文还讨论组成、工艺、微结构与性能之间的因果表示及标注一致性。对本课题，重点是让 35 表规范成为标注与抽取的共享语义约束。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与背景；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "自由抽取的术语难与既有知识库或规范字段对齐。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "将材料本体和语料逐实体关联，由多人细粒度标注并检查一致性。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要给出四篇论文、179 类概念、2191 个实体；同时展示预训练模型微调的可行性。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "先给 35 表字段建立术语、本体层级和边界样例，再评估不同标注者对材料、器件、工艺和测试对象是否一致。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "33_nanoMINER_npjCompMat_2025.pdf",
+    "titleTranslated": "面向纳米材料的智能体多模态信息抽取",
+    "venue": "npj Computational Materials, 2025",
+    "summary": "nanoMINER 用 ReAct 智能体协调专门模块，结合文本与视觉信息抽取纳米材料及纳米酶数据，涉及 YOLO 和 GPT-4o。摘要报告某些纳米酶动力学参数的精确率达 0.98，并与多模态模型基线比较。对本课题可借鉴的是按图像、文本和实体关联分工，但这些模块是否必要应由红外文献误差分析决定。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "材料参数散落于文字和图像，需要跨模态关联才能形成完整记录。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "ReAct 负责协调专门智能体，视觉工具提取图像信息，大模型关联文本与视觉证据。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告纳米酶动力学参数等字段的高精确率，并与多个模型比较；0.98 只对应特定字段。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "可将图像读数、图注解析和 35 表记录关联设计为可比较模块，再通过消融实验判断是否需要多智能体。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "34_OpenScholar_Nature_2026.pdf",
+    "titleTranslated": "利用检索增强语言模型综合科学文献",
+    "venue": "Nature, 2026",
+    "summary": "OpenScholar 从 4500 万篇开放获取论文检索相关片段，并生成附引用的跨论文回答。作者构建多领域 ScholarQABench，报告 OpenScholar-8B 在多论文综合任务上的正确性优于比较系统，且引用准确率较高。它主要解决有出处的文献问答；与 35 表结构化数据挖掘互补，不能把问答正确率直接视为字段抽取正确率。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "跨大量论文做可靠综合需要检索、归因和有证据的回答。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "在大规模开放论文库上检索相关片段，再通过自反馈生成带引用的回答。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要列出 2967 个专家问题和 208 个长答案，并报告多论文综合任务上的正确性及引用指标改善。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "RAG 适合查询 35 表数据及其原文证据；抽取阶段仍需字段级来源与跨记录校验。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "38_Concrete_LLM_Extraction_npjCompMat_2026.pdf",
+    "titleTranslated": "利用大模型自动抽取混凝土材料信息学数据",
+    "venue": "npj Computational Materials, 2026",
+    "authors": ["Zhanzhao Li", "Kengran Yang", "Qiyao He", "Kai Gong"],
+    "summary": "论文用大模型从混凝土文献抽取组成、工艺和性能字段，从超过 27000 篇候选论文中筛选语料，约一小时生成近 9000 条、超过 100 个属性的记录。摘要报告字段抽取 F1 最高 0.98，并用后续机器学习分析讨论数据规模与分布外泛化。它与本课题的规范化建库和后续性能预测链路直接相关。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "实验数据散落于异构文献，缺少规模大且属性丰富的可用数据库。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "构建大模型抽取与结构化流程，把组成、工艺、性能等多类属性整理成记录，再用于机器学习分析。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告近 9000 条记录、100 多属性和最高 0.98 的抽取 F1；这些数值应对应具体字段及评价集解读。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "35 表既要看字段抽取 F1，也要看最终可训练记录数及跨论文划分下的性能预测结果。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "43_Superalloy_TextMining_npjCompMat_2022.pdf",
+    "titleTranslated": "通过文本挖掘自动构建高温合金数据的流程",
+    "venue": "npj Computational Materials, 2022",
+    "summary": "论文从 14425 篇高温合金文献中抽取 2531 条同时含组成和性能的记录，建立 γ′ 固溶温度预测模型，并通过合金合成与表征检验部分预测。它展示文献数据挖掘、机器学习与实验验证的完整链条，也说明最终可用的成对记录远少于论文总量。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "文献数据很多，但能同时确定材料组成和目标性能的记录有限。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "通过自然语言处理抽取组成与性能记录，训练预测模型，再合成和表征候选合金。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要给出 14425 篇论文、2531 条成对记录，并报告针对一种目标温度的预测和三种合金的实验检查。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "统计红外文献时应区分论文数、提及数和可训练的“结构—测试条件—性能”完整记录数。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "44_Polymer_Data_Extraction_npjCompMat_2023.pdf",
+    "titleTranslated": "从大规模聚合物文献中抽取材料性质数据的通用流程",
+    "venue": "npj Computational Materials, 2023",
+    "summary": "作者用材料领域语言模型和自然语言处理流程，从约 13 万篇聚合物论文摘要中抽取约 30 万条材料性质记录，并用于多类应用领域分析。它证明摘要级批量抽取可以扩展规模，但其输入仅是摘要；红外器件性能常依赖正文、表格和图注，不能直接照搬摘要抽取范围。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "聚合物性质信息以非机器可读文本存在，人工整理难以跟上文献规模。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "训练 MaterialsBERT，并用实体识别及后续关系处理从论文摘要抽取材料性质记录。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告约 13 万篇摘要产生约 30 万条记录，处理耗时约 60 小时。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "可把摘要抽取作为低成本召回阶段，但完整器件性能记录仍应到全文与表图中核验。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "45_Emission_Wavelength_TextMining_npjCompMat_2026.pdf",
+    "titleTranslated": "文本挖掘辅助的发射波长机器学习预测与实验验证",
+    "venue": "npj Computational Materials, 2026",
+    "authors": ["Lin Huang", "Xinyu Zhang", "Shuxing Li", "Rongjun Xie"],
+    "summary": "论文针对荧光粉领域的主晶格—掺杂元素表述和性质关系缺失问题，设计化学感知解析、主语恢复及上下文消歧流程。从 16659 篇论文抽取 6400 条材料—发射关系，报告公式抽取 F1 为 0.956、关系抽取 F1 为 0.851；后续预测 Eu²⁺ 发射波长的 R² 为 0.91，并做合成实验验证。它非常适合作为本课题“抽取质量→预测质量→实验验证”链路的参照。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "领域化学名称和性质关系常被拆散，通用 NLP 工具难直接得到可靠训练样本。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "针对领域语法解析、缺失主语恢复和上下文消歧构建抽取流程，再训练波长预测模型并做实验。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要分别给出 6400 条关系、抽取 F1、预测 R² 和约 10 nm 的实验偏差；这些指标对应不同评价环节。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "红外器件课题也要把字段抽取、可训练记录构造、预测泛化和外部验证分开报告，避免只给一个综合分数。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "47_Materials_Synthesis_Insights_ChemMaterials_2017.pdf",
+    "titleTranslated": "通过文本抽取与机器学习从科学文献中发现材料合成规律",
+    "venue": "Chemistry of Materials, 2017",
+    "summary": "论文从逾 1.2 万篇文献自动汇集金属氧化物合成参数，针对水热合成二氧化钛纳米管预测关键工艺条件，并以已知机理验证结果；还探索跨材料体系的迁移预测。它提醒本课题，工艺优化需要先明确定义可比较的工艺目标与结果，不能把不同器件流程混成同一预测任务。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "材料设计进展快，但合成条件知识仍散落在文献中，难以系统复用。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "自动抽取合成参数，针对特定水热工艺训练机器学习模型，并探索跨体系迁移。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告分析逾 1.2 万篇论文，并以已知机理和跨材料体系预测检验流程；具体性能指标需看正文。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "若研究工艺优化，应先限定器件类型、工艺步骤及目标性能，再分析文献数据是否足以支持跨论文训练。", "paragraphs": []}
+    ]
   }
 ]
