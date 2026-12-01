@@ -1,0 +1,31 @@
+{
+  "relativePath": "近五年顶会顶刊_20261130/DB_2026_KDD_PDFTableBench.pdf",
+  "sha256": "51362e4115fdd236561d2f41d24fc7f9fdb5a2df06bbafaa804242b00a675dce",
+  "titleOriginal": "Benchmarking Table Extraction from Heterogeneous Scientific PDF Documents",
+  "titleTranslated": "异构科学 PDF 文档表格抽取基准评测",
+  "authors": ["Marijan Soric", "Cécile Gracianne", "Ioana Manolescu", "Pierre Senellart"],
+  "venue": "KDD 2026",
+  "paperUrl": "https://doi.org/10.1145/3770855.3817462",
+  "license": "CC BY 4.0（PDF 第 1 页声明）",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "mainTextPages": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "referencesPages": [10, 11],
+  "readingNotes": {
+    "problem": "现有表格抽取研究常将表格检测（TD）与表格结构识别（TSR）分开，在各自数据集上报告分数。但完整流程中先检测再识别，检测错误会传递到最终表格。论文因此强调从 PDF 到可用表格的端到端评估，并要求跨异构版式比较，而非只在相似页面上测试。",
+    "method": "作者整理包含四类数据集的评测，涵盖总计约 8.6 万页，并新增 Table-arXiv 与 Table-BRGM 两组异构数据（摘要称约 3.9 万样本）。评测既使用基于边界框重叠的检测指标，也对不输出边界框的方法用内容 2-gram 的 Jaccard 相似度判定检测；随后把拓扑、内容和 TEDS 等 TSR 分数纳入端到端精确率与召回率。方法比较覆盖规则工具、计算机视觉模型、专门视觉语言模型、通用视觉语言模型及商业工具。",
+    "results": "第 8–9 页结果显示，Docling、MonkeyOCR、Mathpix 在表格检测上整体较强，但端到端表格抽取分数明显低于单看检测的分数。通用视觉语言模型在包含无表格页面的新数据集上容易对每页给出表格而产生假阳性；模型表现随版式与表格样式变化。论文还指出 TATR 在某些数据集的置信度校准较差，VGT 相对较好；即使强方法的端到端 TEDS F1 仍未达到 90%。这些结论限定于论文所比较的数据集和评测设置。",
+    "projectTransfer": "对 35 表规范，应把“找到了表格”“识别了表格行列/合并单元格”“把样品、测试条件和性能值正确写入数据库”作为不同环节分别评测，再报告端到端记录正确率。基准集中要保留无目标表格的页面，以测假阳性；还应按期刊版式和扫描质量分层，并报告推理成本与置信度可用性。"
+  },
+  "draftStatus": {
+    "generatedFile": "data/private-drafts/codex-generated/51362e4115fdd236.json",
+    "generatedBlocksAtReview": 16,
+    "plannedBlocksForPages1To9": 50,
+    "status": "incomplete_unverified",
+    "issues": [
+      "前 16 个草稿按约 1200 字符切块，块边界常截断句子，尚不能标为逐段精读。",
+      "PDF 的表格数值与公式经纯文本抽取后容易错列；第 8 页的 Table 3/4 必须对照 PDF 页面核验。",
+      "第 10–11 页为参考文献，不在主文逐段译注范围；原 PDF 仍可浏览全文。",
+      "剩余正文块尚未生成译文与讲解，不能宣称论文完成。"
+    ]
+  }
+}

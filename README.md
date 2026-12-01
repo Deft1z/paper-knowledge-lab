@@ -24,13 +24,13 @@ py -m http.server 8000 --directory dist
 
 更新目录后运行 `node scripts/validate-papers.mjs`，检查元数据、段落 ID、来源页码、PDF 路径与许可字段。
 
-论文页的“原文全文”显示 PDF；“逐段精读”显示已经核对的双语段落与讲解。新论文可以先登记元数据和章节导读，再逐步完善段落内容。首批内容包括 ACL 论文 NeuSym-RAG、Nature Communications 论文 ChatExtract，以及南京大学命名实体识别硕士论文。NeuSym-RAG 已整理主文 51 个段落单元；图表、附录和参考文献仍由 PDF 阅读。前两篇提供许可允许的 PDF 副本与双语精读内容；南京大学论文提供学校原文入口和章节导读。另有 25 篇与科学文献数据抽取直接相关的论文已根据 PDF 首页写入中文译名、简介和四层导读，明确标为“摘要导读”；它们尚未完成逐段译注。各论文页明确标注当前精读段落数，未收录的段落仍可在原文 PDF 中阅读。
+论文页的“原文全文”显示 PDF；“逐段精读”显示已核对的双语段落与讲解。目录共 241 条（240 份不重复 PDF），均有双语题名、作者和来源，其中部分字段标明自动整理或待核对。现有 2 篇逐段精读、1 篇章节导读、25 篇依据首页与摘要编写的导读，以及 213 篇依据摘要和 PDF 版面文字生成、明确标为“导读草稿”的四层导读。草稿提供研究问题、方法、可见结果与课题迁移方向，不等于全文逐段译注。NeuSym-RAG 和 ChatExtract 提供许可允许的 PDF 副本及双语精读；南京大学论文提供学校原文入口与章节导读。
 
-本地 `参考论文` 文件夹中的其余 PDF 已统一编入目录，作为“待精读”条目。点击网页左侧“连接本地论文文件夹”并选择该目录，浏览器会在本机打开对应 PDF；文件不会上传到网站。未确认转载许可的 PDF 不随公开 GitHub 仓库发布。题录由本地 PDF 和已有索引批量整理，缺失或未校对字段在网页上明确标记。**目录收录不等于已经完成全文翻译与逐段讲解。**
+点击网页左侧“连接本地论文文件夹”并选择 `参考论文` 目录，浏览器会在本机打开对应 PDF；文件不会上传到网站。未确认转载许可的 PDF 不随公开 GitHub 仓库发布。题录由本地 PDF 和已有索引批量整理，未校对字段在网页上明确标记。**目录收录和导读草稿不等于已经完成全文翻译与逐段讲解。** RAG 相关的 91 份文件另见 [RAG论文梳理.md](RAG论文梳理.md)。
 
 ## 批量补全文本与精读草稿
 
-先在项目目录运行 `py scripts/extract-fulltext.py`。脚本读取 `参考论文` 下的 240 份不重复 PDF，把每页可提取的文字写到被 Git 忽略的 `data/private-drafts/`，并生成 `manifest.json`；重新运行会复用已经完成且哈希一致的文件。扫描件或无文字层的 PDF 会明确标为 `image_only_or_unreadable`，需要 OCR 或人工处理。提取顺序可能受双栏排版影响，不能直接视为校对后的段落。
+先在项目目录运行 `py scripts/extract-fulltext.py`。脚本读取 `参考论文` 下的 240 份不重复 PDF，把每页可提取的文字写到被 Git 忽略的 `data/private-drafts/`，并生成 `manifest.json`；重新运行会复用已经完成且哈希一致的文件。这个初步提取器对部分中文 PDF 误判为无文字层，因此应以版面提取结果为主；真正缺字的页面可用 `scripts/ocr-unreadable.py` 补充识别。
 
 需要按版面块保留双栏顺序时，可运行 PyMuPDF 提取器：
 
@@ -43,13 +43,13 @@ py -m http.server 8000 --directory dist
 
 正文提取只为逐篇阅读和核对提供页码索引，不会自动生成翻译或讲解。知识库的介绍、译名和解读需对照对应论文核实，再写入网页目录；未经核对的提取文本不应标为“精读完成”。
 
-`scripts/codex-reading-drafts.py` 可以调用当前 Codex 账号，将指定论文的可读文本按页整理成双语精读草稿，输出到被 Git 忽略的 `data/private-drafts/codex-generated/`。例如：
+`scripts/codex-reading-drafts.py` 可以调用当前 Codex 账号，为指定论文生成双语精读草稿。推荐 `--layout` 使用版面段落候选，输出到被 Git 忽略的 `data/private-drafts/codex-layout-generated/`：
 
 ```powershell
-py scripts/codex-reading-drafts.py --path 43_Superalloy_TextMining_npjCompMat_2022.pdf --workers 3
+py scripts/codex-reading-drafts.py --path 43_Superalloy_TextMining_npjCompMat_2022.pdf --layout --workers 1 --group-size 8
 ```
 
-脚本按 PDF 哈希和文本块 ID 断点续跑。网页的“导入本地精读草稿”可在当前浏览器载入这些 JSON，显示原文、译文、讲解和待核对问题；草稿只在本机显示，不上传、不随公开仓库发布。PDF 文字层可能有双栏错序、图表遗漏和 OCR 问题，草稿状态始终标为“待核对译注”，不能当作完成的全文精读。
+脚本按 PDF 哈希和文本块 ID 断点续跑。`scripts/run-library-reading-drafts.py --layout --workers 1` 可逐篇处理全库。网页可导入单个或多个 JSON，也可选择 `codex-layout-generated` 文件夹批量载入；本地草稿显示原文、译文、讲解、待核对问题及完成块数，不上传、不随公开仓库发布。PDF 文字层可能有双栏错序、图表遗漏和 OCR 问题，草稿状态始终标为“待核对译注”，不能当作完成的全文精读。
 
 ## 笔记与评论
 

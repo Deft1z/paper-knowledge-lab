@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto";
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 
 const root = resolve(import.meta.dirname, "..");
@@ -7,13 +7,47 @@ const read = (path) => JSON.parse(readFileSync(resolve(root, path), "utf8"));
 const curated = read("data/curated-papers.json");
 const inventory = read("data/catalog-inventory.json");
 const metadata = read("data/catalog-metadata.json");
+const metadataEnriched = read("data/catalog-metadata-enriched.json");
 const sources = read("data/catalog-sources.json");
 const readerOverviews = read("data/reader-overviews.json");
+const generatedOverviewPath = "data/reader-overviews-generated.json";
+const generatedOverviews = existsSync(resolve(root, generatedOverviewPath)) ? read(generatedOverviewPath) : [];
+const titleTranslations = read("data/title-translations.json");
+const titleCorrections = read("data/title-corrections.json");
+const polymerAnalysis = read("data/polymer-deep-analysis.json");
+const tableAnalysis = read("data/pdftablebench-qa.json");
 const byPath = (items) => new Map(items.map((item) => [item.relativePath, item]));
 const metadataByPath = byPath(metadata);
+const metadataEnrichedByPath = byPath(metadataEnriched);
 const sourcesByPath = byPath(sources.papers || []);
 const inventoryByPath = byPath(inventory.papers || []);
 const overviewsByPath = byPath(readerOverviews);
+const generatedOverviewsByPath = byPath(generatedOverviews);
+const titlesByPath = byPath(titleTranslations);
+const titleCorrectionsByPath = byPath(titleCorrections);
+const analysisByPath = new Map([
+  [polymerAnalysis.relativePath, {
+    summary: polymerAnalysis.overview,
+    sourceNote: polymerAnalysis.reviewScope,
+    sections: polymerAnalysis.evidenceBasedInsights.map((note, index) => ({
+      id: `verified-note-${index + 1}`,
+      titleOriginal: note.topic,
+      titleTranslated: note.topic,
+      overview: `${note.explanation}（核对页码：${note.pages.join("、")}）`,
+      paragraphs: [],
+    })),
+  }],
+  [tableAnalysis.relativePath, {
+    sourceNote: `研究笔记依据 PDF 第 ${tableAnalysis.mainTextPages.join("、")} 页；表格和公式仍需结合原 PDF 阅读。`,
+    sections: Object.entries(tableAnalysis.readingNotes).map(([key, explanation], index) => ({
+      id: `verified-note-${index + 1}`,
+      titleOriginal: ({ problem: "研究问题", method: "方法", results: "实验结果", projectTransfer: "对本课题的启发" })[key] || key,
+      titleTranslated: ({ problem: "研究问题", method: "方法", results: "实验结果", projectTransfer: "对本课题的启发" })[key] || key,
+      overview: explanation,
+      paragraphs: [],
+    })),
+  }],
+]);
 if (overviewsByPath.size !== readerOverviews.length) throw Error("摘要导读存在重复路径");
 for (const path of overviewsByPath.keys()) {
   if (!inventoryByPath.has(path)) throw Error(`摘要导读找不到本地 PDF：${path}`);
@@ -44,13 +78,24 @@ const curatedSourcePaths = new Set(curatedOutput.map((paper) => paper.sourcePath
 function createEntry(file, duplicateOf = "") {
   const path = file.relativePath;
   const meta = metadataByPath.get(path) || {};
+  const enriched = metadataEnrichedByPath.get(path) || {};
   const source = sourcesByPath.get(path) || {};
-  const overview = overviewsByPath.get(path) || {};
-  const title = normalize(meta.titleOriginal) || normalize(file.title) || file.fileName;
-  const authors = Array.isArray(overview.authors) && overview.authors.length ? overview.authors : Array.isArray(meta.authors) ? meta.authors.filter((value) => normalize(value)) : [];
-  const sections = Array.isArray(overview.sections) ? overview.sections : [];
+  const overview = overviewsByPath.get(path) || generatedOverviewsByPath.get(path) || {};
+  const titleDraft = titlesByPath.get(path) || {};
+  const titleCorrection = titleCorrectionsByPath.get(path) || {};
+  const analysis = analysisByPath.get(path) || {};
+  const title = normalize(titleCorrection.titleOriginal) || normalize(meta.titleOriginal) || normalize(file.title) || file.fileName;
+  const authors = Array.isArray(overview.authors) && overview.authors.length ? overview.authors :
+    Array.isArray(enriched.authors) && enriched.authors.length ? enriched.authors :
+    Array.isArray(meta.authors) ? meta.authors.filter((value) => normalize(value)) : [];
+  const sections = [
+    ...(Array.isArray(overview.sections) ? overview.sections : []),
+    ...(analysis.sections || []),
+  ];
   const parsedYear = Number(meta.year);
   const year = Number.isInteger(parsedYear) && parsedYear >= 1900 && parsedYear <= 2027 ? parsedYear : "";
+  const venueFromPath = ["NAACL", "EACL", "AACL", "TACL"].find((name) =>
+    new RegExp(`(?:^|[/_])${name}(?:[_./0-9]|$)`, "i").test(path)) || "";
   const suffix = duplicateOf ? `-dup-${createHash("sha256").update(path).digest("hex").slice(0, 8)}` : "";
   const note = [
     "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。",
@@ -62,10 +107,13 @@ function createEntry(file, duplicateOf = "") {
   return {
     id: `local-${file.sha256.slice(0, 16)}${suffix}`,
     titleOriginal: title,
-    titleTranslated: normalize(overview.titleTranslated) || normalize(meta.titleTranslated),
+    titleTranslated: normalize(titleCorrection.titleTranslated) || normalize(overview.titleTranslated) || normalize(meta.titleTranslated) || normalize(titleDraft.titleTranslated),
+    titleTranslationStatus: titleDraft.titleTranslated && !titleCorrection.titleTranslated && !overview.titleTranslated && !meta.titleTranslated ? "自动翻译，待核对" : "",
     year,
     type: "论文",
-    venue: normalize(overview.venue) || normalize(meta.venue),
+    venue: venueFromPath && /^(ACL(?: \d{4})?|待核对)?$/i.test(normalize(overview.venue) || normalize(enriched.venue) || normalize(meta.venue))
+      ? `${venueFromPath}${year ? ` ${year}` : ""}`
+      : normalize(overview.venue) || normalize(enriched.venue) || normalize(meta.venue),
     level: normalize(meta.level),
     authors,
     paperUrl: isHttp(overview.paperUrl) ? overview.paperUrl : isHttp(source.officialUrl) ? source.officialUrl : "",
@@ -73,15 +121,17 @@ function createEntry(file, duplicateOf = "") {
     license: normalize(overview.license),
     licenseUrl: isHttp(overview.licenseUrl) ? overview.licenseUrl : "",
     tags: [...new Set([...(file.tags || []), ...(duplicateOf ? ["重复文件"] : [])])],
-    summary: normalize(overview.summary) || "目录已收录，详细内容与逐段讲解待整理。",
-    sourceNote: [note, normalize(overview.sourceNote)].filter(Boolean).join(" "),
+    summary: normalize(analysis.summary) || normalize(overview.summary) || "目录已收录，详细内容与逐段讲解待整理。",
+    sourceNote: [note, normalize(overview.sourceNote), normalize(analysis.sourceNote),
+      enriched.evidence?.length ? `作者/来源依据：${enriched.evidence.join("；")}。` : ""].filter(Boolean).join(" "),
     sections,
     sourcePath: path,
     sha256: file.sha256,
     sizeBytes: file.sizeBytes,
     pageCount: file.pageCount,
-    contentStatus: sections.some((section) => section.paragraphs?.length) ? "逐段精读" : sections.length ? "摘要导读" : "目录收录",
-    metadataStatus: meta.metadataStatus || {},
+    contentStatus: sections.some((section) => section.paragraphs?.length) ? "逐段精读" :
+      sections.length ? overview.reviewStatus === "codex_draft_unverified" ? "导读草稿" : "摘要导读" : "目录收录",
+    metadataStatus: {...(meta.metadataStatus || {}), ...(titleCorrection.titleOriginal ? {title: titleCorrection.evidence} : {})},
     ...(duplicateOf ? { duplicateOf } : {}),
   };
 }
@@ -107,4 +157,4 @@ if (result.length !== inventory.counts.pdfFiles || seenPaths.size !== inventory.
   throw Error(`文件覆盖不完整：生成 ${result.length} / 清单 ${inventory.counts.pdfFiles}`);
 }
 writeFileSync(resolve(root, "dist/data/papers.json"), JSON.stringify(result, null, 2) + "\n", "utf8");
-console.log(`目录生成：${result.length} 条，${inventory.counts.uniquePdfs} 个唯一 PDF，${duplicates.length} 个重复文件；精读 ${curatedOutput.length} 篇，新增摘要导读 ${readerOverviews.length} 篇。`);
+console.log(`目录生成：${result.length} 条，${inventory.counts.uniquePdfs} 个唯一 PDF，${duplicates.length} 个重复文件；核对导读 ${readerOverviews.length} 篇，自动导读草稿 ${generatedOverviews.length} 篇。`);

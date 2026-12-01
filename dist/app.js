@@ -101,7 +101,11 @@ function filteredPapers() {
 
 function renderSidebar() {
   const allTags = [...new Set(state.papers.flatMap(paperTags))].sort((a, b) => a.localeCompare(b, "zh-CN"));
-  $("#library-count").textContent = `${state.papers.length} 篇已收录 · 持续更新`;
+  const statusCounts = state.papers.reduce((counts, paper) => {
+    counts[paper.contentStatus] = (counts[paper.contentStatus] || 0) + 1;
+    return counts;
+  }, {});
+  $("#library-count").textContent = `${state.papers.length} 篇 · 精读 ${statusCounts["逐段精读"] || 0} · 导读 ${statusCounts["摘要导读"] || 0} · 草稿 ${(statusCounts["导读草稿"] || 0) + (statusCounts["待核对译注"] || 0)}`;
   $("#tag-filters").innerHTML = allTags.map((tag) => `<button type="button" class="tag-filter ${state.filterTags.has(tag) ? "active" : ""}" data-filter-tag="${escapeHtml(tag)}" aria-pressed="${state.filterTags.has(tag)}">${escapeHtml(tag)}</button>`).join("");
   const filtered = filteredPapers();
   $("#filtered-count").textContent = `${filtered.length} 篇`;
@@ -119,7 +123,7 @@ function renderHero(paper) {
     <header class="paper-hero">
       <div class="paper-kind"><span class="kind-pill">${escapeHtml(paper.type || "论文")}</span><span class="kind-pill">${escapeHtml(paper.contentStatus || "目录收录")}</span>${paper.level ? `<span class="level-pill">${escapeHtml(paper.level)}</span>` : ""}<span class="paper-year">${escapeHtml(paper.year)}</span></div>
       <h1>${escapeHtml(paper.titleOriginal)}</h1>
-      <p class="translated-title"><span>${/[\u3400-\u9fff]/.test(paper.titleOriginal || "") ? "英文标题：" : "中文译名："}</span>${escapeHtml(paper.titleTranslated || "待翻译、待校对")}</p>
+      <p class="translated-title"><span>${/[\u3400-\u9fff]/.test(paper.titleOriginal || "") ? "英文标题：" : "中文译名："}</span>${escapeHtml(paper.titleTranslated || "待翻译、待校对")}${paper.titleTranslationStatus ? ` <small>（${escapeHtml(paper.titleTranslationStatus)}）</small>` : ""}</p>
       <div class="metadata"><span><b>来源：</b>${escapeHtml(paper.venue || "待核对")}</span><span><b>作者：</b>${escapeHtml((paper.authors || []).join("、") || "待核对")}</span></div>
       <div class="hero-actions">
         <button class="primary-button" type="button" data-view="read">查看逐段讲解</button>
@@ -165,7 +169,7 @@ function renderMain() {
   if (!paper) return;
   state.paperId = paper.id;
   const paragraphTotal = (paper.sections || []).reduce((count, section) => count + (section.paragraphs || []).length, 0);
-  $("#paper-content").innerHTML = `<div class="paper-inner">${renderHero(paper)}<div class="reader-toolbar"><div class="segmented" role="group" aria-label="阅读视图"><button class="segment-button ${state.view === "read" ? "active" : ""}" type="button" data-view="read" aria-pressed="${state.view === "read"}">逐段精读</button><button class="segment-button ${state.view === "pdf" ? "active" : ""}" type="button" data-view="pdf" aria-pressed="${state.view === "pdf"}">原文全文</button><button class="segment-button ${state.view === "notes" ? "active" : ""}" type="button" data-view="notes" aria-pressed="${state.view === "notes"}">我的笔记</button></div><span class="reader-count">${paragraphTotal ? paper.contentStatus === "待核对译注" ? `${paragraphTotal} 个待核对文本块 · ` : `${paragraphTotal} 段双语精读 · ` : (paper.sections || []).length ? "章节导读 · " : "逐段内容待整理 · "}${(paper.sections || []).length ? `${paper.sections.length} 个章节` : "可先阅读原文"}</span></div>${renderReader(paper)}</div>`;
+  $("#paper-content").innerHTML = `<div class="paper-inner">${renderHero(paper)}<div class="reader-toolbar"><div class="segmented" role="group" aria-label="阅读视图"><button class="segment-button ${state.view === "read" ? "active" : ""}" type="button" data-view="read" aria-pressed="${state.view === "read"}">逐段精读</button><button class="segment-button ${state.view === "pdf" ? "active" : ""}" type="button" data-view="pdf" aria-pressed="${state.view === "pdf"}">原文全文</button><button class="segment-button ${state.view === "notes" ? "active" : ""}" type="button" data-view="notes" aria-pressed="${state.view === "notes"}">我的笔记</button></div><span class="reader-count">${paragraphTotal ? paper.contentStatus === "待核对译注" ? `${paragraphTotal}${paper.draftCoverage?.total ? `/${paper.draftCoverage.total}` : ""} 个待核对文本块 · ` : `${paragraphTotal} 段双语精读 · ` : (paper.sections || []).length ? "章节导读 · " : "逐段内容待整理 · "}${(paper.sections || []).length ? `${paper.sections.length} 个章节` : "可先阅读原文"}</span></div>${renderReader(paper)}</div>`;
   document.title = `${paper.titleTranslated || paper.titleOriginal} · 论文知识实验室`;
 }
 
@@ -341,7 +345,10 @@ document.addEventListener("click", (event) => {
 $("#paper-search").addEventListener("input", (event) => { state.search = event.target.value; renderSidebar(); });
 $("#connect-folder").addEventListener("click", () => $("#folder-input").click());
 $("#import-drafts-button").addEventListener("click", () => $("#drafts-input").click());
-$("#drafts-input").addEventListener("change", async (event) => {
+$("#connect-drafts-folder").addEventListener("click", () => $("#drafts-folder-input").click());
+async function importDraftFiles(selectedFiles) {
+  const files = Array.from(selectedFiles || []).filter((file) => file.name.toLocaleLowerCase().endsWith(".json"));
+  $("#drafts-status").textContent = `正在本机读取 ${files.length} 个译注文件…`;
   const byHash = new Map();
   for (const paper of state.papers) {
     if (!byHash.has(paper.sha256)) byHash.set(paper.sha256, []);
@@ -349,7 +356,7 @@ $("#drafts-input").addEventListener("change", async (event) => {
   }
   let matched = 0;
   let failed = 0;
-  for (const file of event.target.files || []) {
+  for (const file of files) {
     try {
       const draft = JSON.parse(await file.text());
       const papers = byHash.get(draft.sha256);
@@ -370,6 +377,7 @@ $("#drafts-input").addEventListener("change", async (event) => {
       for (const paper of papers) {
         paper.sections = sections;
         paper.contentStatus = "待核对译注";
+        paper.draftCoverage = {completed: [...byPage.values()].reduce((total, blocks) => total + blocks.length, 0), total: Number(draft.plannedBlockCount) || 0};
         matched++;
       }
     } catch {
@@ -379,8 +387,13 @@ $("#drafts-input").addEventListener("change", async (event) => {
   $("#drafts-status").textContent = `已在本机载入 ${matched} 篇精读草稿${failed ? `；${failed} 个文件未匹配或格式错误` : ""}。刷新网页后需重新导入。草稿不会上传。`;
   renderSidebar(); renderMain();
   toast(`已载入 ${matched} 篇本地精读草稿。`);
-  event.target.value = "";
-});
+}
+for (const inputId of ["#drafts-input", "#drafts-folder-input"]) {
+  $(inputId).addEventListener("change", async (event) => {
+    await importDraftFiles(event.target.files);
+    event.target.value = "";
+  });
+}
 $("#folder-input").addEventListener("change", (event) => {
   for (const url of localPdfUrls.values()) URL.revokeObjectURL(url);
   localPdfUrls = new Map();

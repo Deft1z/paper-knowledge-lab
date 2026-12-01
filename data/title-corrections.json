@@ -1,0 +1,269 @@
+[
+  {
+    "relativePath": "2025_Zhang_Yilin_Material_Literature_Mining.pdf",
+    "titleOriginal": "基于语义感知的材料文献挖掘方法研究",
+    "evidence": "PDF 第 1 页封面"
+  },
+  {
+    "relativePath": "20_USTC_Sun_2026_Property_Prediction.pdf",
+    "titleOriginal": "聚乙烯醇衍生物物理性质预测与逆向设计研究",
+    "evidence": "PDF 第 1 页封面"
+  },
+  {
+    "relativePath": "26_NJU_Li_2025_FewShot_Labeling.pdf",
+    "titleOriginal": "基于少样本学习的辅助人工实例标注算法研究",
+    "evidence": "PDF 第 1 页封面"
+  },
+  {
+    "relativePath": "58_EventTopic_SocialNetwork_Thesis_SHZU_2024.pdf",
+    "titleOriginal": "基于事件主题的社交网络用户群体发现及可视化系统实现",
+    "evidence": "PDF 第 1 页封面"
+  },
+  {
+    "relativePath": "59_SocialGovernance_KG_Thesis_SHZU_2023.pdf",
+    "titleOriginal": "面向社会治理的人员关系知识图谱构建与应用",
+    "evidence": "PDF 第 1 页封面"
+  },
+  {
+    "relativePath": "60_SportsInjury_KG_Thesis_SHZU_2025.pdf",
+    "titleOriginal": "基于知识图谱双曲嵌入的运动损伤康复辅助研究及应用",
+    "evidence": "PDF 第 2 页封面"
+  },
+  {
+    "relativePath": "12_Pokharel_2026_LLMs_Drug_Discovery_Extraction.pdf",
+    "titleOriginal": "Leveraging LLMs for Enhanced Drug Discovery: Extracting Insights from Patents and Scientific Documents",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "14_Zhang_2024_Health_Monitoring_Generative_Models.pdf",
+    "titleOriginal": "Usage of Generative Models to Ask Follow-up Questions for Health Monitoring",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "15_刘茂林_2026_面向长尾医学场景的检索增强方法研究及辅助诊断平台.pdf",
+    "titleOriginal": "面向长尾医学场景的检索增强方法研究及辅助诊断平台",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "16_王慧_2025_面向科学文献的命名实体识别研究与应用.pdf",
+    "titleOriginal": "面向科学文献的命名实体识别研究与应用",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "17_王常青_2025_人类阅读启发的强化学习阅读智能体研究.pdf",
+    "titleOriginal": "人类阅读启发的强化学习阅读智能体研究",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "18_陈夏华_2024_跨模态提示增强的视觉富文档理解方法研究.pdf",
+    "titleOriginal": "跨模态提示增强的视觉富文档理解方法研究",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "19_李唐_2024_面向视觉富文档信息抽取任务的知识迁移方法研究.pdf",
+    "titleOriginal": "面向视觉富文档信息抽取任务的知识迁移方法研究",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "2024_HgCdTe_Photodetector_ML.pdf",
+    "titleOriginal": "Optoelectronic performance prediction of HgCdTe homojunction photodetector in long wave infrared spectral region using traditional simulations and machine learning models",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "36_PaperQA_2023_preprint.pdf",
+    "titleOriginal": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "53_MatGD_arXiv_2023.pdf",
+    "titleOriginal": "MatGD: Materials Graph Digitizer",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "基于多智能体检索增强推理的测井领域智能问答系统设计与构建_张翕凯.pdf",
+    "titleOriginal": "基于多智能体检索增强推理的测井领域智能问答系统设计与构建",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "基于大模型多智能体的胶东金矿智能预测方法研究_李博文.pdf",
+    "titleOriginal": "基于大模型多智能体的胶东金矿智能预测方法研究",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "基于大语言模型和机器学习的铁基非晶合金数据集建立及设计应用研究_范卓群.pdf",
+    "titleOriginal": "基于大语言模型和机器学习的铁基非晶合金数据集建立及设计应用研究",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "基于智能体的多文档信息抽取系统设计与实现_刘沁仪.pdf",
+    "titleOriginal": "基于智能体的多文档信息抽取系统设计与实现",
+    "evidence": "PDF 第 2 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "基于检索增强生成的多智能体协作模型设计与评估_白志创.pdf",
+    "titleOriginal": "基于检索增强生成的多智能体协作模型设计与评估",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICLR2024_CoELA.pdf",
+    "titleOriginal": "BUILDING COOPERATIVE EMBODIED AGENTS MODULARLY WITH LARGE LANGUAGE MODELS",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.732.pdf",
+    "titleOriginal": "SciNLP: A Domain-Specific Benchmark for Full-Text Scientific Entity and Relation Extraction in NLP",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NeurIPS_gretriever.pdf",
+    "titleOriginal": "G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "知识图谱驱动的大语言模型检索增强生成问答系统研究_郭震雨.pdf",
+    "titleOriginal": "知识图谱驱动的大语言模型检索增强生成问答系统研究",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_QUEST.pdf",
+    "titleOriginal": "QUEST: Query Optimization in Unstructured Document Analysis",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AFlow.pdf",
+    "titleOriginal": "AFLOW: AUTOMATING AGENTIC WORKFLOW GENERATION",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AgentPrune.pdf",
+    "titleOriginal": "CUT THE CRAP: AN ECONOMICAL COMMUNICATION PIPELINE FOR LLM-BASED MULTI-AGENT SYSTEMS",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_TestTimeCompute.pdf",
+    "titleOriginal": "SCALING LLM TEST-TIME COMPUTE OPTIMALLY CAN BE MORE EFFECTIVE THAN SCALING PARAMETERS FOR REASONING",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_DebateOrVote.pdf",
+    "titleOriginal": "Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_MAST.pdf",
+    "titleOriginal": "Why Do Multi-Agent LLM Systems Fail?",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_ICLR_SufficientContext.pdf",
+    "titleOriginal": "SUFFICIENT CONTEXT: A NEW LENS ON RETRIEVAL AUGMENTED GENERATION SYSTEMS",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_TACL_TANQ.pdf",
+    "titleOriginal": "TANQ: An Open Domain Dataset of Table Answered Questions",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ICLR_CFRAG.pdf",
+    "titleOriginal": "COUNTERFACTUAL REASONING FOR RETRIEVAL-AUGMENTED GENERATION",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "面向动态多任务场景的异构多智能体协作策略学习方法_杨龙.pdf",
+    "titleOriginal": "面向动态多任务场景的异构多智能体协作策略学习方法",
+    "evidence": "PDF 第 1 页封面（自动提取，待核对）"
+  },
+  {
+    "relativePath": "13_Preda_2026_Iterative_Retrieval_Clause_Extraction.pdf",
+    "titleOriginal": "LLM-Orchestrated Iterative Retrieval for Contract Clause Extraction",
+    "evidence": "PDF 第 1 页题名核对"
+  },
+  {
+    "relativePath": "37_MatSKRAFT_npjCompMat_2026.pdf",
+    "titleOriginal": "MatSKRAFT: A framework for large-scale materials knowledge extraction from scientific tables",
+    "evidence": "PDF 第 1 页题名核对"
+  },
+  {
+    "relativePath": "AIDE_Agentic_intelligent_data_engine_for_scientific_large_language_models_2026.pdf",
+    "titleOriginal": "Agentic intelligent data engine for scientific large language models",
+    "evidence": "PDF 第 1 页题名核对"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_VisualUtility.pdf",
+    "titleOriginal": "Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_NAACL_IFIR.pdf",
+    "titleOriginal": "IFIR: A Comprehensive Benchmark for Evaluating Instruction-Following in Expert-Domain Information Retrieval",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2023_EMNLP_ALCE.pdf",
+    "titleOriginal": "Enabling Large Language Models to Generate Text with Citations",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
+    "titleOriginal": "Subtraction Gets You More: Gap-Aware Retrieval for Multimodal Multi-Hop QA",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
+    "titleOriginal": "PEARL: Front-Loading Relational Chains for Multi-Hop Table Retrieval",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_NAACL_2025.naacl-long.449.pdf",
+    "titleOriginal": "Knowledge Graph-Guided Retrieval Augmented Generation",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
+    "titleOriginal": "PAIRDISTILL: Pairwise Relevance Distillation for Dense Retrieval",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NAACL_2024.naacl-long.96.pdf",
+    "titleOriginal": "End-to-End Beam Retrieval for Multi-Hop Question Answering",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_EACL_2023.eacl-main.203.pdf",
+    "titleOriginal": "Finding the Law: Enhancing Statutory Article Retrieval via Graph Neural Networks",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.968.pdf",
+    "titleOriginal": "A Reality Check on Context Utilisation for Retrieval-Augmented Generation",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
+    "titleOriginal": "Stronger Baselines for Retrieval-Augmented Generation with Long-Context Language Models",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1164.pdf",
+    "titleOriginal": "Chart-MRAG: Benchmarking Multimodal Retrieval Augmented Generation on Chart-based Documents",
+    "titleTranslated": "Chart-MRAG：基于图表文档的多模态检索增强生成基准评测",
+    "evidence": "ACL Anthology 2026.acl-long.1164（PDF 第 1 页徽标未形成文字层）：https://aclanthology.org/2026.acl-long.1164/"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.447.pdf",
+    "titleOriginal": "Collapse of Dense Retrievers: Short, Early, and Literal Biases Outranking Factual Evidence",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "10_Wang_2024_Rainbow_RAG_Contract_Review.pdf",
+    "titleOriginal": "Rainbow RAG: An LLM-Powered RAG System for Contract Review",
+    "titleTranslated": "Rainbow RAG：面向合同审查的大语言模型驱动检索增强生成系统",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2024_NAACL_ExpertQA.pdf",
+    "titleOriginal": "EXPERTQA: Expert-Curated Questions and Attributed Answers",
+    "evidence": "PDF 第 1 页题名与作者行核对"
+  }
+]

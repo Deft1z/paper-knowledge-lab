@@ -1,0 +1,43 @@
+{
+  "relativePath": "44_Polymer_Data_Extraction_npjCompMat_2023.pdf",
+  "titleOriginal": "A general-purpose material property data extraction pipeline from large polymer corpora using natural language processing",
+  "titleTranslated": "利用自然语言处理从大规模聚合物文献中抽取材料性质数据的通用流程",
+  "authors": [
+    "Pranav Shetty",
+    "Arunkumar Chitteth Rajan",
+    "Chris Kuenneth",
+    "Sonakshi Gupta",
+    "Lakshmi Prerana Panchumarti",
+    "Lauren Holm",
+    "Chao Zhang",
+    "Rampi Ramprasad"
+  ],
+  "venue": "npj Computational Materials 9, 52 (2023)",
+  "doi": "10.1038/s41524-023-01003-w",
+  "license": "CC BY 4.0",
+  "licenseEvidencePage": 12,
+  "reviewScope": "人工核对 PDF 第 1、3、4、8、9、10、12 页；其余页译注仍为待核对草稿",
+  "overview": "论文从聚合物文献摘要中建立材料—性质数据抽取流程，先用 750 篇人工标注摘要训练实体识别模型，再通过筛选、指代合并、名称规范化、数值与单位解析、启发式关系配对，处理约 13 万篇相关摘要并得到约 30 万条记录。作者借助这些记录做多类趋势分析，但明确指出当前本体没有覆盖工艺、测量方法和测量条件，难以直接形成可靠的性质预测训练集。",
+  "evidenceBasedInsights": [
+    {
+      "topic": "标注与模型",
+      "pages": [3, 4],
+      "explanation": "750 篇摘要按 85%/5%/10% 划分训练、验证和测试，三名领域专家迭代完善标注规则；Fleiss κ 为 0.885。MaterialsBERT 从 PubMedBERT 出发在 240 万篇材料摘要上继续训练，在五个材料实体识别数据集中的三个上优于比较编码器。这里衡量的是实体识别，而不是最终材料—性质记录是否完全正确。"
+    },
+    {
+      "topic": "从实体到记录",
+      "pages": [9, 10],
+      "explanation": "完整流程不仅识别材料、性质名和值，还要处理缩写与别名、单位换算以及实体关系。作者用“同句最近材料”配对材料与性质值；找不到同句材料时，把该性质值与摘要中所有材料关联。该启发式依赖摘要较短、通常围绕主要材料系统的特点，可能在多样品或全文场景制造误配。"
+    },
+    {
+      "topic": "数据量与局限",
+      "pages": [1, 8, 9],
+      "explanation": "约 30 万条记录来自约 13 万篇聚合物摘要，并非 30 万条都已具备结构、工艺和测试条件。作者在讨论中指出，论文全文的跨句及图表实体关联、缺失的工艺和测量条件、聚合物名称到 SMILES 结构的转换仍是后续性质预测的瓶颈。"
+    },
+    {
+      "topic": "对 35 表课题的迁移",
+      "pages": [8, 9, 10],
+      "explanation": "可复用“领域标注集→实体识别→名称与单位标准化→关系配对→可检索记录”的分阶段设计；但 35 表需要显式把材料、样品、器件、制备过程、测试条件与性能值关联，不能沿用摘要中的近邻或全关联启发式。实验应分开报告实体 F1、字段值正确率、跨表归属正确率和可训练记录数。"
+    }
+  ]
+}

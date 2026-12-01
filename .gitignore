@@ -10,3 +10,4 @@ node_modules/
 data/catalog-*.json
 data/private-drafts/
 scripts/__pycache__/
+.venv-ocr/
