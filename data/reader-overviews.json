@@ -28,7 +28,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1381.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1381.pdf",
     "titleTranslated": "SMADE-IE：基于证据驱动辩论的稀疏多智能体零样本信息抽取框架",
     "venue": "EMNLP 2026",
     "authors": ["Kenfeng Huang", "Yi Cai", "Xin Wu", "Zikun Deng", "Li Yuan"],
@@ -42,7 +42,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2026_KDD_PDFTableBench.pdf",
+    "relativePath": "DB_2026_KDD_PDFTableBench.pdf",
     "titleTranslated": "异构科学 PDF 文档表格抽取基准评测",
     "venue": "KDD 2026",
     "authors": ["Marijan Soric", "Cécile Gracianne", "Ioana Manolescu", "Pierre Senellart"],
@@ -56,7 +56,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2022_ACL_UIE.pdf",
+    "relativePath": "IE_2022_ACL_UIE.pdf",
     "titleTranslated": "面向通用信息抽取的统一结构生成",
     "venue": "ACL 2022",
     "authors": ["Yaojie Lu", "Qing Liu", "Dai Dai", "Xinyan Xiao", "Hongyu Lin", "Xianpei Han", "Le Sun", "Hua Wu"],
@@ -70,7 +70,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2022_EMNLP_ReSel.pdf",
+    "relativePath": "IE_2022_EMNLP_ReSel.pdf",
     "titleTranslated": "ReSel：通过检索与选择从科学文本和表格中抽取多元关系",
     "venue": "EMNLP 2022",
     "authors": ["Yuchen Zhuang", "Yinghao Li", "Jerry Junyang Cheung", "Yue Yu", "Yingjun Mou", "Xiang Chen", "Le Song", "Chao Zhang"],
@@ -84,7 +84,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2025_NAACL_MatViX.pdf",
+    "relativePath": "IE_2025_NAACL_MatViX.pdf",
     "titleTranslated": "MATVIX：从视觉信息丰富的论文中进行多模态信息抽取",
     "venue": "NAACL 2025",
     "authors": ["Ghazal Khalighinejad", "Sharon Scott", "Ollie Liu", "Kelly Anderson", "Rickard Stureborg", "Aman Tyagi", "Bhuwan Dhingra"],
@@ -98,7 +98,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EMNLP_2023.emnlp-main.846.pdf",
+    "relativePath": "IE_2023_EMNLP_2023.emnlp-main.846.pdf",
     "titleTranslated": "阅读顺序很重要：通过词元路径预测从视觉信息丰富的文档中抽取信息",
     "venue": "EMNLP 2023",
     "summary": "论文指出扫描文档的 OCR 结果常打乱阅读顺序，使依赖顺序标签的实体识别发生错误。作者把词元视为图节点，通过预测词元路径还原实体，并在更贴近扫描文档的基准上评估。它提醒我们先检查 PDF 文字层的阅读顺序，再评价后续抽取模型。",
@@ -111,7 +111,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1359.pdf",
+    "relativePath": "IE_2025_ACL_2025.acl-long.1359.pdf",
     "titleTranslated": "面向问题的生物医学研究文档级科学证据抽取",
     "venue": "ACL 2025",
     "summary": "论文研究如何针对具体临床问题，从完整研究论文中抽取结论证据，尤其关注不同研究之间的冲突。作者构建含 202 张已标注森林图及关联研究全文的数据集，并提出检索增强方法 URCA；摘要报告 F1 相对现有方法最多提高 10.3%。对本课题，核心启发是先明确要回答的性能问题，再检索相关证据和测试条件。",
@@ -124,7 +124,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.844.pdf",
+    "relativePath": "IE_2025_ACL_2025.acl-long.844.pdf",
     "titleTranslated": "利用大模型把文档组织成独立语义块以抽取视觉信息丰富文档中的信息",
     "venue": "ACL 2025",
     "summary": "BLOCKIE 将版式复杂的文档组织成局部、可复用的语义文本块，再分别抽取信息。论文指出纯文本生成模型容易忽视布局线索，摘要报告在公开视觉文档基准上 F1 提高约 1—3 个百分点，并对未见过的版式表现出一定稳健性。对科学论文的表格、图注与正文，可借鉴其先组织证据块再抽取的思想。",
@@ -137,7 +137,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.871.pdf",
+    "relativePath": "IE_2025_EMNLP_2025.emnlp-main.871.pdf",
     "titleTranslated": "SciEvent：跨领域科学事件抽取基准",
     "venue": "EMNLP 2025",
     "summary": "SciEvent 认为孤立的实体—关系三元组会丢失研究活动的上下文，甚至使跨论文结论看起来矛盾。作者将 500 篇、五个领域的摘要标注为背景、方法、结果和结论等事件片段，并抽取触发词与论元。它提示 35 表规范除了值与实体，还要记录结论对应的实验过程与适用条件。",
@@ -150,7 +150,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EACL_2026.eacl-long.265.pdf",
+    "relativePath": "IE_2026_EACL_2026.eacl-long.265.pdf",
     "titleTranslated": "EXSTRUCTINY：面向可变模式文档图像结构化信息抽取的基准",
     "venue": "EACL 2026",
     "summary": "论文指出现有视觉文档基准通常实体类型窄、查询简单，难以评价面对不同文档和灵活字段规范的结构化抽取。EXSTRUCTINY 结合人工与经人工验证的合成样本，统一实体、关系和视觉问答场景。其分析强调模式适配、问题欠明确和答案定位仍是视觉语言模型的困难。",
@@ -163,7 +163,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EMNLP_2026.emnlp-main.1454.pdf",
+    "relativePath": "IE_2026_EMNLP_2026.emnlp-main.1454.pdf",
     "titleTranslated": "ANABENCH：促进科学表格与图像分析的基准",
     "venue": "EMNLP 2026",
     "summary": "论文构建包含九个科学领域、63178 个实例的科学表格与图像分析基准，并提出由规划、专家、求解和评审四类角色组成的 ANAGENT。摘要报告在训练前后设置下均有改善，同时揭示复杂图表推理对任务分解和上下文理解的依赖。它可供本课题借鉴图表分析的任务划分，但不能据此认定 35 表抽取必须使用多智能体或强化学习。",
@@ -176,7 +176,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2023_EMNLP_S2abEL.pdf",
+    "relativePath": "IE_2023_EMNLP_S2abEL.pdf",
     "titleTranslated": "S2abEL：科学论文表格实体链接数据集",
     "venue": "EMNLP 2023",
     "summary": "论文针对表格单元格名称如何映射到知识库实体，构建了含 732 张表、8429 个单元格的人工标注数据集。作者指出科学知识库常不完整，表格中的名称需结合论文正文才能消歧；所给基线优于通用表格实体链接方法，但仍低于人工表现。对本课题，跨论文同名样品和器件的合并应有证据和拒绝链接机制。",
@@ -189,7 +189,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2024_EMNLP_ArxivDIGESTables.pdf",
+    "relativePath": "IE_2024_EMNLP_ArxivDIGESTables.pdf",
     "titleTranslated": "ARXIVDIGESTABLES：利用语言模型将科学文献综合成表格",
     "venue": "EMNLP 2024",
     "summary": "论文把跨论文综述表的生成拆为“确定比较字段”和“为每篇论文填写字段值”两步，并构建 2228 张综述表、涉及 7542 篇论文的数据集。作者设计了对齐同义字段的评价方法，并发现表题和正文引用等额外上下文有助于生成。其任务是综述表综合，不等同于从单篇论文抽取 35 表实验记录，但可借鉴字段规范设计和跨论文可比性评价。",

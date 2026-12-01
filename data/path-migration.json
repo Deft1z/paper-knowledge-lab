@@ -1,0 +1,975 @@
+{
+  "root": "D:\\桌面\\ai4s\\参考论文",
+  "files": [
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/AACL2026_AuthorityFirst.pdf",
+      "newPath": "AACL2026_AuthorityFirst.pdf",
+      "sizeBytes": 475225
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/AACL2026_TRIAGE.pdf",
+      "newPath": "AACL2026_TRIAGE.pdf",
+      "sizeBytes": 510898
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ACL2022_ConditionalQA.pdf",
+      "newPath": "ACL2022_ConditionalQA.pdf",
+      "sizeBytes": 455719
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ACL2025_BeyondFrameworks.pdf",
+      "newPath": "ACL2025_BeyondFrameworks.pdf",
+      "sizeBytes": 747964
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ACL2026_AgentAsk.pdf",
+      "newPath": "ACL2026_AgentAsk.pdf",
+      "sizeBytes": 9027094
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ACL2026_SILO.pdf",
+      "newPath": "ACL2026_SILO.pdf",
+      "sizeBytes": 1005243
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ACLIndustry2025_AsK.pdf",
+      "newPath": "ACLIndustry2025_AsK.pdf",
+      "sizeBytes": 1099246
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/EMNLP2023_TreeClarifications.pdf",
+      "newPath": "EMNLP2023_TreeClarifications.pdf",
+      "sizeBytes": 347294
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/EMNLP2025_CondAmbigQA.pdf",
+      "newPath": "EMNLP2025_CondAmbigQA.pdf",
+      "sizeBytes": 1643680
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/EMNLP2025_StateDelta.pdf",
+      "newPath": "EMNLP2025_StateDelta.pdf",
+      "sizeBytes": 634705
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/EMNLP2026_DCA.pdf",
+      "newPath": "EMNLP2026_DCA.pdf",
+      "sizeBytes": 1928332
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/FindingsACL2025_PeopleJoin.pdf",
+      "newPath": "FindingsACL2025_PeopleJoin.pdf",
+      "sizeBytes": 464752
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/FindingsACL2026_AskBench.pdf",
+      "newPath": "FindingsACL2026_AskBench.pdf",
+      "sizeBytes": 1012758
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/FindingsEMNLP2023_CAmbig.pdf",
+      "newPath": "FindingsEMNLP2023_CAmbig.pdf",
+      "sizeBytes": 1527765
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/FindingsEMNLP2024_ChainCondition.pdf",
+      "newPath": "FindingsEMNLP2024_ChainCondition.pdf",
+      "sizeBytes": 796117
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/FindingsNAACL2025_Clarify.pdf",
+      "newPath": "FindingsNAACL2025_Clarify.pdf",
+      "sizeBytes": 404119
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/FindingsNAACL2025_QACC.pdf",
+      "newPath": "FindingsNAACL2025_QACC.pdf",
+      "sizeBytes": 3084792
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ICLR2024_CoELA.pdf",
+      "newPath": "ICLR2024_CoELA.pdf",
+      "sizeBytes": 16947808
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ICLR2026_DoVer.pdf",
+      "newPath": "ICLR2026_DoVer.pdf",
+      "sizeBytes": 2254341
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/ICML2026_HiddenBench.pdf",
+      "newPath": "ICML2026_HiddenBench.pdf",
+      "sizeBytes": 652796
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/NatureMI2026_Collaboration.pdf",
+      "newPath": "NatureMI2026_Collaboration.pdf",
+      "sizeBytes": 1993797
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_CopiesOrSources.pdf",
+      "newPath": "Preprint2026_CopiesOrSources.pdf",
+      "sizeBytes": 2159079
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_SPLICE.pdf",
+      "newPath": "Preprint2026_SPLICE.pdf",
+      "sizeBytes": 875042
+    },
+    {
+      "oldPath": "多智能体协作与问答_补充阅读_20261130/开题研究方案与分节提纲.html",
+      "newPath": "开题研究方案与分节提纲.html",
+      "sizeBytes": 36571
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2022_EMNLP_2022.emnlp-main.276.pdf",
+      "newPath": "IE_2022_EMNLP_2022.emnlp-main.276.pdf",
+      "sizeBytes": 627279
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2022_NAACL_2022.naacl-main.367.pdf",
+      "newPath": "IE_2022_NAACL_2022.naacl-main.367.pdf",
+      "sizeBytes": 7806748
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.137.pdf",
+      "newPath": "IE_2023_ACL_2023.acl-long.137.pdf",
+      "sizeBytes": 544434
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.17.pdf",
+      "newPath": "IE_2023_ACL_2023.acl-long.17.pdf",
+      "sizeBytes": 802356
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.354.pdf",
+      "newPath": "IE_2023_ACL_2023.acl-long.354.pdf",
+      "sizeBytes": 860381
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.446.pdf",
+      "newPath": "IE_2023_ACL_2023.acl-long.446.pdf",
+      "sizeBytes": 856303
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.584.pdf",
+      "newPath": "IE_2023_ACL_2023.acl-long.584.pdf",
+      "sizeBytes": 887862
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.720.pdf",
+      "newPath": "IE_2023_ACL_2023.acl-long.720.pdf",
+      "sizeBytes": 531672
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EACL_2023.eacl-main.145.pdf",
+      "newPath": "IE_2023_EACL_2023.eacl-main.145.pdf",
+      "sizeBytes": 1080263
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EMNLP_2023.emnlp-main.846.pdf",
+      "newPath": "IE_2023_EMNLP_2023.emnlp-main.846.pdf",
+      "sizeBytes": 2399306
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_SANTOS_3588689.pdf",
+      "newPath": "IE_2023_SIGMOD_SANTOS_3588689.pdf",
+      "sizeBytes": 1181544
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_Unicorn_3588938.pdf",
+      "newPath": "IE_2023_SIGMOD_Unicorn_3588938.pdf",
+      "sizeBytes": 1559263
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_ACL_2024.acl-long.391.pdf",
+      "newPath": "IE_2024_ACL_2024.acl-long.391.pdf",
+      "sizeBytes": 577465
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_ACL_2024.acl-long.647.pdf",
+      "newPath": "IE_2024_ACL_2024.acl-long.647.pdf",
+      "sizeBytes": 1986031
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_EMNLP_2024.emnlp-main.314.pdf",
+      "newPath": "IE_2024_EMNLP_2024.emnlp-main.314.pdf",
+      "sizeBytes": 675049
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_EMNLP_2024.emnlp-main.863.pdf",
+      "newPath": "IE_2024_EMNLP_2024.emnlp-main.863.pdf",
+      "sizeBytes": 978084
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_KDD_MELD_3637528.3671873.pdf",
+      "newPath": "IE_2024_KDD_MELD_3637528.3671873.pdf",
+      "sizeBytes": 4107111
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1298.pdf",
+      "newPath": "IE_2025_ACL_2025.acl-long.1298.pdf",
+      "sizeBytes": 685981
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1359.pdf",
+      "newPath": "IE_2025_ACL_2025.acl-long.1359.pdf",
+      "sizeBytes": 4586849
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1460.pdf",
+      "newPath": "IE_2025_ACL_2025.acl-long.1460.pdf",
+      "sizeBytes": 2094603
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.844.pdf",
+      "newPath": "IE_2025_ACL_2025.acl-long.844.pdf",
+      "sizeBytes": 5147302
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.732.pdf",
+      "newPath": "IE_2025_EMNLP_2025.emnlp-main.732.pdf",
+      "sizeBytes": 722717
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.871.pdf",
+      "newPath": "IE_2025_EMNLP_2025.emnlp-main.871.pdf",
+      "sizeBytes": 2004024
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_NAACL_2025.naacl-long.319.pdf",
+      "newPath": "IE_2025_NAACL_2025.naacl-long.319.pdf",
+      "sizeBytes": 4148212
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.1603.pdf",
+      "newPath": "IE_2026_ACL_2026.acl-long.1603.pdf",
+      "sizeBytes": 690216
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.271.pdf",
+      "newPath": "IE_2026_ACL_2026.acl-long.271.pdf",
+      "sizeBytes": 6618869
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.757.pdf",
+      "newPath": "IE_2026_ACL_2026.acl-long.757.pdf",
+      "sizeBytes": 429168
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EACL_2026.eacl-long.265.pdf",
+      "newPath": "IE_2026_EACL_2026.eacl-long.265.pdf",
+      "sizeBytes": 1691303
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EMNLP_2026.emnlp-main.1454.pdf",
+      "newPath": "IE_2026_EMNLP_2026.emnlp-main.1454.pdf",
+      "sizeBytes": 48870273
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_SIGMOD_REVEAL_3769823.pdf",
+      "newPath": "IE_2026_SIGMOD_REVEAL_3769823.pdf",
+      "sizeBytes": 1350048
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2023_EMNLP_2023.emnlp-main.13.pdf",
+      "newPath": "MA_2023_EMNLP_2023.emnlp-main.13.pdf",
+      "sizeBytes": 461540
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_ACL_2024.acl-long.331.pdf",
+      "newPath": "MA_2024_ACL_2024.acl-long.331.pdf",
+      "sizeBytes": 1250295
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_ACL_2024.acl-long.786.pdf",
+      "newPath": "MA_2024_ACL_2024.acl-long.786.pdf",
+      "sizeBytes": 2969881
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_EMNLP_2024.emnlp-main.158.pdf",
+      "newPath": "MA_2024_EMNLP_2024.emnlp-main.158.pdf",
+      "sizeBytes": 859712
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.421.pdf",
+      "newPath": "MA_2025_ACL_2025.acl-long.421.pdf",
+      "sizeBytes": 2487425
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.757.pdf",
+      "newPath": "MA_2025_ACL_2025.acl-long.757.pdf",
+      "sizeBytes": 6764646
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.1660.pdf",
+      "newPath": "MA_2025_EMNLP_2025.emnlp-main.1660.pdf",
+      "sizeBytes": 918565
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.584.pdf",
+      "newPath": "MA_2025_EMNLP_2025.emnlp-main.584.pdf",
+      "sizeBytes": 1503840
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.623.pdf",
+      "newPath": "MA_2025_EMNLP_2025.emnlp-main.623.pdf",
+      "sizeBytes": 1399507
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.772.pdf",
+      "newPath": "MA_2025_EMNLP_2025.emnlp-main.772.pdf",
+      "sizeBytes": 523928
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_NAACL_2025.naacl-long.475.pdf",
+      "newPath": "MA_2025_NAACL_2025.naacl-long.475.pdf",
+      "sizeBytes": 710525
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_NAACL_2025.naacl-long.498.pdf",
+      "newPath": "MA_2025_NAACL_2025.naacl-long.498.pdf",
+      "sizeBytes": 733559
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.1234.pdf",
+      "newPath": "MA_2026_ACL_2026.acl-long.1234.pdf",
+      "sizeBytes": 6624159
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.1543.pdf",
+      "newPath": "MA_2026_ACL_2026.acl-long.1543.pdf",
+      "sizeBytes": 3873635
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.581.pdf",
+      "newPath": "MA_2026_ACL_2026.acl-long.581.pdf",
+      "sizeBytes": 554345
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.912.pdf",
+      "newPath": "MA_2026_ACL_2026.acl-long.912.pdf",
+      "sizeBytes": 4190012
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1012.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.1012.pdf",
+      "sizeBytes": 1597513
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1194.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.1194.pdf",
+      "sizeBytes": 445146
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1381.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.1381.pdf",
+      "sizeBytes": 3238088
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1446.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.1446.pdf",
+      "sizeBytes": 684197
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1564.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.1564.pdf",
+      "sizeBytes": 1408468
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2031.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.2031.pdf",
+      "sizeBytes": 1013437
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2061.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.2061.pdf",
+      "sizeBytes": 9039838
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2214.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.2214.pdf",
+      "sizeBytes": 2717551
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.798.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.798.pdf",
+      "sizeBytes": 2349713
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.850.pdf",
+      "newPath": "MA_2026_EMNLP_2026.emnlp-main.850.pdf",
+      "sizeBytes": 1548698
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.161.pdf",
+      "newPath": "GEN_2024_ACL_2024.acl-long.161.pdf",
+      "sizeBytes": 1106967
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.397.pdf",
+      "newPath": "GEN_2024_ACL_2024.acl-long.397.pdf",
+      "sizeBytes": 481127
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.540.pdf",
+      "newPath": "GEN_2024_ACL_2024.acl-long.540.pdf",
+      "sizeBytes": 2910714
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.585.pdf",
+      "newPath": "GEN_2024_ACL_2024.acl-long.585.pdf",
+      "sizeBytes": 1020530
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.59.pdf",
+      "newPath": "GEN_2024_ACL_2024.acl-long.59.pdf",
+      "sizeBytes": 716194
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.641.pdf",
+      "newPath": "GEN_2024_ACL_2024.acl-long.641.pdf",
+      "sizeBytes": 574412
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.702.pdf",
+      "newPath": "GEN_2024_ACL_2024.acl-long.702.pdf",
+      "sizeBytes": 415967
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.178.pdf",
+      "newPath": "GEN_2024_EMNLP_2024.emnlp-main.178.pdf",
+      "sizeBytes": 4881157
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.249.pdf",
+      "newPath": "GEN_2024_EMNLP_2024.emnlp-main.249.pdf",
+      "sizeBytes": 5574408
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.347.pdf",
+      "newPath": "GEN_2024_EMNLP_2024.emnlp-main.347.pdf",
+      "sizeBytes": 3226543
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.527.pdf",
+      "newPath": "GEN_2024_EMNLP_2024.emnlp-main.527.pdf",
+      "sizeBytes": 886957
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.813.pdf",
+      "newPath": "GEN_2024_EMNLP_2024.emnlp-main.813.pdf",
+      "sizeBytes": 429577
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.210.pdf",
+      "newPath": "GEN_2024_NAACL_2024.naacl-long.210.pdf",
+      "sizeBytes": 1601094
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.364.pdf",
+      "newPath": "GEN_2024_NAACL_2024.naacl-long.364.pdf",
+      "sizeBytes": 1503739
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1062.pdf",
+      "newPath": "GEN_2025_ACL_2025.acl-long.1062.pdf",
+      "sizeBytes": 22506702
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1456.pdf",
+      "newPath": "GEN_2025_ACL_2025.acl-long.1456.pdf",
+      "sizeBytes": 5998677
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.301.pdf",
+      "newPath": "GEN_2025_ACL_2025.acl-long.301.pdf",
+      "sizeBytes": 7659440
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.319.pdf",
+      "newPath": "GEN_2025_ACL_2025.acl-long.319.pdf",
+      "sizeBytes": 807313
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.415.pdf",
+      "newPath": "GEN_2025_ACL_2025.acl-long.415.pdf",
+      "sizeBytes": 1352205
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.968.pdf",
+      "newPath": "GEN_2025_ACL_2025.acl-long.968.pdf",
+      "sizeBytes": 8549776
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
+      "newPath": "GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
+      "sizeBytes": 304807
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1738.pdf",
+      "newPath": "GEN_2025_EMNLP_2025.emnlp-main.1738.pdf",
+      "sizeBytes": 897306
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2025_NAACL_2025.naacl-long.56.pdf",
+      "newPath": "GEN_2025_NAACL_2025.naacl-long.56.pdf",
+      "sizeBytes": 758968
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1164.pdf",
+      "newPath": "GEN_2026_ACL_2026.acl-long.1164.pdf",
+      "sizeBytes": 9984798
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1188.pdf",
+      "newPath": "GEN_2026_ACL_2026.acl-long.1188.pdf",
+      "sizeBytes": 2755719
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2026_EACL_2026.eacl-long.8.pdf",
+      "newPath": "GEN_2026_EACL_2026.eacl-long.8.pdf",
+      "sizeBytes": 3082393
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1082.pdf",
+      "newPath": "GEN_2026_EMNLP_2026.emnlp-main.1082.pdf",
+      "sizeBytes": 1008119
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1494.pdf",
+      "newPath": "GEN_2026_EMNLP_2026.emnlp-main.1494.pdf",
+      "sizeBytes": 593000
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1906.pdf",
+      "newPath": "GEN_2026_EMNLP_2026.emnlp-main.1906.pdf",
+      "sizeBytes": 875363
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.2421.pdf",
+      "newPath": "GEN_2026_EMNLP_2026.emnlp-main.2421.pdf",
+      "sizeBytes": 1085722
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2022_ACL_2022.acl-long.493.pdf",
+      "newPath": "RET_2022_ACL_2022.acl-long.493.pdf",
+      "sizeBytes": 5393963
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.411.pdf",
+      "newPath": "RET_2022_EMNLP_2022.emnlp-main.411.pdf",
+      "sizeBytes": 352731
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.95.pdf",
+      "newPath": "RET_2022_EMNLP_2022.emnlp-main.95.pdf",
+      "sizeBytes": 662467
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2022_NAACL_2022.naacl-main.305.pdf",
+      "newPath": "RET_2022_NAACL_2022.naacl-main.305.pdf",
+      "sizeBytes": 850198
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.746.pdf",
+      "newPath": "RET_2023_ACL_2023.acl-long.746.pdf",
+      "sizeBytes": 1434911
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.885.pdf",
+      "newPath": "RET_2023_ACL_2023.acl-long.885.pdf",
+      "sizeBytes": 503648
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2023_EACL_2023.eacl-main.203.pdf",
+      "newPath": "RET_2023_EACL_2023.eacl-main.203.pdf",
+      "sizeBytes": 849774
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2023_EMNLP_2023.emnlp-main.693.pdf",
+      "newPath": "RET_2023_EMNLP_2023.emnlp-main.693.pdf",
+      "sizeBytes": 605091
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2024_ACL_2024.acl-long.236.pdf",
+      "newPath": "RET_2024_ACL_2024.acl-long.236.pdf",
+      "sizeBytes": 454341
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
+      "newPath": "RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
+      "sizeBytes": 329061
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.199.pdf",
+      "newPath": "RET_2024_EMNLP_2024.emnlp-main.199.pdf",
+      "sizeBytes": 329312
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2024_NAACL_2024.naacl-long.96.pdf",
+      "newPath": "RET_2024_NAACL_2024.naacl-long.96.pdf",
+      "sizeBytes": 1466709
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2024_NeurIPS_gretriever.pdf",
+      "newPath": "RET_2024_NeurIPS_gretriever.pdf",
+      "sizeBytes": 4747389
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2024_SIGIR_setwise.pdf",
+      "newPath": "RET_2024_SIGIR_setwise.pdf",
+      "sizeBytes": 2524566
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.16.pdf",
+      "newPath": "RET_2025_ACL_2025.acl-long.16.pdf",
+      "sizeBytes": 492360
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.354.pdf",
+      "newPath": "RET_2025_ACL_2025.acl-long.354.pdf",
+      "sizeBytes": 4410133
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.43.pdf",
+      "newPath": "RET_2025_ACL_2025.acl-long.43.pdf",
+      "sizeBytes": 928282
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.447.pdf",
+      "newPath": "RET_2025_ACL_2025.acl-long.447.pdf",
+      "sizeBytes": 1019825
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.1011.pdf",
+      "newPath": "RET_2025_EMNLP_2025.emnlp-main.1011.pdf",
+      "sizeBytes": 689925
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.429.pdf",
+      "newPath": "RET_2025_EMNLP_2025.emnlp-main.429.pdf",
+      "sizeBytes": 1851475
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.436.pdf",
+      "newPath": "RET_2025_EMNLP_2025.emnlp-main.436.pdf",
+      "sizeBytes": 6469153
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.608.pdf",
+      "newPath": "RET_2025_EMNLP_2025.emnlp-main.608.pdf",
+      "sizeBytes": 802069
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2025_NAACL_2025.naacl-long.449.pdf",
+      "newPath": "RET_2025_NAACL_2025.naacl-long.449.pdf",
+      "sizeBytes": 786831
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.1662.pdf",
+      "newPath": "RET_2026_ACL_2026.acl-long.1662.pdf",
+      "sizeBytes": 673802
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.329.pdf",
+      "newPath": "RET_2026_ACL_2026.acl-long.329.pdf",
+      "sizeBytes": 1570476
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1379.pdf",
+      "newPath": "RET_2026_EMNLP_2026.emnlp-main.1379.pdf",
+      "sizeBytes": 826213
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1897.pdf",
+      "newPath": "RET_2026_EMNLP_2026.emnlp-main.1897.pdf",
+      "sizeBytes": 1814201
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
+      "newPath": "RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
+      "sizeBytes": 4770474
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
+      "newPath": "RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
+      "sizeBytes": 1812503
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2613.pdf",
+      "newPath": "RET_2026_EMNLP_2026.emnlp-main.2613.pdf",
+      "sizeBytes": 994080
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2695.pdf",
+      "newPath": "RET_2026_EMNLP_2026.emnlp-main.2695.pdf",
+      "sizeBytes": 242365
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.595.pdf",
+      "newPath": "RET_2026_EMNLP_2026.emnlp-main.595.pdf",
+      "sizeBytes": 681057
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_ICML_stouras26a.pdf",
+      "newPath": "RET_2026_ICML_stouras26a.pdf",
+      "sizeBytes": 1144513
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/02_RAG/RET_2026_WWW_compselect.pdf",
+      "newPath": "RET_2026_WWW_compselect.pdf",
+      "sizeBytes": 1934502
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/开题报告.docx",
+      "newPath": "开题报告.docx",
+      "sizeBytes": 1346032
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/科研配图/图1.1_研究框架.png",
+      "newPath": "图1.1_研究框架.png",
+      "sizeBytes": 363059
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/科研配图/图1.1_研究框架.svg",
+      "newPath": "图1.1_研究框架.svg",
+      "sizeBytes": 18839
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/科研配图/图1.2_多智能体协作决策.png",
+      "newPath": "图1.2_多智能体协作决策.png",
+      "sizeBytes": 433056
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/科研配图/图1.2_多智能体协作决策.svg",
+      "newPath": "图1.2_多智能体协作决策.svg",
+      "sizeBytes": 12021
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/科研配图/图1.3_证据补全检索.png",
+      "newPath": "图1.3_证据补全检索.png",
+      "sizeBytes": 503536
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/科研配图/图1.3_证据补全检索.svg",
+      "newPath": "图1.3_证据补全检索.svg",
+      "sizeBytes": 11314
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/论文核读索引.html",
+      "newPath": "论文核读索引.html",
+      "sizeBytes": 197102
+    },
+    {
+      "oldPath": "开题重设计_百篇增读/选题取舍与实验设计.html",
+      "newPath": "选题取舍与实验设计.html",
+      "sizeBytes": 34485
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/DB_2022_KDD_NumericalTuples.pdf",
+      "newPath": "DB_2022_KDD_NumericalTuples.pdf",
+      "sizeBytes": 1746741
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/DB_2023_PVLDB_Starmie.pdf",
+      "newPath": "DB_2023_PVLDB_Starmie.pdf",
+      "sizeBytes": 3360546
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_DocETL.pdf",
+      "newPath": "DB_2025_PVLDB_DocETL.pdf",
+      "sizeBytes": 3010013
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_Doctopus.pdf",
+      "newPath": "DB_2025_PVLDB_Doctopus.pdf",
+      "sizeBytes": 1923385
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_LOTUS.pdf",
+      "newPath": "DB_2025_PVLDB_LOTUS.pdf",
+      "sizeBytes": 1607811
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_QUEST.pdf",
+      "newPath": "DB_2025_PVLDB_QUEST.pdf",
+      "sizeBytes": 6944478
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/DB_2026_KDD_PDFTableBench.pdf",
+      "newPath": "DB_2026_KDD_PDFTableBench.pdf",
+      "sizeBytes": 2331465
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/EVAL_2024_Nature_SemanticEntropy.pdf",
+      "newPath": "EVAL_2024_Nature_SemanticEntropy.pdf",
+      "sizeBytes": 2294477
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2022_ACL_UIE.pdf",
+      "newPath": "IE_2022_ACL_UIE.pdf",
+      "sizeBytes": 576383
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2022_EMNLP_ReSel.pdf",
+      "newPath": "IE_2022_EMNLP_ReSel.pdf",
+      "sizeBytes": 1377392
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2023_EMNLP_IPGPF.pdf",
+      "newPath": "IE_2023_EMNLP_IPGPF.pdf",
+      "sizeBytes": 1886251
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2023_EMNLP_S2abEL.pdf",
+      "newPath": "IE_2023_EMNLP_S2abEL.pdf",
+      "sizeBytes": 882586
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2024_EMNLP_ArxivDIGESTables.pdf",
+      "newPath": "IE_2024_EMNLP_ArxivDIGESTables.pdf",
+      "sizeBytes": 1745359
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2024_NAACL_POLYIE.pdf",
+      "newPath": "IE_2024_NAACL_POLYIE.pdf",
+      "sizeBytes": 923650
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2024_NatureCommunications_Dagdelen.pdf",
+      "newPath": "IE_2024_NatureCommunications_Dagdelen.pdf",
+      "sizeBytes": 2209157
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2025_NAACL_MatViX.pdf",
+      "newPath": "IE_2025_NAACL_MatViX.pdf",
+      "sizeBytes": 1429988
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2026_AAAI_GenExtract.pdf",
+      "newPath": "IE_2026_AAAI_GenExtract.pdf",
+      "sizeBytes": 1060338
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/IE_2026_NatureCommunications_ReactionSeek.pdf",
+      "newPath": "IE_2026_NatureCommunications_ReactionSeek.pdf",
+      "sizeBytes": 3052577
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2024_ICML_ShouldWeGoMAD.pdf",
+      "newPath": "MA_2024_ICML_ShouldWeGoMAD.pdf",
+      "sizeBytes": 838258
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2025_ACL_AgentDropout.pdf",
+      "newPath": "MA_2025_ACL_AgentDropout.pdf",
+      "sizeBytes": 1119939
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AFlow.pdf",
+      "newPath": "MA_2025_ICLR_AFlow.pdf",
+      "sizeBytes": 1210853
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AgentPrune.pdf",
+      "newPath": "MA_2025_ICLR_AgentPrune.pdf",
+      "sizeBytes": 11595860
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2025_ICLR_TestTimeCompute.pdf",
+      "newPath": "MA_2025_ICLR_TestTimeCompute.pdf",
+      "sizeBytes": 3747814
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2025_ICML_WhoWhen.pdf",
+      "newPath": "MA_2025_ICML_WhoWhen.pdf",
+      "sizeBytes": 1406624
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_DebateOrVote.pdf",
+      "newPath": "MA_2025_NeurIPS_DebateOrVote.pdf",
+      "sizeBytes": 506116
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_MAST.pdf",
+      "newPath": "MA_2025_NeurIPS_MAST.pdf",
+      "sizeBytes": 1029891
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2022_EMNLP_MuRAG.pdf",
+      "newPath": "RAG_2022_EMNLP_MuRAG.pdf",
+      "sizeBytes": 3748824
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2023_EMNLP_ALCE.pdf",
+      "newPath": "RAG_2023_EMNLP_ALCE.pdf",
+      "sizeBytes": 481920
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2024_EMNLP_AdaptiveQA.pdf",
+      "newPath": "RAG_2024_EMNLP_AdaptiveQA.pdf",
+      "sizeBytes": 372150
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2024_NAACL_ExpertQA.pdf",
+      "newPath": "RAG_2024_NAACL_ExpertQA.pdf",
+      "sizeBytes": 6196345
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2025_ACL_SetR.pdf",
+      "newPath": "RAG_2025_ACL_SetR.pdf",
+      "sizeBytes": 1757270
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2025_EMNLP_MMDocIR.pdf",
+      "newPath": "RAG_2025_EMNLP_MMDocIR.pdf",
+      "sizeBytes": 12152481
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2025_ICLR_SufficientContext.pdf",
+      "newPath": "RAG_2025_ICLR_SufficientContext.pdf",
+      "sizeBytes": 970808
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2025_NAACL_IFIR.pdf",
+      "newPath": "RAG_2025_NAACL_IFIR.pdf",
+      "sizeBytes": 565963
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2025_TACL_TANQ.pdf",
+      "newPath": "RAG_2025_TACL_TANQ.pdf",
+      "sizeBytes": 3645149
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2026_ACL_ConfRAG.pdf",
+      "newPath": "RAG_2026_ACL_ConfRAG.pdf",
+      "sizeBytes": 1767187
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2026_ACL_S2GRAG.pdf",
+      "newPath": "RAG_2026_ACL_S2GRAG.pdf",
+      "sizeBytes": 399340
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2026_ACL_VisualUtility.pdf",
+      "newPath": "RAG_2026_ACL_VisualUtility.pdf",
+      "sizeBytes": 6559937
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/RAG_2026_ICLR_CFRAG.pdf",
+      "newPath": "RAG_2026_ICLR_CFRAG.pdf",
+      "sizeBytes": 3620996
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/开题选题与实验设计.html",
+      "newPath": "开题选题与实验设计.html",
+      "sizeBytes": 26774
+    },
+    {
+      "oldPath": "近五年顶会顶刊_20261130/逐篇论文核读索引.html",
+      "newPath": "逐篇论文核读索引.html",
+      "sizeBytes": 73150
+    }
+  ]
+}

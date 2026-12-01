@@ -39,9 +39,9 @@ def is_core(paper: dict) -> bool:
 
 def category(paper: dict) -> str:
     path = paper["sourcePath"]
-    if "/RET_" in path:
+    if path.startswith("RET_"):
         return "检索与重排组件"
-    if "/GEN_" in path:
+    if path.startswith("GEN_"):
         return "生成、证据与可信性"
     return "系统、基准与领域应用"
 
@@ -75,7 +75,7 @@ def main() -> None:
     theses = [paper for paper in selected if "硕士" in paper.get("venue", "")]
     for paper in theses:
         lines.append(f"- **{clean(paper['titleOriginal'])}**｜{paper['year'] or '年份待核'}｜{clean(paper['venue'])}｜`{paper['sourcePath']}`")
-    lines += ["", "## 全量相关文件", "", "分类依据：`RET`/`GEN` 文件夹与其余系统、基准、应用；其中部分论文只研究 RAG 的某一组件，不能直接当作完整 RAG 系统。", ""]
+    lines += ["", "## 全量相关文件", "", "分类依据：`RET_`/`GEN_` 文件名前缀与其余系统、基准、应用；其中部分论文只研究 RAG 的某一组件，不能直接当作完整 RAG 系统。", ""]
     for label, rows in groups.items():
         lines += [f"### {label}（{len(rows)}）", "", "| 原题 | 年份 | 来源 | 关联 | 本地相对路径 |", "|---|---:|---|---|---|"]
         for paper in sorted(rows, key=lambda row: (-(int(row["year"]) if str(row["year"]).isdigit() else 0), row["sourcePath"])):

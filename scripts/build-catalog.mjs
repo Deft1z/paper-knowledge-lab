@@ -12,6 +12,12 @@ const sources = read("data/catalog-sources.json");
 const readerOverviews = read("data/reader-overviews.json");
 const generatedOverviewPath = "data/reader-overviews-generated.json";
 const generatedOverviews = existsSync(resolve(root, generatedOverviewPath)) ? read(generatedOverviewPath) : [];
+const chapterGuidePath = "data/chapter-guides-generated.json";
+const chapterGuides = existsSync(resolve(root, chapterGuidePath)) ? read(chapterGuidePath) : [];
+const chapterByHash = new Map(chapterGuides.map((item) => [item.sha256, item]));
+const expandedSummaryPath = "data/summaries-expanded.json";
+const expandedSummaries = existsSync(resolve(root, expandedSummaryPath)) ? read(expandedSummaryPath) : [];
+const expandedByHash = new Map(expandedSummaries.map((item) => [item.sha256, item.summary]));
 const titleTranslations = read("data/title-translations.json");
 const titleCorrections = read("data/title-corrections.json");
 const polymerAnalysis = read("data/polymer-deep-analysis.json");
@@ -59,6 +65,32 @@ const curatedPaths = new Map([
 ]);
 const normalize = (value) => typeof value === "string" ? value.trim() : "";
 const isHttp = (value) => /^https:\/\//i.test(value || "");
+const CCF_2026 = "https://scdm-shu.github.io/ccf/2026-CCF-Ranking.pdf";
+function publicationLevel(venue, path, recorded) {
+  const existing = normalize(recorded);
+  if (existing && !/待核对|待确认/.test(existing)) return { level: existing, source: "" };
+  const combined = `${venue} ${path}`;
+  if (/硕士|博士|学位论文/.test(venue)) return { level: "学位论文（无会议级别）", source: "" };
+  if (/findings|industry|workshop|companion/i.test(combined)) return { level: "附属论文集（不等同主会）", source: "" };
+  if (/arxiv|preprint/i.test(venue)) return { level: "预印本（未正式定级）", source: "" };
+  if (/^TACL\b/i.test(venue)) return { level: "期刊论文（无会议级别）", source: "" };
+  if (/SIGMOD/i.test(path) && /Proceedings of the ACM on Management of Data/i.test(venue)) {
+    return { level: "SIGMOD论文集（对应CCF 2026 A类会议）", source: CCF_2026 };
+  }
+  const ranking = [
+    [/^NAACL\b/i, "B"], [/^EMNLP\b/i, "B"], [/^ACL\b/i, "A"],
+    [/^ICLR\b/i, "A"], [/^ICML\b/i, "A"], [/^NeurIPS\b/i, "A"],
+    [/^KDD\b/i, "A"], [/^AAAI\b/i, "A"], [/^ACM SIGMOD\b/i, "A"],
+    [/^SIGIR\b/i, "A"], [/^WWW\b/i, "A"],
+  ].find(([pattern]) => pattern.test(venue));
+  if (ranking) return { level: `CCF 2026 ${ranking[1]}类会议`, source: CCF_2026 };
+  if (/^PVLDB\b/i.test(venue)) return { level: "VLDB论文集（对应CCF 2026 A类会议）", source: CCF_2026 };
+  if (/^(?:AACL|EACL)\b/i.test(venue)) return { level: "会议论文（级别待核）", source: "" };
+  if (/Nature|Scientific Data|npj |Journal|Reports|Materials|Transactions|Communications/i.test(venue)) {
+    return { level: "期刊论文（无会议级别）", source: "" };
+  }
+  return { level: existing || "级别待核", source: "" };
+}
 
 const curatedOutput = curated.map((paper) => {
   const sourcePath = curatedPaths.get(paper.id);
@@ -84,18 +116,22 @@ function createEntry(file, duplicateOf = "") {
   const titleDraft = titlesByPath.get(path) || {};
   const titleCorrection = titleCorrectionsByPath.get(path) || {};
   const analysis = analysisByPath.get(path) || {};
+  const chapter = chapterByHash.get(file.sha256) || {};
   const title = normalize(titleCorrection.titleOriginal) || normalize(meta.titleOriginal) || normalize(file.title) || file.fileName;
   const authors = Array.isArray(overview.authors) && overview.authors.length ? overview.authors :
     Array.isArray(enriched.authors) && enriched.authors.length ? enriched.authors :
     Array.isArray(meta.authors) ? meta.authors.filter((value) => normalize(value)) : [];
-  const sections = [
-    ...(Array.isArray(overview.sections) ? overview.sections : []),
-    ...(analysis.sections || []),
-  ];
+  const sections = Array.isArray(chapter.sections) && chapter.sections.length
+    ? chapter.sections.map((section) => ({ ...section, overview: `${section.overview}（PDF 第 ${section.pages.join("、")} 页）` }))
+    : [...(Array.isArray(overview.sections) ? overview.sections : []), ...(analysis.sections || [])];
   const parsedYear = Number(meta.year);
   const year = Number.isInteger(parsedYear) && parsedYear >= 1900 && parsedYear <= 2027 ? parsedYear : "";
   const venueFromPath = ["NAACL", "EACL", "AACL", "TACL"].find((name) =>
     new RegExp(`(?:^|[/_])${name}(?:[_./0-9]|$)`, "i").test(path)) || "";
+  const venue = venueFromPath && /^(ACL(?: \d{4})?|待核对)?$/i.test(normalize(overview.venue) || normalize(enriched.venue) || normalize(meta.venue))
+    ? `${venueFromPath}${year ? ` ${year}` : ""}`
+    : normalize(overview.venue) || normalize(enriched.venue) || normalize(meta.venue);
+  const level = publicationLevel(venue, path, meta.level);
   const suffix = duplicateOf ? `-dup-${createHash("sha256").update(path).digest("hex").slice(0, 8)}` : "";
   const note = [
     "本条由本地 PDF 目录自动编目；元数据尚待逐篇人工核对。",
@@ -111,18 +147,22 @@ function createEntry(file, duplicateOf = "") {
     titleTranslationStatus: titleDraft.titleTranslated && !titleCorrection.titleTranslated && !overview.titleTranslated && !meta.titleTranslated ? "自动翻译，待核对" : "",
     year,
     type: "论文",
-    venue: venueFromPath && /^(ACL(?: \d{4})?|待核对)?$/i.test(normalize(overview.venue) || normalize(enriched.venue) || normalize(meta.venue))
-      ? `${venueFromPath}${year ? ` ${year}` : ""}`
-      : normalize(overview.venue) || normalize(enriched.venue) || normalize(meta.venue),
-    level: normalize(meta.level),
+    venue,
+    level: level.level,
     authors,
     paperUrl: isHttp(overview.paperUrl) ? overview.paperUrl : isHttp(source.officialUrl) ? source.officialUrl : "",
     pdfUrl: /^\.\/papers\/[A-Za-z0-9_.-]+\.pdf$/.test(overview.pdfUrl || "") ? overview.pdfUrl : isHttp(overview.pdfUrl) ? overview.pdfUrl : isHttp(source.pdfUrl) ? source.pdfUrl : "",
     license: normalize(overview.license),
     licenseUrl: isHttp(overview.licenseUrl) ? overview.licenseUrl : "",
     tags: [...new Set([...(file.tags || []), ...(duplicateOf ? ["重复文件"] : [])])],
-    summary: normalize(analysis.summary) || normalize(overview.summary) || "目录已收录，详细内容与逐段讲解待整理。",
-    sourceNote: [note, normalize(overview.sourceNote), normalize(analysis.sourceNote),
+    summary: normalize(analysis.summary) || normalize(expandedByHash.get(file.sha256)) || normalize(overview.summary) || "目录已收录，详细内容与逐段讲解待整理。",
+    sourceNote: [note,
+      chapter.sections?.length && overview.reviewStatus === "codex_draft_unverified" ? "" : normalize(overview.sourceNote),
+      normalize(analysis.sourceNote),
+      expandedByHash.has(file.sha256) ? "整篇简介依据章节讲解草稿整理，尚待人工复核。" : "",
+      chapter.sections?.length ? "章节讲解草稿依据 PDF 全文按页抽取的章节线索和正文片段，页码可核查，尚待逐篇人工复核。" : "",
+      chapter.sections?.some((section) => section.headingBasis === "editorial_label") ? "标有‘内容整理’的部分为知识库整理标题，原文小节标题未能确认。" : "",
+      level.source ? `会议级别按 CCF 2026 目录：${level.source}。` : "",
       enriched.evidence?.length ? `作者/来源依据：${enriched.evidence.join("；")}。` : ""].filter(Boolean).join(" "),
     sections,
     sourcePath: path,
@@ -130,6 +170,7 @@ function createEntry(file, duplicateOf = "") {
     sizeBytes: file.sizeBytes,
     pageCount: file.pageCount,
     contentStatus: sections.some((section) => section.paragraphs?.length) ? "逐段精读" :
+      chapter.sections?.length ? "章节讲解草稿" :
       sections.length ? overview.reviewStatus === "codex_draft_unverified" ? "导读草稿" : "摘要导读" : "目录收录",
     metadataStatus: {...(meta.metadataStatus || {}), ...(titleCorrection.titleOriginal ? {title: titleCorrection.evidence} : {})},
     ...(duplicateOf ? { duplicateOf } : {}),

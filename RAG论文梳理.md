@@ -33,7 +33,7 @@
 
 ## 全量相关文件
 
-分类依据：`RET`/`GEN` 文件夹与其余系统、基准、应用；其中部分论文只研究 RAG 的某一组件，不能直接当作完整 RAG 系统。
+分类依据：`RET_`/`GEN_` 文件名前缀与其余系统、基准、应用；其中部分论文只研究 RAG 的某一组件，不能直接当作完整 RAG 系统。
 
 ### 系统、基准与领域应用（27）
 
@@ -43,26 +43,26 @@
 | 面向长尾医学场景的检索增强方法研究及辅助诊断平台 | 2026 | 上海大学硕士学位论文 | RAG 主题 | `15_刘茂林_2026_面向长尾医学场景的检索增强方法研究及辅助诊断平台.pdf` |
 | 基于动态建模的自适应检索增强生成方法研究 | 2026 | 南京大学硕士学位论文 | RAG 主题 | `22_NJU_Li_2026_Adaptive_RAG.pdf` |
 | Synthesizing scientific literature with retrieval-augmented language models | 2026 | Nature, 2026 | RAG 主题 | `34_OpenScholar_Nature_2026.pdf` |
-| When the Correct Law Still Fails: A Diagnostic Benchmark for Law-in-Force Retrieval in Versioned Legal RAG | 2026 | AACL 2026 | RAG 主题 | `多智能体协作与问答_补充阅读_20261130/AACL2026_AuthorityFirst.pdf` |
-| Benchmarking LLM’s Capability in Reasoning over Conﬂicting Web References | 2026 | ACL | 相关组件/应用 | `近五年顶会顶刊_20261130/RAG_2026_ACL_ConfRAG.pdf` |
-| S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA | 2026 | ACL | RAG 主题 | `近五年顶会顶刊_20261130/RAG_2026_ACL_S2GRAG.pdf` |
-| Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation | 2026 | ACL | RAG 主题 | `近五年顶会顶刊_20261130/RAG_2026_ACL_VisualUtility.pdf` |
-| COUNTERFACTUAL REASONING FOR RETRIEVAL-AUGMENTED GENERATION | 2026 | ICLR | RAG 主题 | `近五年顶会顶刊_20261130/RAG_2026_ICLR_CFRAG.pdf` |
+| When the Correct Law Still Fails: A Diagnostic Benchmark for Law-in-Force Retrieval in Versioned Legal RAG | 2026 | AACL 2026 | RAG 主题 | `AACL2026_AuthorityFirst.pdf` |
+| Benchmarking LLM’s Capability in Reasoning over Conﬂicting Web References | 2026 | ACL | 相关组件/应用 | `RAG_2026_ACL_ConfRAG.pdf` |
+| S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA | 2026 | ACL | RAG 主题 | `RAG_2026_ACL_S2GRAG.pdf` |
+| Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation | 2026 | ACL | RAG 主题 | `RAG_2026_ACL_VisualUtility.pdf` |
+| COUNTERFACTUAL REASONING FOR RETRIEVAL-AUGMENTED GENERATION | 2026 | ICLR | RAG 主题 | `RAG_2026_ICLR_CFRAG.pdf` |
 | NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering | 2025 | ACL 2025 主会长文（Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics, Volume 1） | RAG 主题 | `NeuSym-RAG_ACL2025.pdf` |
-| Shifting from Ranking to Set Selection for Retrieval Augmented Generation | 2025 | ACL | RAG 主题 | `近五年顶会顶刊_20261130/RAG_2025_ACL_SetR.pdf` |
-| MMDOCIR: Benchmarking Multimodal Retrieval for Long Documents | 2025 | EMNLP | 相关组件/应用 | `近五年顶会顶刊_20261130/RAG_2025_EMNLP_MMDocIR.pdf` |
-| SUFFICIENT CONTEXT: A NEW LENS ON RETRIEVAL AUGMENTED GENERATION SYSTEMS | 2025 | ICLR | RAG 主题 | `近五年顶会顶刊_20261130/RAG_2025_ICLR_SufficientContext.pdf` |
-| IFIR: A Comprehensive Benchmark for Evaluating Instruction-Following in Expert-Domain Information Retrieval | 2025 | NAACL 2025 | 相关组件/应用 | `近五年顶会顶刊_20261130/RAG_2025_NAACL_IFIR.pdf` |
-| TANQ: An Open Domain Dataset of Table Answered Questions | 2025 | TACL 2025 | 相关组件/应用 | `近五年顶会顶刊_20261130/RAG_2025_TACL_TANQ.pdf` |
+| Shifting from Ranking to Set Selection for Retrieval Augmented Generation | 2025 | ACL | RAG 主题 | `RAG_2025_ACL_SetR.pdf` |
+| MMDOCIR: Benchmarking Multimodal Retrieval for Long Documents | 2025 | EMNLP | 相关组件/应用 | `RAG_2025_EMNLP_MMDocIR.pdf` |
+| SUFFICIENT CONTEXT: A NEW LENS ON RETRIEVAL AUGMENTED GENERATION SYSTEMS | 2025 | ICLR | RAG 主题 | `RAG_2025_ICLR_SufficientContext.pdf` |
+| IFIR: A Comprehensive Benchmark for Evaluating Instruction-Following in Expert-Domain Information Retrieval | 2025 | NAACL 2025 | 相关组件/应用 | `RAG_2025_NAACL_IFIR.pdf` |
+| TANQ: An Open Domain Dataset of Table Answered Questions | 2025 | TACL 2025 | 相关组件/应用 | `RAG_2025_TACL_TANQ.pdf` |
 | Rainbow RAG: An LLM-Powered RAG System for Contract Review | 2024 | Delft University of Technology 硕士学位论文 | RAG 主题 | `10_Wang_2024_Rainbow_RAG_Contract_Review.pdf` |
 | BERGEN: A Benchmarking Library for Retrieval-Augmented Generation | 2024 | EMNLP | RAG 主题 | `35_BERGEN_EMNLP_Findings_2024.pdf` |
-| Adaptive Question Answering: Enhancing Language Model Proficiency for Addressing Knowledge Conflicts with Source Citations | 2024 | EMNLP | 相关组件/应用 | `近五年顶会顶刊_20261130/RAG_2024_EMNLP_AdaptiveQA.pdf` |
-| EXPERTQA: Expert-Curated Questions and Attributed Answers | 2024 | NAACL 2024 | 相关组件/应用 | `近五年顶会顶刊_20261130/RAG_2024_NAACL_ExpertQA.pdf` |
+| Adaptive Question Answering: Enhancing Language Model Proficiency for Addressing Knowledge Conflicts with Source Citations | 2024 | EMNLP | 相关组件/应用 | `RAG_2024_EMNLP_AdaptiveQA.pdf` |
+| EXPERTQA: Expert-Curated Questions and Attributed Answers | 2024 | NAACL 2024 | 相关组件/应用 | `RAG_2024_NAACL_ExpertQA.pdf` |
 | PaperQA: Retrieval-Augmented Generative Agent for Scientific Research | 2023 | arXiv:2312.07559, 2023 | RAG 主题 | `36_PaperQA_2023_preprint.pdf` |
-| Tree of Clarifications: Answering Ambiguous Questions with Retrieval-Augmented Large Language Models | 2023 | EMNLP | RAG 主题 | `多智能体协作与问答_补充阅读_20261130/EMNLP2023_TreeClarifications.pdf` |
-| Retrieve-and-Sample: Document-level Event Argument Extraction via Hybrid Retrieval Augmentation | 2023 | ACL | RAG 主题 | `开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.17.pdf` |
-| Enabling Large Language Models to Generate Text with Citations | 2023 | EMNLP | 相关组件/应用 | `近五年顶会顶刊_20261130/RAG_2023_EMNLP_ALCE.pdf` |
-| MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text | 2022 | EMNLP | RAG 主题 | `近五年顶会顶刊_20261130/RAG_2022_EMNLP_MuRAG.pdf` |
+| Tree of Clarifications: Answering Ambiguous Questions with Retrieval-Augmented Large Language Models | 2023 | EMNLP | RAG 主题 | `EMNLP2023_TreeClarifications.pdf` |
+| Retrieve-and-Sample: Document-level Event Argument Extraction via Hybrid Retrieval Augmentation | 2023 | ACL | RAG 主题 | `IE_2023_ACL_2023.acl-long.17.pdf` |
+| Enabling Large Language Models to Generate Text with Citations | 2023 | EMNLP | 相关组件/应用 | `RAG_2023_EMNLP_ALCE.pdf` |
+| MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text | 2022 | EMNLP | RAG 主题 | `RAG_2022_EMNLP_MuRAG.pdf` |
 | 基于多智能体检索增强推理的测井领域智能问答系统设计与构建 | 待核 | 中国石油大学（北京）硕士学位论文 | RAG 主题 | `基于多智能体检索增强推理的测井领域智能问答系统设计与构建_张翕凯.pdf` |
 | 基于检索增强生成的多智能体协作模型设计与评估 | 待核 | 华中师范大学硕士学位论文 | RAG 主题 | `基于检索增强生成的多智能体协作模型设计与评估_白志创.pdf` |
 | 知识图谱驱动的大语言模型检索增强生成问答系统研究 | 待核 | 北京邮电大学硕士学位论文 | RAG 主题 | `知识图谱驱动的大语言模型检索增强生成问答系统研究_郭震雨.pdf` |
@@ -71,73 +71,73 @@
 
 | 原题 | 年份 | 来源 | 关联 | 本地相对路径 |
 |---|---:|---|---|---|
-| COSMOS: Connectivity-Oriented Submodular Maximization for Optimal Subgraph Retrieval | 2026 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.1662.pdf` |
-| STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation | 2026 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.329.pdf` |
-| PROBE: Prospective Retrieval with Oracle-Based End-Goal Distillation for Multi-Hop Question Answering | 2026 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1379.pdf` |
-| Beyond Static Retrieval: Opportunities and Pitfalls of Iterative Retrieval in GraphRAG | 2026 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1897.pdf` |
-| Subtraction Gets You More: Gap-Aware Retrieval for Multimodal Multi-Hop QA | 2026 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2132.pdf` |
-| PEARL: Front-Loading Relational Chains for Multi-Hop Table Retrieval | 2026 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2549.pdf` |
-| SciRerankBench: Benchmarking Rerankers Towards Scientific Retrieval-Augmented Generation with LLMs | 2026 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2613.pdf` |
-| SPLADE-COVER: Coverage-Aware Representations for Learned Sparse Retrieval | 2026 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2695.pdf` |
-| OntologyBench: Can Dense Retrieval Satisfy Structured Biomedical Constraints? | 2026 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.595.pdf` |
-| Retriever Portfolios: A Principled Approach to Adaptive RAG | 2026 | ICML | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2026_ICML_stouras26a.pdf` |
-| Less is More: Compact Clue Selection for Efficient Retrieval-Augmented Generation Reasoning | 2026 | WWW | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2026_WWW_compselect.pdf` |
-| ReSCORE: Label-free Iterative Retriever Training for Multi-hop Question Answering with Relevance-Consistency Supervision | 2025 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.16.pdf` |
-| Gumbel Reranking: Differentiable End-to-End Reranker Optimization | 2025 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.354.pdf` |
-| HYBGRAG: Hybrid Retrieval-Augmented Generation on Textual and Relational Knowledge Bases | 2025 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.43.pdf` |
-| Collapse of Dense Retrievers: Short, Early, and Literal Biases Outranking Factual Evidence | 2025 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.447.pdf` |
-| RaDeR: Reasoning-aware Dense Retrieval Models | 2025 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.1011.pdf` |
-| SEAL: Structure and Element Aware Learning to Improve Long Structured Document Retrieval | 2025 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.429.pdf` |
-| DocReRank: Single-Page Hard Negative Query Generation for Training Multi-Modal RAG Rerankers | 2025 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.436.pdf` |
-| LOGICOL: Logically-Informed Contrastive Learning for Set-based Dense Retrieval | 2025 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.608.pdf` |
-| Knowledge Graph-Guided Retrieval Augmented Generation | 2025 | NAACL 2025 | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2025_NAACL_2025.naacl-long.449.pdf` |
-| DAPR: A Benchmark on Document-Aware Passage Retrieval | 2024 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2024_ACL_2024.acl-long.236.pdf` |
-| PAIRDISTILL: Pairwise Relevance Distillation for Dense Retrieval | 2024 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.1013.pdf` |
-| EfficientRAG: Efficient Retriever for Multi-Hop Question Answering | 2024 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.199.pdf` |
-| End-to-End Beam Retrieval for Multi-Hop Question Answering | 2024 | NAACL 2024 | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2024_NAACL_2024.naacl-long.96.pdf` |
-| G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering | 2024 | NeurIPS | RAG 主题 | `开题重设计_百篇增读/02_RAG/RET_2024_NeurIPS_gretriever.pdf` |
-| A Setwise Approach for Effective and Highly Efficient Zero-shot Ranking with Large Language Models | 2024 | SIGIR | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2024_SIGIR_setwise.pdf` |
-| On Complementarity Objectives for Hybrid Retrieval | 2023 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.746.pdf` |
-| Few-shot Reranking for Multi-hop QA via Language Model Prompting | 2023 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.885.pdf` |
-| Finding the Law: Enhancing Statutory Article Retrieval via Graph Neural Networks | 2023 | EACL 2023 | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2023_EACL_2023.eacl-main.203.pdf` |
-| UDAPDR: Unsupervised Domain Adaptation via LLM Prompting and Distillation of Rerankers | 2023 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2023_EMNLP_2023.emnlp-main.693.pdf` |
-| Hyperlink-induced Pre-training for Passage Retrieval in Open-domain Question Answering | 2022 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2022_ACL_2022.acl-long.493.pdf` |
-| Natural Logic-guided Autoregressive Multi-hop Document Retrieval for Fact Verification | 2022 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.411.pdf` |
-| COCO-DR: Combating Distribution Shifts in Zero-Shot Dense Retrieval | 2022 | EMNLP | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.95.pdf` |
-| Collective Relevance Labeling for Passage Retrieval | 2022 | NAACL 2022 | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/RET_2022_NAACL_2022.naacl-main.305.pdf` |
+| COSMOS: Connectivity-Oriented Submodular Maximization for Optimal Subgraph Retrieval | 2026 | ACL | 相关组件/应用 | `RET_2026_ACL_2026.acl-long.1662.pdf` |
+| STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation | 2026 | ACL | RAG 主题 | `RET_2026_ACL_2026.acl-long.329.pdf` |
+| PROBE: Prospective Retrieval with Oracle-Based End-Goal Distillation for Multi-Hop Question Answering | 2026 | EMNLP | 相关组件/应用 | `RET_2026_EMNLP_2026.emnlp-main.1379.pdf` |
+| Beyond Static Retrieval: Opportunities and Pitfalls of Iterative Retrieval in GraphRAG | 2026 | EMNLP | 相关组件/应用 | `RET_2026_EMNLP_2026.emnlp-main.1897.pdf` |
+| Subtraction Gets You More: Gap-Aware Retrieval for Multimodal Multi-Hop QA | 2026 | EMNLP | 相关组件/应用 | `RET_2026_EMNLP_2026.emnlp-main.2132.pdf` |
+| PEARL: Front-Loading Relational Chains for Multi-Hop Table Retrieval | 2026 | EMNLP | 相关组件/应用 | `RET_2026_EMNLP_2026.emnlp-main.2549.pdf` |
+| SciRerankBench: Benchmarking Rerankers Towards Scientific Retrieval-Augmented Generation with LLMs | 2026 | EMNLP | RAG 主题 | `RET_2026_EMNLP_2026.emnlp-main.2613.pdf` |
+| SPLADE-COVER: Coverage-Aware Representations for Learned Sparse Retrieval | 2026 | EMNLP | 相关组件/应用 | `RET_2026_EMNLP_2026.emnlp-main.2695.pdf` |
+| OntologyBench: Can Dense Retrieval Satisfy Structured Biomedical Constraints? | 2026 | EMNLP | 相关组件/应用 | `RET_2026_EMNLP_2026.emnlp-main.595.pdf` |
+| Retriever Portfolios: A Principled Approach to Adaptive RAG | 2026 | ICML | RAG 主题 | `RET_2026_ICML_stouras26a.pdf` |
+| Less is More: Compact Clue Selection for Efficient Retrieval-Augmented Generation Reasoning | 2026 | WWW | RAG 主题 | `RET_2026_WWW_compselect.pdf` |
+| ReSCORE: Label-free Iterative Retriever Training for Multi-hop Question Answering with Relevance-Consistency Supervision | 2025 | ACL | 相关组件/应用 | `RET_2025_ACL_2025.acl-long.16.pdf` |
+| Gumbel Reranking: Differentiable End-to-End Reranker Optimization | 2025 | ACL | 相关组件/应用 | `RET_2025_ACL_2025.acl-long.354.pdf` |
+| HYBGRAG: Hybrid Retrieval-Augmented Generation on Textual and Relational Knowledge Bases | 2025 | ACL | RAG 主题 | `RET_2025_ACL_2025.acl-long.43.pdf` |
+| Collapse of Dense Retrievers: Short, Early, and Literal Biases Outranking Factual Evidence | 2025 | ACL | 相关组件/应用 | `RET_2025_ACL_2025.acl-long.447.pdf` |
+| RaDeR: Reasoning-aware Dense Retrieval Models | 2025 | EMNLP | 相关组件/应用 | `RET_2025_EMNLP_2025.emnlp-main.1011.pdf` |
+| SEAL: Structure and Element Aware Learning to Improve Long Structured Document Retrieval | 2025 | EMNLP | 相关组件/应用 | `RET_2025_EMNLP_2025.emnlp-main.429.pdf` |
+| DocReRank: Single-Page Hard Negative Query Generation for Training Multi-Modal RAG Rerankers | 2025 | EMNLP | RAG 主题 | `RET_2025_EMNLP_2025.emnlp-main.436.pdf` |
+| LOGICOL: Logically-Informed Contrastive Learning for Set-based Dense Retrieval | 2025 | EMNLP | 相关组件/应用 | `RET_2025_EMNLP_2025.emnlp-main.608.pdf` |
+| Knowledge Graph-Guided Retrieval Augmented Generation | 2025 | NAACL 2025 | RAG 主题 | `RET_2025_NAACL_2025.naacl-long.449.pdf` |
+| DAPR: A Benchmark on Document-Aware Passage Retrieval | 2024 | ACL | 相关组件/应用 | `RET_2024_ACL_2024.acl-long.236.pdf` |
+| PAIRDISTILL: Pairwise Relevance Distillation for Dense Retrieval | 2024 | EMNLP | 相关组件/应用 | `RET_2024_EMNLP_2024.emnlp-main.1013.pdf` |
+| EfficientRAG: Efficient Retriever for Multi-Hop Question Answering | 2024 | EMNLP | 相关组件/应用 | `RET_2024_EMNLP_2024.emnlp-main.199.pdf` |
+| End-to-End Beam Retrieval for Multi-Hop Question Answering | 2024 | NAACL 2024 | 相关组件/应用 | `RET_2024_NAACL_2024.naacl-long.96.pdf` |
+| G-Retriever: Retrieval-Augmented Generation for Textual Graph Understanding and Question Answering | 2024 | NeurIPS | RAG 主题 | `RET_2024_NeurIPS_gretriever.pdf` |
+| A Setwise Approach for Effective and Highly Efficient Zero-shot Ranking with Large Language Models | 2024 | SIGIR | 相关组件/应用 | `RET_2024_SIGIR_setwise.pdf` |
+| On Complementarity Objectives for Hybrid Retrieval | 2023 | ACL | 相关组件/应用 | `RET_2023_ACL_2023.acl-long.746.pdf` |
+| Few-shot Reranking for Multi-hop QA via Language Model Prompting | 2023 | ACL | 相关组件/应用 | `RET_2023_ACL_2023.acl-long.885.pdf` |
+| Finding the Law: Enhancing Statutory Article Retrieval via Graph Neural Networks | 2023 | EACL 2023 | 相关组件/应用 | `RET_2023_EACL_2023.eacl-main.203.pdf` |
+| UDAPDR: Unsupervised Domain Adaptation via LLM Prompting and Distillation of Rerankers | 2023 | EMNLP | 相关组件/应用 | `RET_2023_EMNLP_2023.emnlp-main.693.pdf` |
+| Hyperlink-induced Pre-training for Passage Retrieval in Open-domain Question Answering | 2022 | ACL | 相关组件/应用 | `RET_2022_ACL_2022.acl-long.493.pdf` |
+| Natural Logic-guided Autoregressive Multi-hop Document Retrieval for Fact Verification | 2022 | EMNLP | 相关组件/应用 | `RET_2022_EMNLP_2022.emnlp-main.411.pdf` |
+| COCO-DR: Combating Distribution Shifts in Zero-Shot Dense Retrieval | 2022 | EMNLP | 相关组件/应用 | `RET_2022_EMNLP_2022.emnlp-main.95.pdf` |
+| Collective Relevance Labeling for Passage Retrieval | 2022 | NAACL 2022 | 相关组件/应用 | `RET_2022_NAACL_2022.naacl-main.305.pdf` |
 
 ### 生成、证据与可信性（30）
 
 | 原题 | 年份 | 来源 | 关联 | 本地相对路径 |
 |---|---:|---|---|---|
-| Chart-MRAG: Benchmarking Multimodal Retrieval Augmented Generation on Chart-based Documents | 2026 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1164.pdf` |
-| Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation | 2026 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1188.pdf` |
-| T2-RAGBench: Text-and-Table Benchmark for Evaluating Retrieval-Augmented Generation | 2026 | EACL 2026 | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2026_EACL_2026.eacl-long.8.pdf` |
-| Concise and Sufficient Sub-Sentence Citations for Retrieval-Augmented Generation | 2026 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1082.pdf` |
-| Beyond Static Grounding: Behavioral Contracts for Trustworthy Retrieval-Augmented Generation | 2026 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1494.pdf` |
-| Lost at the End: Primacy Bias in Multimodal Retrieval-Augmented Question Answering | 2026 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1906.pdf` |
-| Beyond Epistemic Collapse: Disagreement-Aware Scientiﬁc Retrieval-Augmented Generation | 2026 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.2421.pdf` |
-| FaithfulRAG: Fact-Level Conflict Modeling for Context-Faithful Retrieval-Augmented Generation | 2025 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1062.pdf` |
-| VISA: Retrieval Augmented Generation with Visual Source Attribution | 2025 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1456.pdf` |
-| HOH: A Dynamic Benchmark for Evaluating the Impact of Outdated Information on Retrieval-Augmented Generation | 2025 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.301.pdf` |
-| Adaptive Retrieval without Self-Knowledge? Bringing Uncertainty Back Home | 2025 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.319.pdf` |
-| Unanswerability Evaluation for Retrieval Augmented Generation | 2025 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.415.pdf` |
-| A Reality Check on Context Utilisation for Retrieval-Augmented Generation | 2025 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.968.pdf` |
-| Stronger Baselines for Retrieval-Augmented Generation with Long-Context Language Models | 2025 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1656.pdf` |
-| Retrieval-Augmented Generation with Estimation of Source Reliability | 2025 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1738.pdf` |
-| Diversify-verify-adapt: Efficient and Robust Retrieval-Augmented Ambiguous Question Answering | 2025 | NAACL 2025 | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2025_NAACL_2025.naacl-long.56.pdf` |
-| Training Language Models to Generate Text with Citations via Fine-grained Rewards | 2024 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.161.pdf` |
-| Generate-then-Ground in Retrieval-Augmented Generation for Multi-hop Question Answering | 2024 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.397.pdf` |
-| Enhancing Noise Robustness of Retrieval-Augmented Language Models with Adaptive Adversarial Training | 2024 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.540.pdf` |
-| RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models | 2024 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.585.pdf` |
-| An Information Bottleneck Perspective for Effective Noise Filtering on Retrieval-Augmented Generation | 2024 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.59.pdf` |
-| Learning to Generate Answers with Citations via Factual Consistency Models | 2024 | ACL | 相关组件/应用 | `开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.641.pdf` |
-| DRAGIN: Dynamic Retrieval Augmented Generation based on the Information Needs of Large Language Models | 2024 | ACL | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.702.pdf` |
-| SEER: Self-Aligned Evidence Extraction for Retrieval-Augmented Generation | 2024 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.178.pdf` |
-| RAG-QA Arena: Evaluating Domain Robustness for Long-Form Retrieval-Augmented Question Answering | 2024 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.249.pdf` |
-| Model Internals-based Answer Attribution for Trustworthy Retrieval-Augmented Generation | 2024 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.347.pdf` |
-| Synchronous Faithfulness Monitoring for Trustworthy Retrieval-Augmented Generation | 2024 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.527.pdf` |
-| Chain-of-Note: Enhancing Robustness in Retrieval-Augmented Language Models | 2024 | EMNLP | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.813.pdf` |
-| TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction | 2024 | NAACL 2024 | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.210.pdf` |
-| PlanRAG: A Plan-then-Retrieval Augmented Generation for Generative Large Language Models as Decision Makers | 2024 | NAACL 2024 | RAG 主题 | `开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.364.pdf` |
+| Chart-MRAG: Benchmarking Multimodal Retrieval Augmented Generation on Chart-based Documents | 2026 | ACL | RAG 主题 | `GEN_2026_ACL_2026.acl-long.1164.pdf` |
+| Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation | 2026 | ACL | RAG 主题 | `GEN_2026_ACL_2026.acl-long.1188.pdf` |
+| T2-RAGBench: Text-and-Table Benchmark for Evaluating Retrieval-Augmented Generation | 2026 | EACL 2026 | RAG 主题 | `GEN_2026_EACL_2026.eacl-long.8.pdf` |
+| Concise and Sufficient Sub-Sentence Citations for Retrieval-Augmented Generation | 2026 | EMNLP | RAG 主题 | `GEN_2026_EMNLP_2026.emnlp-main.1082.pdf` |
+| Beyond Static Grounding: Behavioral Contracts for Trustworthy Retrieval-Augmented Generation | 2026 | EMNLP | RAG 主题 | `GEN_2026_EMNLP_2026.emnlp-main.1494.pdf` |
+| Lost at the End: Primacy Bias in Multimodal Retrieval-Augmented Question Answering | 2026 | EMNLP | RAG 主题 | `GEN_2026_EMNLP_2026.emnlp-main.1906.pdf` |
+| Beyond Epistemic Collapse: Disagreement-Aware Scientiﬁc Retrieval-Augmented Generation | 2026 | EMNLP | RAG 主题 | `GEN_2026_EMNLP_2026.emnlp-main.2421.pdf` |
+| FaithfulRAG: Fact-Level Conflict Modeling for Context-Faithful Retrieval-Augmented Generation | 2025 | ACL | RAG 主题 | `GEN_2025_ACL_2025.acl-long.1062.pdf` |
+| VISA: Retrieval Augmented Generation with Visual Source Attribution | 2025 | ACL | RAG 主题 | `GEN_2025_ACL_2025.acl-long.1456.pdf` |
+| HOH: A Dynamic Benchmark for Evaluating the Impact of Outdated Information on Retrieval-Augmented Generation | 2025 | ACL | RAG 主题 | `GEN_2025_ACL_2025.acl-long.301.pdf` |
+| Adaptive Retrieval without Self-Knowledge? Bringing Uncertainty Back Home | 2025 | ACL | 相关组件/应用 | `GEN_2025_ACL_2025.acl-long.319.pdf` |
+| Unanswerability Evaluation for Retrieval Augmented Generation | 2025 | ACL | RAG 主题 | `GEN_2025_ACL_2025.acl-long.415.pdf` |
+| A Reality Check on Context Utilisation for Retrieval-Augmented Generation | 2025 | ACL | RAG 主题 | `GEN_2025_ACL_2025.acl-long.968.pdf` |
+| Stronger Baselines for Retrieval-Augmented Generation with Long-Context Language Models | 2025 | EMNLP | RAG 主题 | `GEN_2025_EMNLP_2025.emnlp-main.1656.pdf` |
+| Retrieval-Augmented Generation with Estimation of Source Reliability | 2025 | EMNLP | RAG 主题 | `GEN_2025_EMNLP_2025.emnlp-main.1738.pdf` |
+| Diversify-verify-adapt: Efficient and Robust Retrieval-Augmented Ambiguous Question Answering | 2025 | NAACL 2025 | RAG 主题 | `GEN_2025_NAACL_2025.naacl-long.56.pdf` |
+| Training Language Models to Generate Text with Citations via Fine-grained Rewards | 2024 | ACL | 相关组件/应用 | `GEN_2024_ACL_2024.acl-long.161.pdf` |
+| Generate-then-Ground in Retrieval-Augmented Generation for Multi-hop Question Answering | 2024 | ACL | RAG 主题 | `GEN_2024_ACL_2024.acl-long.397.pdf` |
+| Enhancing Noise Robustness of Retrieval-Augmented Language Models with Adaptive Adversarial Training | 2024 | ACL | RAG 主题 | `GEN_2024_ACL_2024.acl-long.540.pdf` |
+| RAGTruth: A Hallucination Corpus for Developing Trustworthy Retrieval-Augmented Language Models | 2024 | ACL | RAG 主题 | `GEN_2024_ACL_2024.acl-long.585.pdf` |
+| An Information Bottleneck Perspective for Effective Noise Filtering on Retrieval-Augmented Generation | 2024 | ACL | RAG 主题 | `GEN_2024_ACL_2024.acl-long.59.pdf` |
+| Learning to Generate Answers with Citations via Factual Consistency Models | 2024 | ACL | 相关组件/应用 | `GEN_2024_ACL_2024.acl-long.641.pdf` |
+| DRAGIN: Dynamic Retrieval Augmented Generation based on the Information Needs of Large Language Models | 2024 | ACL | RAG 主题 | `GEN_2024_ACL_2024.acl-long.702.pdf` |
+| SEER: Self-Aligned Evidence Extraction for Retrieval-Augmented Generation | 2024 | EMNLP | RAG 主题 | `GEN_2024_EMNLP_2024.emnlp-main.178.pdf` |
+| RAG-QA Arena: Evaluating Domain Robustness for Long-Form Retrieval-Augmented Question Answering | 2024 | EMNLP | RAG 主题 | `GEN_2024_EMNLP_2024.emnlp-main.249.pdf` |
+| Model Internals-based Answer Attribution for Trustworthy Retrieval-Augmented Generation | 2024 | EMNLP | RAG 主题 | `GEN_2024_EMNLP_2024.emnlp-main.347.pdf` |
+| Synchronous Faithfulness Monitoring for Trustworthy Retrieval-Augmented Generation | 2024 | EMNLP | RAG 主题 | `GEN_2024_EMNLP_2024.emnlp-main.527.pdf` |
+| Chain-of-Note: Enhancing Robustness in Retrieval-Augmented Language Models | 2024 | EMNLP | RAG 主题 | `GEN_2024_EMNLP_2024.emnlp-main.813.pdf` |
+| TRAQ: Trustworthy Retrieval Augmented Question Answering via Conformal Prediction | 2024 | NAACL 2024 | RAG 主题 | `GEN_2024_NAACL_2024.naacl-long.210.pdf` |
+| PlanRAG: A Plan-then-Retrieval Augmented Generation for Generative Large Language Models as Decision Makers | 2024 | NAACL 2024 | RAG 主题 | `GEN_2024_NAACL_2024.naacl-long.364.pdf` |
 

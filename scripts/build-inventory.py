@@ -13,6 +13,7 @@ from pypdf import PdfReader
 
 SOURCE = Path(r"D:\桌面\ai4s\参考论文")
 OUTPUT = Path(r"D:\桌面\ai4s\paper-knowledge-lab\data\catalog-inventory.json")
+MIGRATION = Path(__file__).resolve().parent.parent / "data" / "path-migration.json"
 DOI = re.compile(r"\b10\.\d{4,9}/[A-Za-z0-9._;()/:+-]+", re.IGNORECASE)
 
 
@@ -43,6 +44,31 @@ def tags_for(relative: Path) -> list[str]:
         tags.append("研究阅读")
     if not tags:
         tags.append("待分类")
+    return tags
+
+
+def semantic_tags(title: str, filename: str) -> list[str]:
+    text = f"{title} {filename}".casefold().replace("_", " ").replace("-", " ")
+    rules = [
+        ("RAG", ("rag", "retrieval augmented", "检索增强", "paperqa", "openscholar", "bergen")),
+        ("多智能体", ("multi agent", "multiagent", "多智能体", "协作智能体")),
+        ("智能体", ("agentic", " agent ", " agents ", "智能体", "tool calling", "工具调用")),
+        ("数据挖掘", ("data mining", "text mining", "literature mining", "文献挖掘", "文本挖掘", "数据挖掘", "matgd", "data engine", "eventtopic")),
+        ("信息抽取", ("extraction", "extract", "sci rex", "scirex", "scier", "实体关系", "信息抽取", "元数据提取", "matskraft")),
+        ("机器学习", ("machine learning", "机器学习", "深度学习", "few shot", "fewshot", "小样本", "reinforcement learning", "强化学习")),
+        ("性能预测", ("prediction", "predict", "预测", "multi fidelity", "多保真")),
+        ("知识图谱", ("knowledge graph", "知识图谱")),
+        ("图表解析", ("table extraction", "table", "graph digitizer", "图表", "表格")),
+        ("数据集构建", ("dataset", "benchmark", "数据集")),
+        ("数据治理", ("data engine", "data pruning", "数据剪枝", "数据治理")),
+        ("问答系统", ("question answering", "dialogue", "问答", "对话")),
+        ("科学文献", ("scientific literature", "science publications", "科学文献")),
+        ("多模态", ("multimodal", "多模态")),
+        ("幻觉检测", ("semantic entropy", "semanticentropy", "hallucination", "幻觉")),
+    ]
+    tags = [tag for tag, needles in rules if any(needle in text for needle in needles)]
+    if filename.startswith("18_") and "多模态" not in tags:
+        tags.append("多模态")
     return tags
 
 
@@ -95,12 +121,31 @@ def inspect(path: Path) -> dict:
 
 
 def main() -> None:
-    paths = sorted(SOURCE.rglob("*.pdf"), key=lambda p: p.as_posix().casefold())
+    old_tags = {}
+    if OUTPUT.exists():
+        previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
+        old_tags = {row["sha256"]: row.get("tags", []) for row in previous.get("papers", [])}
+    former_path = {}
+    if MIGRATION.exists():
+        former_path = {row["newPath"]: Path(row["oldPath"]) for row in json.loads(MIGRATION.read_text(encoding="utf-8"))["files"]}
+    mapped_originals = {row["oldPath"] for row in json.loads(MIGRATION.read_text(encoding="utf-8"))["files"]} if MIGRATION.exists() else set()
+    paths = sorted(
+        (path for path in SOURCE.rglob("*.pdf")
+         if not (path.relative_to(SOURCE).as_posix() in mapped_originals and (SOURCE / path.name).exists())),
+        key=lambda p: p.as_posix().casefold(),
+    )
     inspected: list[dict] = []
     with ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(inspect, path): path for path in paths}
         for future in as_completed(futures):
-            inspected.append(future.result())
+            item = future.result()
+            origin = former_path.get(item["relativePath"])
+            if origin:
+                item["tags"] = list(dict.fromkeys([*tags_for(origin), *old_tags.get(item["sha256"], [])]))
+            item["tags"] = list(dict.fromkeys([*item["tags"], *semantic_tags(item["title"], item["fileName"])]))
+            if "待分类" in item["tags"] and len(item["tags"]) > 1:
+                item["tags"].remove("待分类")
+            inspected.append(item)
     inspected.sort(key=lambda p: p["relativePath"].casefold())
     by_hash: dict[str, dict] = {}
     papers: list[dict] = []

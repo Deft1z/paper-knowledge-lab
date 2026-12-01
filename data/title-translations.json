@@ -215,682 +215,682 @@
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/AACL2026_AuthorityFirst.pdf",
+    "relativePath": "AACL2026_AuthorityFirst.pdf",
     "titleTranslated": "当找对法律仍不够：面向区分法规版本的法律检索增强生成系统的有效法规检索诊断基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/AACL2026_TRIAGE.pdf",
+    "relativePath": "AACL2026_TRIAGE.pdf",
     "titleTranslated": "TRIAGE：按严重程度排序的多智能体故障归因",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2022_ConditionalQA.pdf",
+    "relativePath": "ACL2022_ConditionalQA.pdf",
     "titleTranslated": "ConditionalQA：含条件式答案的复杂阅读理解数据集",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2025_BeyondFrameworks.pdf",
+    "relativePath": "ACL2025_BeyondFrameworks.pdf",
     "titleTranslated": "超越框架：解析多智能体系统的协作策略",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2026_AgentAsk.pdf",
+    "relativePath": "ACL2026_AgentAsk.pdf",
     "titleTranslated": "AGENTASK：多智能体系统需要提问",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2026_SILO.pdf",
+    "relativePath": "ACL2026_SILO.pdf",
     "titleTranslated": "SILO-BENCH：评估多智能体大语言模型系统分布式协调能力的可扩展环境",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACLIndustry2025_AsK.pdf",
+    "relativePath": "ACLIndustry2025_AsK.pdf",
     "titleTranslated": "ASK：任务型对话系统中结合方面信息与检索的混合澄清方法",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2023_TreeClarifications.pdf",
+    "relativePath": "EMNLP2023_TreeClarifications.pdf",
     "titleTranslated": "澄清树：用检索增强的大语言模型回答歧义问题",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2025_CondAmbigQA.pdf",
+    "relativePath": "EMNLP2025_CondAmbigQA.pdf",
     "titleTranslated": "CondAmbigQA：条件式歧义问答的基准与数据集",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2025_StateDelta.pdf",
+    "relativePath": "EMNLP2025_StateDelta.pdf",
     "titleTranslated": "利用状态变化轨迹增强多智能体通信",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2026_DCA.pdf",
+    "relativePath": "EMNLP2026_DCA.pdf",
     "titleTranslated": "面向并发多智能体大语言模型的动态上下文分配",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsACL2025_PeopleJoin.pdf",
+    "relativePath": "FindingsACL2025_PeopleJoin.pdf",
     "titleTranslated": "用于协调多用户信息收集的大语言模型智能体",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsACL2026_AskBench.pdf",
+    "relativePath": "FindingsACL2026_AskBench.pdf",
     "titleTranslated": "何时提问、问什么：面向大语言模型澄清的 AskBench 与评分准则引导的可验证奖励强化学习",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsEMNLP2023_CAmbig.pdf",
+    "relativePath": "FindingsEMNLP2023_CAmbig.pdf",
     "titleTranslated": "通过澄清提问处理开放域问答中的歧义",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsEMNLP2024_ChainCondition.pdf",
+    "relativePath": "FindingsEMNLP2024_ChainCondition.pdf",
     "titleTranslated": "条件链：为条件问答构建、验证和求解条件",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsNAACL2025_Clarify.pdf",
+    "relativePath": "FindingsNAACL2025_Clarify.pdf",
     "titleTranslated": "必要时澄清：通过与语言模型交互消解歧义",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsNAACL2025_QACC.pdf",
+    "relativePath": "FindingsNAACL2025_QACC.pdf",
     "titleTranslated": "上下文冲突下的开放域问答",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICLR2024_CoELA.pdf",
+    "relativePath": "ICLR2024_CoELA.pdf",
     "titleTranslated": "利用大语言模型模块化构建协作式具身智能体",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICLR2026_DoVer.pdf",
+    "relativePath": "ICLR2026_DoVer.pdf",
     "titleTranslated": "DoVer：面向大语言模型多智能体系统的干预驱动自动调试",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICML2026_HiddenBench.pdf",
+    "relativePath": "ICML2026_HiddenBench.pdf",
     "titleTranslated": "分布式信息条件下大语言模型多智能体集体推理的系统性失效",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/NatureMI2026_Collaboration.pdf",
+    "relativePath": "NatureMI2026_Collaboration.pdf",
     "titleTranslated": "语言模型足够强时，协作可能不再带来收益",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_CopiesOrSources.pdf",
+    "relativePath": "Preprint2026_CopiesOrSources.pdf",
     "titleTranslated": "是复述还是独立来源？评测多智能体系统中的大语言模型聚合器如何计入复述证据",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_SPLICE.pdf",
+    "relativePath": "Preprint2026_SPLICE.pdf",
     "titleTranslated": "定位并弥补多智能体系统中的信息缺口",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2022_EMNLP_2022.emnlp-main.276.pdf",
+    "relativePath": "IE_2022_EMNLP_2022.emnlp-main.276.pdf",
     "titleTranslated": "适用于不同标注程度的文档级关系抽取统一正例–未标注学习框架",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2022_NAACL_2022.naacl-main.367.pdf",
+    "relativePath": "IE_2022_NAACL_2022.naacl-main.367.pdf",
     "titleTranslated": "RAAT：用于文档级事件抽取中关系建模的关系增强注意力 Transformer",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.137.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.137.pdf",
     "titleTranslated": "TableVLM：面向表格结构识别的多模态预训练",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.17.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.17.pdf",
     "titleTranslated": "检索与采样：基于混合检索增强的文档级事件论元抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.354.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.354.pdf",
     "titleTranslated": "模型读懂文档了吗？文档级关系抽取中的模型语言理解能力基准评测",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.446.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.446.pdf",
     "titleTranslated": "少样本文档级事件论元抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.584.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.584.pdf",
     "titleTranslated": "基于词元间双向事件补全图的文档级联合事件抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.720.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.720.pdf",
     "titleTranslated": "基于抽象意义表示（AMR）的文档级事件论元抽取链接预测方法",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EACL_2023.eacl-main.145.pdf",
+    "relativePath": "IE_2023_EACL_2023.eacl-main.145.pdf",
     "titleTranslated": "DREEAM：利用证据引导注意力以改进文档级关系抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_SANTOS_3588689.pdf",
+    "relativePath": "IE_2023_SIGMOD_SANTOS_3588689.pdf",
     "titleTranslated": "SANTOS：基于关系的语义可并表搜索",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_Unicorn_3588938.pdf",
+    "relativePath": "IE_2023_SIGMOD_Unicorn_3588938.pdf",
     "titleTranslated": "Unicorn：支持数据集成中各类匹配任务的统一多任务模型",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_ACL_2024.acl-long.391.pdf",
+    "relativePath": "IE_2024_ACL_2024.acl-long.391.pdf",
     "titleTranslated": "通过端到端学习逻辑规则增强文档级关系抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_ACL_2024.acl-long.647.pdf",
+    "relativePath": "IE_2024_ACL_2024.acl-long.647.pdf",
     "titleTranslated": "大语言模型从示例中学习任务启发式规则：面向文档级事件论元抽取的启发式提示策略",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_EMNLP_2024.emnlp-main.314.pdf",
+    "relativePath": "IE_2024_EMNLP_2024.emnlp-main.314.pdf",
     "titleTranslated": "LogicST：面向标注不完整的文档级关系抽取的逻辑自训练框架",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_EMNLP_2024.emnlp-main.863.pdf",
+    "relativePath": "IE_2024_EMNLP_2024.emnlp-main.863.pdf",
     "titleTranslated": "SRF：用新型二次推理框架增强文档级关系抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_KDD_MELD_3637528.3671873.pdf",
+    "relativePath": "IE_2024_KDD_MELD_3637528.3671873.pdf",
     "titleTranslated": "面向低资源数据预处理的高效大语言模型混合专家方法",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1298.pdf",
+    "relativePath": "IE_2025_ACL_2025.acl-long.1298.pdf",
     "titleTranslated": "基于多任务学习的层次化表格数据多模态关系抽取研究",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1460.pdf",
+    "relativePath": "IE_2025_ACL_2025.acl-long.1460.pdf",
     "titleTranslated": "Map&Make：基于模式引导的文本到表格生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.732.pdf",
+    "relativePath": "IE_2025_EMNLP_2025.emnlp-main.732.pdf",
     "titleTranslated": "SciNLP：自然语言处理领域的全文科学实体与关系抽取基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_NAACL_2025.naacl-long.319.pdf",
+    "relativePath": "IE_2025_NAACL_2025.naacl-long.319.pdf",
     "titleTranslated": "重新审视大语言模型在文档级关系抽取中的作用：基于任务分配与概率融合的精修器",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.1603.pdf",
+    "relativePath": "IE_2026_ACL_2026.acl-long.1603.pdf",
     "titleTranslated": "ATGL：面向文档级关系抽取的自适应阈值全局损失",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.271.pdf",
+    "relativePath": "IE_2026_ACL_2026.acl-long.271.pdf",
     "titleTranslated": "EXCEEDS：基于事件核心单元的网格建模与科学领域复杂事件抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.757.pdf",
+    "relativePath": "IE_2026_ACL_2026.acl-long.757.pdf",
     "titleTranslated": "TabEmb：面向表格标注的语义与结构联合嵌入",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_SIGMOD_REVEAL_3769823.pdf",
+    "relativePath": "IE_2026_SIGMOD_REVEAL_3769823.pdf",
     "titleTranslated": "检索与验证：面向精准列标注的表格上下文选择框架",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2023_EMNLP_2023.emnlp-main.13.pdf",
+    "relativePath": "MA_2023_EMNLP_2023.emnlp-main.13.pdf",
     "titleTranslated": "基于大语言模型的多智能体协作心智理论",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_ACL_2024.acl-long.331.pdf",
+    "relativePath": "MA_2024_ACL_2024.acl-long.331.pdf",
     "titleTranslated": "重新审视大语言模型的推理边界：多智能体讨论是关键吗？",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_ACL_2024.acl-long.786.pdf",
+    "relativePath": "MA_2024_ACL_2024.acl-long.786.pdf",
     "titleTranslated": "拒答以避免幻觉：通过多大语言模型协作识别知识缺口",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_EMNLP_2024.emnlp-main.158.pdf",
+    "relativePath": "MA_2024_EMNLP_2024.emnlp-main.158.pdf",
     "titleTranslated": "通过投票提高大语言模型多智能体集体决策的多样性",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.421.pdf",
+    "relativePath": "MA_2025_ACL_2025.acl-long.421.pdf",
     "titleTranslated": "MultiAgentBench：评估大语言模型智能体的协作与竞争",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.757.pdf",
+    "relativePath": "MA_2025_ACL_2025.acl-long.757.pdf",
     "titleTranslated": "MasRouter：面向多智能体系统的大语言模型路由学习",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.1660.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.1660.pdf",
     "titleTranslated": "MAGICORE：面向推理的多智能体由粗到细迭代优化",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.584.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.584.pdf",
     "titleTranslated": "AnyMAC：通过预测下一智能体实现灵活的级联式多智能体协作",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.623.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.623.pdf",
     "titleTranslated": "大语言模型多智能体系统中通信拓扑对信息传播的影响",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.772.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.772.pdf",
     "titleTranslated": "分歧的潜在优势：解析自适应多智能体系统中共识与多样性的权衡",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_NAACL_2025.naacl-long.475.pdf",
+    "relativePath": "MA_2025_NAACL_2025.naacl-long.475.pdf",
     "titleTranslated": "S2-MAD：突破词元瓶颈，提升多智能体辩论效率",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_NAACL_2025.naacl-long.498.pdf",
+    "relativePath": "MA_2025_NAACL_2025.naacl-long.498.pdf",
     "titleTranslated": "MAMM-REFINE：通过多智能体协作提高生成内容忠实度的方法",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.1234.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.1234.pdf",
     "titleTranslated": "DOCLENS：面向长篇视觉文档理解的工具增强型多智能体框架",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.1543.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.1543.pdf",
     "titleTranslated": "NeuralFSM：通过学习有限状态执行策略实现多智能体自适应协调",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.581.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.581.pdf",
     "titleTranslated": "大语言模型作为调度器：智能体工作流的动态调度",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.912.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.912.pdf",
     "titleTranslated": "看清大象全貌：基于大语言模型的多智能体系统故障归因基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1012.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1012.pdf",
     "titleTranslated": "HALT：通过评估器引导的子句级剪枝与提前终止降低多智能体系统成本",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1194.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1194.pdf",
     "titleTranslated": "COLLABMEM：基于大语言模型的多智能体系统协作记忆操作诊断基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1446.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1446.pdf",
     "titleTranslated": "DIANOIA：面向多智能体推理的诊断性分解与联合优化",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1564.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1564.pdf",
     "titleTranslated": "LatticeMind：面向多智能体系统的冲突感知记忆原语",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2031.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.2031.pdf",
     "titleTranslated": "协作税：基于大语言模型的多智能体系统需要付出多少协调成本",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2061.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.2061.pdf",
     "titleTranslated": "MACRO：面向澄清感知型多智能体编排的基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2214.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.2214.pdf",
     "titleTranslated": "面向成本感知型语言智能体协作的因果弃权机制",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.798.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.798.pdf",
     "titleTranslated": "重新审视多智能体系统提效方法的评估",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.850.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.850.pdf",
     "titleTranslated": "超越被动辩论：面向不完整知识图谱推理的意图驱动多智能体审议",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.161.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.161.pdf",
     "titleTranslated": "利用细粒度奖励训练语言模型生成带引用的文本",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.397.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.397.pdf",
     "titleTranslated": "面向多跳问答的检索增强生成：先生成，再匹配证据",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.540.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.540.pdf",
     "titleTranslated": "通过自适应对抗训练增强检索增强语言模型的抗噪能力",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.585.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.585.pdf",
     "titleTranslated": "RAGTruth：用于开发可信检索增强语言模型的幻觉语料库",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.59.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.59.pdf",
     "titleTranslated": "信息瓶颈视角下的检索增强生成有效噪声过滤",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.641.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.641.pdf",
     "titleTranslated": "利用事实一致性模型学习生成带引文的答案",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.702.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.702.pdf",
     "titleTranslated": "DRAGIN：基于大语言模型信息需求的动态检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.178.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.178.pdf",
     "titleTranslated": "SEER：面向检索增强生成的自对齐证据提取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.249.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.249.pdf",
     "titleTranslated": "RAG-QA Arena：评估长篇答案检索增强问答的跨领域鲁棒性",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.347.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.347.pdf",
     "titleTranslated": "面向可信检索增强生成的答案归因：基于模型内部信息",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.527.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.527.pdf",
     "titleTranslated": "面向可信检索增强生成的同步忠实性监测",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.813.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.813.pdf",
     "titleTranslated": "笔记链：提升检索增强语言模型的鲁棒性",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.210.pdf",
+    "relativePath": "GEN_2024_NAACL_2024.naacl-long.210.pdf",
     "titleTranslated": "TRAQ：基于保形预测的可信检索增强问答",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.364.pdf",
+    "relativePath": "GEN_2024_NAACL_2024.naacl-long.364.pdf",
     "titleTranslated": "PlanRAG：面向生成式大语言模型决策的先规划后检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1062.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.1062.pdf",
     "titleTranslated": "FaithfulRAG：面向上下文忠实的检索增强生成的事实级冲突建模",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1456.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.1456.pdf",
     "titleTranslated": "VISA：带视觉来源归因的检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.301.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.301.pdf",
     "titleTranslated": "HOH：评估过时信息对检索增强生成影响的动态基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.319.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.319.pdf",
     "titleTranslated": "模型不了解自身知识也能自适应检索？重新引入不确定性",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.415.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.415.pdf",
     "titleTranslated": "检索增强生成的不可回答性评估",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.968.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.968.pdf",
     "titleTranslated": "检索增强生成中的上下文利用实证检验",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
+    "relativePath": "GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
     "titleTranslated": "基于长上下文语言模型的检索增强生成：更强的基线",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1738.pdf",
+    "relativePath": "GEN_2025_EMNLP_2025.emnlp-main.1738.pdf",
     "titleTranslated": "结合来源可靠性估计的检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_NAACL_2025.naacl-long.56.pdf",
+    "relativePath": "GEN_2025_NAACL_2025.naacl-long.56.pdf",
     "titleTranslated": "多样化、验证与适配：高效且稳健的检索增强歧义问答",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1164.pdf",
+    "relativePath": "GEN_2026_ACL_2026.acl-long.1164.pdf",
     "titleTranslated": "面向含图表文档的多模态检索增强生成基准评测",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1188.pdf",
+    "relativePath": "GEN_2026_ACL_2026.acl-long.1188.pdf",
     "titleTranslated": "Stable-RAG：缓解检索结果重排引发的生成幻觉",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EACL_2026.eacl-long.8.pdf",
+    "relativePath": "GEN_2026_EACL_2026.eacl-long.8.pdf",
     "titleTranslated": "T2-RAGBench：面向检索增强生成评估的文本与表格基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1082.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.1082.pdf",
     "titleTranslated": "检索增强生成中简洁而充分的句内片段引用",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1494.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.1494.pdf",
     "titleTranslated": "超越静态证据锚定：面向可信检索增强生成的行为契约",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1906.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.1906.pdf",
     "titleTranslated": "末尾信息的丢失：多模态检索增强问答中的首因偏差",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.2421.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.2421.pdf",
     "titleTranslated": "超越认知坍塌：感知分歧的科学检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_ACL_2022.acl-long.493.pdf",
+    "relativePath": "RET_2022_ACL_2022.acl-long.493.pdf",
     "titleTranslated": "面向开放域问答段落检索的超链接诱导预训练",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.411.pdf",
+    "relativePath": "RET_2022_EMNLP_2022.emnlp-main.411.pdf",
     "titleTranslated": "面向事实核验的自然逻辑引导自回归多跳文档检索",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.95.pdf",
+    "relativePath": "RET_2022_EMNLP_2022.emnlp-main.95.pdf",
     "titleTranslated": "COCO-DR：利用对比学习与分布鲁棒学习应对零样本稠密检索中的分布偏移",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_NAACL_2022.naacl-main.305.pdf",
+    "relativePath": "RET_2022_NAACL_2022.naacl-main.305.pdf",
     "titleTranslated": "面向段落检索的集体相关性标注",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.746.pdf",
+    "relativePath": "RET_2023_ACL_2023.acl-long.746.pdf",
     "titleTranslated": "混合检索中的互补性目标",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.885.pdf",
+    "relativePath": "RET_2023_ACL_2023.acl-long.885.pdf",
     "titleTranslated": "基于语言模型提示的多跳问答少样本重排序",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_EACL_2023.eacl-main.203.pdf",
+    "relativePath": "RET_2023_EACL_2023.eacl-main.203.pdf",
     "titleTranslated": "查找法律条文：利用图神经网络改进法条检索",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_EMNLP_2023.emnlp-main.693.pdf",
+    "relativePath": "RET_2023_EMNLP_2023.emnlp-main.693.pdf",
     "titleTranslated": "UDAPDR：基于大语言模型提示与重排序器蒸馏的无监督领域自适应",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_ACL_2024.acl-long.236.pdf",
+    "relativePath": "RET_2024_ACL_2024.acl-long.236.pdf",
     "titleTranslated": "DAPR：文档感知段落检索基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
+    "relativePath": "RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
     "titleTranslated": "PAIRDISTILL：面向稠密检索的成对相关性蒸馏",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.199.pdf",
+    "relativePath": "RET_2024_EMNLP_2024.emnlp-main.199.pdf",
     "titleTranslated": "EfficientRAG：面向多跳问答的高效检索器",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NAACL_2024.naacl-long.96.pdf",
+    "relativePath": "RET_2024_NAACL_2024.naacl-long.96.pdf",
     "titleTranslated": "面向多跳问答的端到端束搜索检索",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NeurIPS_gretriever.pdf",
+    "relativePath": "RET_2024_NeurIPS_gretriever.pdf",
     "titleTranslated": "G-Retriever：面向文本图理解与问答的检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_SIGIR_setwise.pdf",
+    "relativePath": "RET_2024_SIGIR_setwise.pdf",
     "titleTranslated": "基于大语言模型的有效且高效的零样本集合式排序方法",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.16.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.16.pdf",
     "titleTranslated": "ReSCORE：以相关性一致性为监督信号的多跳问答检索器无标签迭代训练",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.354.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.354.pdf",
     "titleTranslated": "Gumbel 重排序：重排序器的端到端可微优化",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.43.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.43.pdf",
     "titleTranslated": "HYBGRAG：基于文本与关系知识库的混合检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.447.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.447.pdf",
     "titleTranslated": "稠密检索器的失效：对短文本、靠前位置和字面匹配的偏好压过事实证据",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.1011.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.1011.pdf",
     "titleTranslated": "RaDeR：推理感知的稠密检索模型",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.429.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.429.pdf",
     "titleTranslated": "SEAL：通过结构与元素感知学习改进长篇结构化文档检索",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.436.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.436.pdf",
     "titleTranslated": "DocReRank：用于训练多模态 RAG 重排序器的单页难负例查询生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.608.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.608.pdf",
     "titleTranslated": "LOGICOL：面向基于集合的稠密检索的逻辑引导对比学习",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_NAACL_2025.naacl-long.449.pdf",
+    "relativePath": "RET_2025_NAACL_2025.naacl-long.449.pdf",
     "titleTranslated": "知识图谱引导的检索增强生成",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.1662.pdf",
+    "relativePath": "RET_2026_ACL_2026.acl-long.1662.pdf",
     "titleTranslated": "COSMOS：面向最优子图检索的连通性导向子模最大化",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.329.pdf",
+    "relativePath": "RET_2026_ACL_2026.acl-long.329.pdf",
     "titleTranslated": "STEM：用于知识图谱驱动检索增强生成的结构追踪式证据挖掘",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1379.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.1379.pdf",
     "titleTranslated": "PROBE：面向多跳问答的前瞻式检索与基于预言机的最终目标蒸馏",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1897.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.1897.pdf",
     "titleTranslated": "超越静态检索：GraphRAG 中迭代检索的机遇与陷阱",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
     "titleTranslated": "做减法，收获更多：面向多模态多跳问答的缺口感知检索",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
     "titleTranslated": "PEARL：通过前置关系链实现多跳表格检索",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2613.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2613.pdf",
     "titleTranslated": "SciRerankBench：面向大语言模型科学检索增强生成的重排序器基准评测",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2695.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2695.pdf",
     "titleTranslated": "SPLADE-COVER：面向学习式稀疏检索的覆盖感知表征",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.595.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.595.pdf",
     "titleTranslated": "OntologyBench：稠密检索能否满足结构化生物医学约束？",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_ICML_stouras26a.pdf",
+    "relativePath": "RET_2026_ICML_stouras26a.pdf",
     "titleTranslated": "检索器组合：一种有理论依据的自适应 RAG 方法",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_WWW_compselect.pdf",
+    "relativePath": "RET_2026_WWW_compselect.pdf",
     "titleTranslated": "少即是多：面向高效检索增强生成推理的精简线索选择",
     "reviewStatus": "codex_draft_unverified"
   },
@@ -900,167 +900,167 @@
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2022_KDD_NumericalTuples.pdf",
+    "relativePath": "DB_2022_KDD_NumericalTuples.pdf",
     "titleTranslated": "基于预训练的表格数值元组抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2023_PVLDB_Starmie.pdf",
+    "relativePath": "DB_2023_PVLDB_Starmie.pdf",
     "titleTranslated": "基于列的上下文表示学习实现数据湖中的语义感知数据集发现",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_DocETL.pdf",
+    "relativePath": "DB_2025_PVLDB_DocETL.pdf",
     "titleTranslated": "DocETL：面向复杂文档处理的智能体式查询重写与评估",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_Doctopus.pdf",
+    "relativePath": "DB_2025_PVLDB_Doctopus.pdf",
     "titleTranslated": "Doctopus：面向非结构化文档的预算感知型表格结构抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_LOTUS.pdf",
+    "relativePath": "DB_2025_PVLDB_LOTUS.pdf",
     "titleTranslated": "语义算子及其优化：在 LOTUS 中实现具有准确性保证的大语言模型数据处理",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_QUEST.pdf",
+    "relativePath": "DB_2025_PVLDB_QUEST.pdf",
     "titleTranslated": "QUEST：非结构化文档分析中的查询优化",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/EVAL_2024_Nature_SemanticEntropy.pdf",
+    "relativePath": "EVAL_2024_Nature_SemanticEntropy.pdf",
     "titleTranslated": "利用语义熵检测大语言模型的幻觉",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2023_EMNLP_IPGPF.pdf",
+    "relativePath": "IE_2023_EMNLP_IPGPF.pdf",
     "titleTranslated": "基于预填充策略的迭代并行生成方法用于文档级事件抽取",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2024_NAACL_POLYIE.pdf",
+    "relativePath": "IE_2024_NAACL_POLYIE.pdf",
     "titleTranslated": "POLYIE：面向聚合物材料科研文献的信息抽取数据集",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2024_NatureCommunications_Dagdelen.pdf",
+    "relativePath": "IE_2024_NatureCommunications_Dagdelen.pdf",
     "titleTranslated": "利用大语言模型从科学文本中抽取结构化信息",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2026_AAAI_GenExtract.pdf",
+    "relativePath": "IE_2026_AAAI_GenExtract.pdf",
     "titleTranslated": "学习生成与抽取：面向零样本文档级事件论元抽取的多智能体协作框架",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2026_NatureCommunications_ReactionSeek.pdf",
+    "relativePath": "IE_2026_NatureCommunications_ReactionSeek.pdf",
     "titleTranslated": "ReactionSeek：大语言模型驱动的有机合成文献数据挖掘与知识发现",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2024_ICML_ShouldWeGoMAD.pdf",
+    "relativePath": "MA_2024_ICML_ShouldWeGoMAD.pdf",
     "titleTranslated": "我们该采用多智能体辩论吗？大语言模型的多智能体辩论策略研究",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ACL_AgentDropout.pdf",
+    "relativePath": "MA_2025_ACL_AgentDropout.pdf",
     "titleTranslated": "AgentDropout：动态剔除智能体，实现低词元消耗、高性能的大语言模型多智能体协作",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AFlow.pdf",
+    "relativePath": "MA_2025_ICLR_AFlow.pdf",
     "titleTranslated": "AFlow：自动生成智能体工作流",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AgentPrune.pdf",
+    "relativePath": "MA_2025_ICLR_AgentPrune.pdf",
     "titleTranslated": "精简冗余通信：面向大语言模型多智能体系统的低成本通信流程",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_TestTimeCompute.pdf",
+    "relativePath": "MA_2025_ICLR_TestTimeCompute.pdf",
     "titleTranslated": "在推理任务中，最优扩展大语言模型的测试时算力可能比扩大参数规模更有效",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICML_WhoWhen.pdf",
+    "relativePath": "MA_2025_ICML_WhoWhen.pdf",
     "titleTranslated": "哪个智能体在何时导致任务失败？大语言模型多智能体系统的自动故障归因",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_DebateOrVote.pdf",
+    "relativePath": "MA_2025_NeurIPS_DebateOrVote.pdf",
     "titleTranslated": "辩论还是投票？哪种方式能让大语言模型多智能体系统做出更好的决策？",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_MAST.pdf",
+    "relativePath": "MA_2025_NeurIPS_MAST.pdf",
     "titleTranslated": "大语言模型多智能体系统为何失败？",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2022_EMNLP_MuRAG.pdf",
+    "relativePath": "RAG_2022_EMNLP_MuRAG.pdf",
     "titleTranslated": "MuRAG：面向图像与文本开放域问答的多模态检索增强生成器",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2023_EMNLP_ALCE.pdf",
+    "relativePath": "RAG_2023_EMNLP_ALCE.pdf",
     "titleTranslated": "让大语言模型生成带引文的文本",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2024_EMNLP_AdaptiveQA.pdf",
+    "relativePath": "RAG_2024_EMNLP_AdaptiveQA.pdf",
     "titleTranslated": "自适应问答：通过引用来源提升语言模型处理知识冲突的能力",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2024_NAACL_ExpertQA.pdf",
+    "relativePath": "RAG_2024_NAACL_ExpertQA.pdf",
     "titleTranslated": "EXPERTQA：专家精选的问题与标注来源的答案",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_ACL_SetR.pdf",
+    "relativePath": "RAG_2025_ACL_SetR.pdf",
     "titleTranslated": "检索增强生成：从排序转向集合选择",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_EMNLP_MMDocIR.pdf",
+    "relativePath": "RAG_2025_EMNLP_MMDocIR.pdf",
     "titleTranslated": "MMDOCIR：长文档多模态检索基准评测",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_ICLR_SufficientContext.pdf",
+    "relativePath": "RAG_2025_ICLR_SufficientContext.pdf",
     "titleTranslated": "充分上下文：审视检索增强生成系统的新视角",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_NAACL_IFIR.pdf",
+    "relativePath": "RAG_2025_NAACL_IFIR.pdf",
     "titleTranslated": "IFIR：评估专业领域信息检索中指令遵循能力的综合基准",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_TACL_TANQ.pdf",
+    "relativePath": "RAG_2025_TACL_TANQ.pdf",
     "titleTranslated": "TANQ：基于表格作答的开放域问题数据集",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_ConfRAG.pdf",
+    "relativePath": "RAG_2026_ACL_ConfRAG.pdf",
     "titleTranslated": "大语言模型基于相互冲突的网络资料进行推理的能力评测",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_S2GRAG.pdf",
+    "relativePath": "RAG_2026_ACL_S2GRAG.pdf",
     "titleTranslated": "S2G-RAG：面向迭代检索增强问答的结构化充分性与缺口判断",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_VisualUtility.pdf",
+    "relativePath": "RAG_2026_ACL_VisualUtility.pdf",
     "titleTranslated": "面向多模态检索增强生成的效用导向视觉证据选择",
     "reviewStatus": "codex_draft_unverified"
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ICLR_CFRAG.pdf",
+    "relativePath": "RAG_2026_ICLR_CFRAG.pdf",
     "titleTranslated": "面向检索增强生成的反事实推理",
     "reviewStatus": "codex_draft_unverified"
   },

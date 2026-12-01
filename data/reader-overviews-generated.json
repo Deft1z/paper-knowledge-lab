@@ -1512,7 +1512,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/AACL2026_AuthorityFirst.pdf",
+    "relativePath": "AACL2026_AuthorityFirst.pdf",
     "summary": "论文提出 LawInForce-eCFR 基准和 AuthorityFirst-RAG 检索器，用于诊断多版本法规语料中的证据检索和问答问题。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1548,7 +1548,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/AACL2026_TRIAGE.pdf",
+    "relativePath": "AACL2026_TRIAGE.pdf",
     "summary": "论文将多智能体失败归因设定为对多个候选干预步骤排序，并提出诊断基准 TriageBench 和零样本方法 TRIAGE。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1584,7 +1584,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2022_ConditionalQA.pdf",
+    "relativePath": "ACL2022_ConditionalQA.pdf",
     "summary": "论文提出 ConditionalQA 阅读理解数据集，聚焦答案仅在特定条件下成立的长文档问答。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1620,7 +1620,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2025_BeyondFrameworks.pdf",
+    "relativePath": "ACL2025_BeyondFrameworks.pdf",
     "summary": "论文以分布式证据整合和结构化证据综合为场景，研究多智能体协作策略对任务准确率和计算效率的影响。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1656,7 +1656,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2026_AgentAsk.pdf",
+    "relativePath": "ACL2026_AgentAsk.pdf",
     "summary": "论文分析多智能体消息交接中的错误，并提出轻量澄清模块 AgentAsk，在关键交接点减少错误传播。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1692,7 +1692,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACL2026_SILO.pdf",
+    "relativePath": "ACL2026_SILO.pdf",
     "summary": "论文提出 SILO-BENCH，用于评估多智能体能否借助分散在不同智能体手中的信息完成协同推理。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1728,7 +1728,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ACLIndustry2025_AsK.pdf",
+    "relativePath": "ACLIndustry2025_AsK.pdf",
     "summary": "AsK 面向依赖检索的任务型对话，根据查询歧义程度，在基于检索文档和基于领域维度的澄清方式之间切换。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1764,7 +1764,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2023_TreeClarifications.pdf",
+    "relativePath": "EMNLP2023_TreeClarifications.pdf",
     "summary": "Tree of Clarifications（TOC）为开放域歧义问题构建解释树，并据此生成覆盖多种解释的长答案。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1800,7 +1800,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2025_CondAmbigQA.pdf",
+    "relativePath": "EMNLP2025_CondAmbigQA.pdf",
     "summary": "CondAmbigQA 是一个包含 2,000 条歧义查询的问答基准，将可消除歧义的上下文条件显式纳入标注和评估。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1836,7 +1836,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2025_StateDelta.pdf",
+    "relativePath": "EMNLP2025_StateDelta.pdf",
     "summary": "论文提出一种多智能体通信协议，同时传输自然语言词元和模型逐词元的状态变化轨迹。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1872,7 +1872,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/EMNLP2026_DCA.pdf",
+    "relativePath": "EMNLP2026_DCA.pdf",
     "summary": "动态上下文分配（DCA）为并行工作的固定角色团队动态分配上下文，控制各智能体在每轮生成前可见的任务状态。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1908,7 +1908,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsACL2025_PeopleJoin.pdf",
+    "relativePath": "FindingsACL2025_PeopleJoin.pdf",
     "summary": "PEOPLEJOIN 评估大语言模型智能体协调多人收集信息的能力，涵盖表格问答和文档撰写两类任务。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1944,7 +1944,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsACL2026_AskBench.pdf",
+    "relativePath": "FindingsACL2026_AskBench.pdf",
     "summary": "AskBench 用多轮交互评估模型何时需要澄清、应该问什么，覆盖意图信息缺失和查询含错误前提两类情形。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -1980,7 +1980,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsEMNLP2023_CAmbig.pdf",
+    "relativePath": "FindingsEMNLP2023_CAmbig.pdf",
     "summary": "论文提出通过澄清提问识别开放域问答中的用户意图，并构建 CAMBIGNQ。数据集包含 5,653 条歧义问题及其相关段落、可能答案和澄清问题。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2016,7 +2016,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsEMNLP2024_ChainCondition.pdf",
+    "relativePath": "FindingsEMNLP2024_ChainCondition.pdf",
     "summary": "论文提出 Chain of Condition，将条件问答拆成构建条件、核验条件和求解逻辑三个步骤，据此生成答案并指出缺失条件。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2052,7 +2052,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsNAACL2025_Clarify.pdf",
+    "relativePath": "FindingsNAACL2025_Clarify.pdf",
     "summary": "论文研究交互式语言模型何时应向用户追问，并提出跨任务评估框架和不确定性估计方法 INTENT-SIM。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2088,7 +2088,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/FindingsNAACL2025_QACC.pdf",
+    "relativePath": "FindingsNAACL2025_QACC.pdf",
     "summary": "论文聚焦开放域问答中检索材料相互冲突的问题，构建了人工标注数据集 QACC 来评估模型处理冲突证据的能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2124,7 +2124,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICLR2024_CoELA.pdf",
+    "relativePath": "ICLR2024_CoELA.pdf",
     "summary": "论文提出合作具身语言智能体 CoELA，将大语言模型融入模块化架构，支持智能体通过规划和沟通协作完成长程任务。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2160,7 +2160,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICLR2026_DoVer.pdf",
+    "relativePath": "ICLR2026_DoVer.pdf",
     "summary": "预印本提出 DoVer，通过干预并重跑多智能体流程，检验从交互日志中提出的故障假设。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2196,7 +2196,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICML2026_HiddenBench.pdf",
+    "relativePath": "ICML2026_HiddenBench.pdf",
     "summary": "论文提出 HIDDEN-BENCH，检验多个语言模型智能体能否汇集各自掌握的信息并据此作出正确判断。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2232,7 +2232,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/NatureMI2026_Collaboration.pdf",
+    "relativePath": "NatureMI2026_Collaboration.pdf",
     "summary": "论文通过受控比较研究多智能体协作何时提升任务表现，并用单智能体基线表现和实测协调指标预测架构选择。",
     "sourceNote": "导读草稿依据PDF 前八页版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2268,7 +2268,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_CopiesOrSources.pdf",
+    "relativePath": "Preprint2026_CopiesOrSources.pdf",
     "summary": "预印本研究语言模型汇总证据时会给同源复述多大权重，以及重复计数是否导致过早作出判断。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2304,7 +2304,7 @@
     ]
   },
   {
-    "relativePath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_SPLICE.pdf",
+    "relativePath": "Preprint2026_SPLICE.pdf",
     "summary": "论文提出 SPLICE，用于定位多智能体工作流中的信息缺口，并判断补传证据后生成的答案是否应当采纳。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2340,7 +2340,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2022_EMNLP_2022.emnlp-main.276.pdf",
+    "relativePath": "IE_2022_EMNLP_2022.emnlp-main.276.pdf",
     "summary": "论文提出 SSR-PU，在不同标注充足程度下开展文档级关系抽取，重点处理跨句关系的漏标问题。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2376,7 +2376,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2022_NAACL_2022.naacl-main.367.pdf",
+    "relativePath": "IE_2022_NAACL_2022.naacl-main.367.pdf",
     "summary": "论文提出 ReDEE 框架，通过建模事件论元之间的关系来抽取文档中的事件及其角色。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2412,7 +2412,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.137.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.137.pdf",
     "summary": "论文提出 TableVLM，用多模态预训练识别表格图像的行列与单元格结构，重点处理含跨行或跨列单元格的复杂表格。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2448,7 +2448,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.17.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.17.pdf",
     "summary": "论文研究如何为文档级事件论元抽取选择参考示例，并提出结合检索与伪示例采样的 Retrieve-and-Sample 方法。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2484,7 +2484,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.354.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.354.pdf",
     "summary": "论文从预测依据出发评估文档级关系抽取模型，考察模型得出关系判断时所依赖的线索。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2520,7 +2520,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.446.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.446.pdf",
     "summary": "论文提出 FewDocAE 基准，用于评估可用标注文档很少时的文档级事件论元抽取能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2556,7 +2556,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.584.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.584.pdf",
     "summary": "论文提出基于词元级双向图的联合文档级事件抽取方法，从预测图中解码同一文档内的事件记录。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2592,7 +2592,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.720.pdf",
+    "relativePath": "IE_2023_ACL_2023.acl-long.720.pdf",
     "summary": "论文将文档级事件论元抽取转化为抽象意义表示（AMR）图上的链路预测，用图结构捕捉相距较远的事件线索。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2628,7 +2628,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_EACL_2023.eacl-main.145.pdf",
+    "relativePath": "IE_2023_EACL_2023.eacl-main.145.pdf",
     "summary": "DREEAM 将证据句检索与文档级关系抽取结合，引导模型关注为实体对关系提供线索的句子。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2664,7 +2664,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_SANTOS_3588689.pdf",
+    "relativePath": "IE_2023_SIGMOD_SANTOS_3588689.pdf",
     "summary": "SANTOS 用于查找可纵向合并的表格，在衡量列本身语义的同时考虑列与列之间的语义关系。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2700,7 +2700,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_Unicorn_3588938.pdf",
+    "relativePath": "IE_2023_SIGMOD_Unicorn_3588938.pdf",
     "summary": "Unicorn 是面向数据集成的统一匹配模型，覆盖实体匹配、实体链接、列类型标注和模式匹配等七类任务。",
     "sourceNote": "导读草稿依据PDF 前八页版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2736,7 +2736,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_ACL_2024.acl-long.391.pdf",
+    "relativePath": "IE_2024_ACL_2024.acl-long.391.pdf",
     "summary": "JMRL 将逻辑规则学习与文档级关系抽取结合，在同一框架中建模不同实体对关系之间的依赖。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2772,7 +2772,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_ACL_2024.acl-long.647.pdf",
+    "relativePath": "IE_2024_ACL_2024.acl-long.647.pdf",
     "summary": "论文提出 HD-LoA 提示方法，用上下文示例帮助大语言模型抽取文档级事件论元，降低对大规模标注数据的依赖。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2808,7 +2808,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_EMNLP_2024.emnlp-main.314.pdf",
+    "relativePath": "IE_2024_EMNLP_2024.emnlp-main.314.pdf",
     "summary": "LogicST 面向标注不完整的文档级关系抽取，用逻辑规则诊断和修正自训练中的伪标签冲突。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2844,7 +2844,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_EMNLP_2024.emnlp-main.863.pdf",
+    "relativePath": "IE_2024_EMNLP_2024.emnlp-main.863.pdf",
     "summary": "SRF 是一种文档级关系抽取框架，利用首轮预测结果开展二次推理，以发现更多实体间关系。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2880,7 +2880,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_KDD_MELD_3637528.3671873.pdf",
+    "relativePath": "IE_2024_KDD_MELD_3637528.3671873.pdf",
     "summary": "论文提出 MELD，用基于大语言模型的混合专家架构处理标注样本有限的数据预处理任务。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2916,7 +2916,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1298.pdf",
+    "relativePath": "IE_2025_ACL_2025.acl-long.1298.pdf",
     "summary": "论文研究带层级表头的复杂表格图像，将列间语义关系和多列之间的计算关系纳入同一个抽取框架。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2952,7 +2952,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_ACL_2025.acl-long.1460.pdf",
+    "relativePath": "IE_2025_ACL_2025.acl-long.1460.pdf",
     "summary": "Map&Make 从非结构化文本推断表格模式，再生成兼顾定性描述和定量事实的表格。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -2988,7 +2988,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.732.pdf",
+    "relativePath": "IE_2025_EMNLP_2025.emnlp-main.732.pdf",
     "summary": "论文构建 SciNLP，用于评估从自然语言处理论文全文抽取实体和关系的能力，并展示了基于抽取结果构建领域知识图谱的应用。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3024,7 +3024,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_NAACL_2025.naacl-long.319.pdf",
+    "relativePath": "IE_2025_NAACL_2025.naacl-long.319.pdf",
     "summary": "论文将大语言模型用于复核文档级关系抽取中的困难样本，并融合大小模型的预测概率。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3060,7 +3060,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.1603.pdf",
+    "relativePath": "IE_2026_ACL_2026.acl-long.1603.pdf",
     "summary": "论文提出自适应阈值全局损失 ATGL，用于训练文档级多标签关系抽取模型。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3096,7 +3096,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.271.pdf",
+    "relativePath": "IE_2026_ACL_2026.acl-long.271.pdf",
     "summary": "论文构建面向科学文本的文档级多事件数据集 SciEvents，并提出端到端事件抽取框架 EXCEEDS。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3132,7 +3132,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_ACL_2026.acl-long.757.pdf",
+    "relativePath": "IE_2026_ACL_2026.acl-long.757.pdf",
     "summary": "TabEmb 为表格标注构建同时包含列语义和列间结构的表示，可用于列类型及列间关系标注。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3168,7 +3168,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_SIGMOD_REVEAL_3769823.pdf",
+    "relativePath": "IE_2026_SIGMOD_REVEAL_3769823.pdf",
     "summary": "论文提出 REVEAL 和 REVEAL+，为表格列类型和列属性标注筛选有用的上下文列。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3204,7 +3204,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2023_EMNLP_2023.emnlp-main.13.pdf",
+    "relativePath": "MA_2023_EMNLP_2023.emnlp-main.13.pdf",
     "summary": "论文通过合作式文本游戏评估大语言模型智能体的协作能力，以及它们推断其他智能体信念的能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3240,7 +3240,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_ACL_2024.acl-long.331.pdf",
+    "relativePath": "MA_2024_ACL_2024.acl-long.331.pdf",
     "summary": "论文重新评估多智能体讨论对大语言模型推理的增益，重点考察单智能体提示和示例设置对比较结果的影响。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3276,7 +3276,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_ACL_2024.acl-long.786.pdf",
+    "relativePath": "MA_2024_ACL_2024.acl-long.786.pdf",
     "summary": "论文研究如何利用多个大语言模型识别知识缺口，并在知识缺失或过时时拒答。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3312,7 +3312,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2024_EMNLP_2024.emnlp-main.158.pdf",
+    "relativePath": "MA_2024_EMNLP_2024.emnlp-main.158.pdf",
     "summary": "论文调查大语言模型多智能体系统的集体决策方式，并提出支持多种偏好投票规则的 GEDI 模块。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3348,7 +3348,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.421.pdf",
+    "relativePath": "MA_2025_ACL_2025.acl-long.421.pdf",
     "summary": "MultiAgentBench 在多种交互场景下评估大语言模型智能体的任务完成情况，以及协作和竞争的质量。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3384,7 +3384,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.757.pdf",
+    "relativePath": "MA_2025_ACL_2025.acl-long.757.pdf",
     "summary": "MasRouter 将协作模式、智能体角色和模型选择纳入同一套多智能体路由框架，以兼顾任务表现与开销。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3420,7 +3420,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.1660.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.1660.pdf",
     "summary": "MAGICORE 按推理题难度分配计算，将候选答案聚合与多智能体迭代修正结合起来。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3456,7 +3456,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.584.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.584.pdf",
     "summary": "AnyMAC 用逐步决策组织大语言模型智能体协作，使通信流程能够随任务调整。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3492,7 +3492,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.623.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.623.pdf",
     "summary": "论文研究多智能体通信拓扑如何影响正确与错误信息的传播，并据此提出 EIB-LEARNER。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3528,7 +3528,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.772.pdf",
+    "relativePath": "MA_2025_EMNLP_2025.emnlp-main.772.pdf",
     "summary": "论文研究动态环境中多智能体的一致性与决策多样性如何影响系统的长期适应能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3564,7 +3564,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_NAACL_2025.naacl-long.475.pdf",
+    "relativePath": "MA_2025_NAACL_2025.naacl-long.475.pdf",
     "summary": "S2-MAD 针对多智能体辩论中的重复观点和无效交流，提出选择性参与的稀疏辩论策略。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3600,7 +3600,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_NAACL_2025.naacl-long.498.pdf",
+    "relativePath": "MA_2025_NAACL_2025.naacl-long.498.pdf",
     "summary": "MAMM-REFINE 通过多个模型实例与不同类型模型协作，修订摘要和长篇问答中的事实不一致。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3636,7 +3636,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.1234.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.1234.pdf",
     "summary": "DOCLENS 是面向长篇视觉文档的工具增强多智能体框架，重点定位分散在不同页面和视觉元素中的证据。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3672,7 +3672,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.1543.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.1543.pdf",
     "summary": "NeuralFSM 将多智能体协作建模为有限状态执行过程，根据任务上下文调整状态转移和消息路由。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3708,7 +3708,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.581.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.581.pdf",
     "summary": "LLM-as-Scheduler（LAS）按请求动态调度多智能体流程，以减少固定核验和测试环节带来的开销。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3744,7 +3744,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.912.pdf",
+    "relativePath": "MA_2026_ACL_2026.acl-long.912.pdf",
     "summary": "论文提出 TraceElephant，用于评估大语言模型多智能体系统中的失败归因。基准面向开发者调试，提供完整执行轨迹和可复现环境。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3780,7 +3780,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1012.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1012.pdf",
     "summary": "论文提出 HALT，通过任务分流、分句级剪枝和提前停止降低多智能体推理开销。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3816,7 +3816,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1194.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1194.pdf",
     "summary": "论文提出协作记忆诊断基准 COLLABMEM，以及支持角色可见性、来源记录和当前值标记的图记忆框架 TMS-GRAPH++。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3852,7 +3852,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1446.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1446.pdf",
     "summary": "论文提出 DIANOIA，把多智能体推理收益分解为可测量的覆盖度、保真度和综合三个方面，用于诊断瓶颈并分配推理资源。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3888,7 +3888,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1564.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.1564.pdf",
     "summary": "论文提出 LatticeMind，一种在写入时处理矛盾的结构化记忆机制，用于持续跟踪相互冲突的主张及其状态。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3924,7 +3924,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2031.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.2031.pdf",
     "summary": "论文将两个大语言模型各持部分信息时因协作而产生的性能损失定义为协作税，并考察其与任务类型、模型能力及对话行为的关系。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3960,7 +3960,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2061.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.2061.pdf",
     "summary": "论文提出旅行领域基准 MACRO，用于评估系统在用户请求信息不足时的澄清、状态维护与多智能体编排能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -3996,7 +3996,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.2214.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.2214.pdf",
     "summary": "论文提出 CARL，按输入估计不同协作协议相对于单智能体推理的成本敏感收益，据此决定是否启动协作。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4032,7 +4032,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.798.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.798.pdf",
     "summary": "论文重新审视大语言模型多智能体系统的效率评估，考察裁剪智能体、删减通信边和搜索紧凑结构所报告的收益。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4068,7 +4068,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.850.pdf",
+    "relativePath": "MA_2026_EMNLP_2026.emnlp-main.850.pdf",
     "summary": "论文提出意图驱动的逻辑补偿框架 IDLC，用于修补不完整知识图谱问答中的推理链断点。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4104,7 +4104,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.161.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.161.pdf",
     "summary": "论文用细粒度奖励训练语言模型生成带文内引用的答案，同时关注回答正确性和引用的支撑作用。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4140,7 +4140,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.397.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.397.pdf",
     "summary": "论文提出 GenGround，将多跳问答拆成多轮单跳问答，并用检索到的文档逐轮核对答案。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4176,7 +4176,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.540.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.540.pdf",
     "summary": "论文研究检索噪声如何影响检索增强生成，并提出检索增强自适应对抗训练方法 RAAT。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4212,7 +4212,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.585.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.585.pdf",
     "summary": "论文构建 RAGTruth，用于分析检索增强生成中缺乏检索内容支持或与之矛盾的陈述。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4248,7 +4248,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.59.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.59.pdf",
     "summary": "论文将信息瓶颈原理用于检索增强生成，在生成前压缩检索段落并保留答题所需信息。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4284,7 +4284,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.641.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.641.pdf",
     "summary": "论文利用事实一致性模型进行弱监督微调，训练语言模型在答案中准确引用支持性段落。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4320,7 +4320,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_ACL_2024.acl-long.702.pdf",
+    "relativePath": "GEN_2024_ACL_2024.acl-long.702.pdf",
     "summary": "DRAGIN 是一种动态检索增强生成框架，根据大语言模型在生成过程中的信息需求调用检索。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4356,7 +4356,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.178.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.178.pdf",
     "summary": "SEER 为检索增强生成训练证据提取器，从召回段落中提取忠实于原文、对问题有用且简洁的内容。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4392,7 +4392,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.249.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.249.pdf",
     "summary": "RAG-QA Arena 用于评估长篇检索增强问答的跨领域表现，配套的 LFRQA 数据集覆盖 7 个领域、约 2.6 万个查询。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4428,7 +4428,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.347.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.347.pdf",
     "summary": "MIRAGE 利用模型内部信号，将检索增强问答中的答案片段归因到检索文档。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4464,7 +4464,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.527.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.527.pdf",
     "summary": "论文提出同步监测器 SYNCHECK 和忠实性导向的解码算法 FOD，用于在长篇检索增强生成中发现并干预忠实性错误。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4500,7 +4500,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_EMNLP_2024.emnlp-main.813.pdf",
+    "relativePath": "GEN_2024_EMNLP_2024.emnlp-main.813.pdf",
     "summary": "Chain-of-Note 通过逐篇生成阅读笔记，提高检索增强语言模型处理噪声文档和未知问题的能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4536,7 +4536,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.210.pdf",
+    "relativePath": "GEN_2024_NAACL_2024.naacl-long.210.pdf",
     "summary": "TRAQ 面向开放域检索增强问答，为候选答案集合提供端到端的统计覆盖保证。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4572,7 +4572,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2024_NAACL_2024.naacl-long.364.pdf",
+    "relativePath": "GEN_2024_NAACL_2024.naacl-long.364.pdf",
     "summary": "PlanRAG 用于需要复杂数据分析的决策问答。配套的 DQA 基准包含选址和建设两类场景。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4608,7 +4608,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1062.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.1062.pdf",
     "summary": "FaithfulRAG 是一个在生成回答前识别并处理事实冲突的检索增强生成框架。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4644,7 +4644,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.1456.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.1456.pdf",
     "summary": "VISA 将回答生成与视觉溯源结合，在检索文档的原始截图中标出支持答案的区域。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4680,7 +4680,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.301.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.301.pdf",
     "summary": "HOH 是一个动态问答基准，用于测试知识库中现行信息与过时信息并存时的 RAG 表现。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4716,7 +4716,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.319.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.319.pdf",
     "summary": "本文比较自适应检索方法，考察何时调用外部检索，以及这一决策对问答质量和效率的影响。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4752,7 +4752,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.415.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.415.pdf",
     "summary": "UAEval4RAG 评估 RAG 系统能否恰当地拒答给定知识库无法回答的问题。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4788,7 +4788,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.968.pdf",
+    "relativePath": "GEN_2025_ACL_2025.acl-long.968.pdf",
     "summary": "本文以自动声明核验为场景，考察语言模型能否利用真实检索得到的复杂证据，并发布 DRUID 数据集。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4824,7 +4824,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
+    "relativePath": "GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
     "summary": "本文评估长上下文语言模型下多阶段 RAG 的收益，并提出保留原文段落顺序的 DOS RAG 基线。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4860,7 +4860,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1738.pdf",
+    "relativePath": "GEN_2025_EMNLP_2025.emnlp-main.1738.pdf",
     "summary": "RA-RAG 在多来源检索中同时考虑来源可靠性和查询相关性，并据此汇总不同来源的信息。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4896,7 +4896,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_NAACL_2025.naacl-long.56.pdf",
+    "relativePath": "GEN_2025_NAACL_2025.naacl-long.56.pdf",
     "summary": "论文提出 DIVA 框架，在检索增强问答中兼顾歧义解释的覆盖与响应效率。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4932,7 +4932,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1164.pdf",
+    "relativePath": "GEN_2026_ACL_2026.acl-long.1164.pdf",
     "summary": "论文提出面向含图表文档的多模态检索增强生成任务，并构建覆盖 8 个领域、包含 4,738 个问答对的 Chart-MRAG Bench。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -4968,7 +4968,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_ACL_2026.acl-long.1188.pdf",
+    "relativePath": "GEN_2026_ACL_2026.acl-long.1188.pdf",
     "summary": "论文研究检索文档的排列顺序如何诱发回答幻觉，并提出 Stable-RAG 改善输出稳定性。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5004,7 +5004,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EACL_2026.eacl-long.8.pdf",
+    "relativePath": "GEN_2026_EACL_2026.eacl-long.8.pdf",
     "summary": "T2-RAGBench 包含 23,088 个问题、上下文与答案三元组，用于评估混合文本和表格的文档检索与数值推理。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5040,7 +5040,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1082.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.1082.pdf",
     "summary": "论文研究 RAG 问答中的子句级引用，目标是用简短、自足的原文片段支持答案核验。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5076,7 +5076,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1494.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.1494.pdf",
     "summary": "论文提出动态证据契约和干预合规分数（ICS），用于评估 RAG 在证据变化时的响应，并给出 DOVE-RAG 作为参考实现。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5112,7 +5112,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.1906.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.1906.pdf",
     "summary": "论文通过受控实验研究知识型视觉问答模型对检索段落位置的依赖，发现明显的首位偏好。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5148,7 +5148,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2026_EMNLP_2026.emnlp-main.2421.pdf",
+    "relativePath": "GEN_2026_EMNLP_2026.emnlp-main.2421.pdf",
     "summary": "论文提出面向科学争议的 EVIRAG 框架，并构建涵盖五个有争议科学领域、包含 1,250 个问题的评测基准。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5184,7 +5184,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_ACL_2022.acl-long.493.pdf",
+    "relativePath": "RET_2022_ACL_2022.acl-long.493.pdf",
     "summary": "论文提出超链接诱导预训练（HLP），用网页中的链接结构训练开放域问答的稠密段落检索器。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5220,7 +5220,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.411.pdf",
+    "relativePath": "RET_2022_EMNLP_2022.emnlp-main.411.pdf",
     "summary": "论文面向事实核验，将跨文档证据检索与证据充分性判断结合起来。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5256,7 +5256,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_EMNLP_2022.emnlp-main.95.pdf",
+    "relativePath": "RET_2022_EMNLP_2022.emnlp-main.95.pdf",
     "summary": "论文提出 COCO-DR，用于缓解训练任务与目标场景之间的分布偏移，改善零样本稠密检索。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5292,7 +5292,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2022_NAACL_2022.naacl-main.305.pdf",
+    "relativePath": "RET_2022_NAACL_2022.naacl-main.305.pdf",
     "summary": "论文用知识蒸馏缓解段落检索中相关性标签稀疏的问题，以利用集体知识的教师模型提供排序监督。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5328,7 +5328,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.746.pdf",
+    "relativePath": "RET_2023_ACL_2023.acl-long.746.pdf",
     "summary": "论文研究混合检索中稀疏与稠密检索的互补性，并提出互补性比率（RoC）作为优化目标。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5364,7 +5364,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_ACL_2023.acl-long.885.pdf",
+    "relativePath": "RET_2023_ACL_2023.acl-long.885.pdf",
     "summary": "论文提出 PROMPTRANK，用语言模型提示对开放域多跳问答的候选文档路径进行少样本重排。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5400,7 +5400,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_EACL_2023.eacl-main.203.pdf",
+    "relativePath": "RET_2023_EACL_2023.eacl-main.203.pdf",
     "summary": "论文提出图增强稠密检索器 G-DSR，将立法文本的组织结构用于检索与法律问题相关的条款。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5436,7 +5436,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_EMNLP_2023.emnlp-main.693.pdf",
+    "relativePath": "RET_2023_EMNLP_2023.emnlp-main.693.pdf",
     "summary": "论文提出 UDAPDR，用大语言模型合成查询并蒸馏重排器，使检索器适应缺少人工标注的目标领域。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5472,7 +5472,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_ACL_2024.acl-long.236.pdf",
+    "relativePath": "RET_2024_ACL_2024.acl-long.236.pdf",
     "summary": "DAPR 提出文档感知段落检索任务，并构建涵盖多个领域的数据集基准，用于评估从大规模长文档语料中定位相关段落的能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5508,7 +5508,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
+    "relativePath": "RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
     "summary": "PAIRDISTILL 将成对重排序得到的相关性判断蒸馏到稠密检索器，用于区分相关程度接近的候选文档。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5544,7 +5544,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.199.pdf",
+    "relativePath": "RET_2024_EMNLP_2024.emnlp-main.199.pdf",
     "summary": "EfficientRAG 面向多跳问答，在多轮检索中补充回答所需的信息，同时减少对大语言模型调用的依赖。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5580,7 +5580,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NAACL_2024.naacl-long.96.pdf",
+    "relativePath": "RET_2024_NAACL_2024.naacl-long.96.pdf",
     "summary": "Beam Retrieval 将多跳证据检索作为端到端任务，并可接入监督式阅读器或大语言模型完成问答。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5616,7 +5616,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NeurIPS_gretriever.pdf",
+    "relativePath": "RET_2024_NeurIPS_gretriever.pdf",
     "summary": "G-Retriever 面向带文本属性的图开展问答，生成文字回答并突出显示与查询相关的图结构。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5652,7 +5652,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_SIGIR_setwise.pdf",
+    "relativePath": "RET_2024_SIGIR_setwise.pdf",
     "summary": "该文提出基于大语言模型的 Setwise 零样本文档排序方法，关注排序效果和推理成本。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5688,7 +5688,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.16.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.16.pdf",
     "summary": "ReSCORE 为多跳问答训练迭代式稠密检索器，使用问题相关性与答案一致性作为监督信号。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5724,7 +5724,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.354.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.354.pdf",
     "summary": "Gumbel Reranking 将 RAG 的文档重排建模为可微的注意力掩码学习，使重排器可以通过下游语言建模损失进行端到端优化。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5760,7 +5760,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.43.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.43.pdf",
     "summary": "HYBGRAG 面向半结构化知识库中的混合问答，联合利用文档文本和文档之间的关系。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5796,7 +5796,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_ACL_2025.acl-long.447.pdf",
+    "relativePath": "RET_2025_ACL_2025.acl-long.447.pdf",
     "summary": "本文分析密集检索器的排序偏差，以及这些偏差对下游 RAG 的影响。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5832,7 +5832,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.1011.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.1011.pdf",
     "summary": "RaDeR 是一组面向推理型查询的密集检索模型，训练数据来自大语言模型求解数学问题的过程。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5868,7 +5868,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.429.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.429.pdf",
     "summary": "SEAL 面向长结构化文档检索，将文档层级和元素级语义纳入对比学习，并发布带结构标注的 StructDocRetrieval 数据集。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5904,7 +5904,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.436.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.436.pdf",
     "summary": "DocReRank 为多模态 RAG 重排序器生成页级困难负例，训练模型判断页面能否回答查询。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5940,7 +5940,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_EMNLP_2025.emnlp-main.608.pdf",
+    "relativePath": "RET_2025_EMNLP_2025.emnlp-main.608.pdf",
     "summary": "LOGICOL 为密集检索器引入逻辑约束，研究带逻辑连接词的查询能否返回一致的实体集合。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -5976,7 +5976,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_NAACL_2025.naacl-long.449.pdf",
+    "relativePath": "RET_2025_NAACL_2025.naacl-long.449.pdf",
     "summary": "KG2RAG 利用知识图谱提供文本片段之间的事实级关系，用于扩展和组织检索结果。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6012,7 +6012,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.1662.pdf",
+    "relativePath": "RET_2026_ACL_2026.acl-long.1662.pdf",
     "summary": "COSMOS 将知识库问答中的证据子图检索建模为受约束的次模最大化问题，兼顾证据相关性与图结构复杂度。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6048,7 +6048,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_ACL_2026.acl-long.329.pdf",
+    "relativePath": "RET_2026_ACL_2026.acl-long.329.pdf",
     "summary": "STEM 将知识图谱问答中的多跳证据检索建模为由查询模式引导的子图搜索。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6084,7 +6084,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1379.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.1379.pdf",
     "summary": "PROBE 面向跨文档多跳问答，在无需人工标注查询—文档对的情况下训练稠密检索器。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6120,7 +6120,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.1897.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.1897.pdf",
     "summary": "该研究比较迭代检索策略与不同 GraphRAG 骨干的配合效果，并提出桥接证据引导的 BDTR 框架。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6156,7 +6156,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
     "summary": "GRAIL 面向多模态多跳问答的检索阶段，研究如何补齐已有证据集，以及如何从零迭代构建前 K 个候选。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6192,7 +6192,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
     "summary": "PEARL 是一种无需训练的多跳表格检索框架，将跨表连接关系预先纳入检索语料。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6228,7 +6228,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2613.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2613.pdf",
     "summary": "SciRerankBench 是一个覆盖五个科学学科的评测基准，用于考察科学文献问答中两阶段 RAG 的重排环节。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6264,7 +6264,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2695.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.2695.pdf",
     "summary": "SPLADE-COVER 是面向多方面信息需求的学习式稀疏检索模型，目标是让候选集合覆盖复杂查询的不同子主题。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6300,7 +6300,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.595.pdf",
+    "relativePath": "RET_2026_EMNLP_2026.emnlp-main.595.pdf",
     "summary": "OntologyBench 用生物医学本体构建分层检索基准，包含 471,854 个训练相关性对和 125,744 个评估相关性对。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6336,7 +6336,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_ICML_stouras26a.pdf",
+    "relativePath": "RET_2026_ICML_stouras26a.pdf",
     "summary": "论文研究如何用一组互补的检索器支持自适应 RAG，覆盖从简单事实问答到多跳推理的不同查询。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6372,7 +6372,7 @@
     ]
   },
   {
-    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_WWW_compselect.pdf",
+    "relativePath": "RET_2026_WWW_compselect.pdf",
     "summary": "论文提出 CompSelect，从检索结果中筛出足以支撑回答的紧凑线索，降低 RAG 的推理开销。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6444,7 +6444,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2022_KDD_NumericalTuples.pdf",
+    "relativePath": "DB_2022_KDD_NumericalTuples.pdf",
     "summary": "论文研究从不同布局的表格中抽取数值元组，使数值及其关联信息可作为关系数据使用。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6480,7 +6480,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2023_PVLDB_Starmie.pdf",
+    "relativePath": "DB_2023_PVLDB_Starmie.pdf",
     "summary": "Starmie 是面向数据湖的数据集发现框架，主要用于检索可以纵向合并的表格。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6516,7 +6516,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_DocETL.pdf",
+    "relativePath": "DB_2025_PVLDB_DocETL.pdf",
     "summary": "DocETL 为复杂文档处理提供声明式接口，并自动改写和评估由大模型执行的处理流程。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6552,7 +6552,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_Doctopus.pdf",
+    "relativePath": "DB_2025_PVLDB_Doctopus.pdf",
     "summary": "Doctopus 在用户指定的成本约束下，从非结构化文档中抽取属性，形成结构化数据。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6588,7 +6588,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_LOTUS.pdf",
+    "relativePath": "DB_2025_PVLDB_LOTUS.pdf",
     "summary": "LOTUS 将自然语言条件封装为过滤、连接、分组和排序等语义算子，支持批量数据处理。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6624,7 +6624,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_QUEST.pdf",
+    "relativePath": "DB_2025_PVLDB_QUEST.pdf",
     "summary": "QUEST 是面向非结构化文档分析的查询优化系统，重点降低大语言模型抽取属性的成本。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6660,7 +6660,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/EVAL_2024_Nature_SemanticEntropy.pdf",
+    "relativePath": "EVAL_2024_Nature_SemanticEntropy.pdf",
     "summary": "论文用语义熵衡量大语言模型回答的不确定性，重点识别内容错误且会随随机种子等无关因素变化的一类幻觉。",
     "sourceNote": "导读草稿依据PDF 前八页版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6696,7 +6696,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2023_EMNLP_IPGPF.pdf",
+    "relativePath": "IE_2023_EMNLP_IPGPF.pdf",
     "summary": "IPGPF 面向文档级事件抽取，将单条记录内的角色并行生成，并通过多轮迭代生成多条记录。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6732,7 +6732,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2024_NAACL_POLYIE.pdf",
+    "relativePath": "IE_2024_NAACL_POLYIE.pdf",
     "summary": "POLYIE 是基于 146 篇聚合物全文论文构建的科学信息抽取基准，覆盖材料、性质、数值、条件及其多元关系。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6768,7 +6768,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2024_NatureCommunications_Dagdelen.pdf",
+    "relativePath": "IE_2024_NatureCommunications_Dagdelen.pdf",
     "summary": "论文以材料化学文本为例，展示如何微调 GPT-3 和 Llama-2，将实体及其关系联合抽取为结构化记录。",
     "sourceNote": "导读草稿依据PDF 前八页版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6804,7 +6804,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2026_AAAI_GenExtract.pdf",
+    "relativePath": "IE_2026_AAAI_GenExtract.pdf",
     "summary": "GenExtract 面向零样本文档级事件论元抽取，用生成和评估两个智能体为未见事件类型构造训练数据。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6840,7 +6840,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/IE_2026_NatureCommunications_ReactionSeek.pdf",
+    "relativePath": "IE_2026_NatureCommunications_ReactionSeek.pdf",
     "summary": "ReactionSeek 是面向有机合成文献的多模态数据挖掘框架，抽取并标准化文本和图像中的化学信息，以支持数据集构建、自然语言查询和趋势分析。",
     "sourceNote": "导读草稿依据PDF 前八页版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6876,7 +6876,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2024_ICML_ShouldWeGoMAD.pdf",
+    "relativePath": "MA_2024_ICML_ShouldWeGoMAD.pdf",
     "summary": "论文比较多智能体辩论与其他提示策略，考察它们在大语言模型问答中的准确率、成本和耗时。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6912,7 +6912,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ACL_AgentDropout.pdf",
+    "relativePath": "MA_2025_ACL_AgentDropout.pdf",
     "summary": "AgentDropout 通过逐轮调整大语言模型智能体的参与和通信关系，提高多智能体协作的效率。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6948,7 +6948,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AFlow.pdf",
+    "relativePath": "MA_2025_ICLR_AFlow.pdf",
     "summary": "AFlow 将智能体工作流的生成与优化转化为对代码化流程的搜索，以减少人工设计和调试的负担。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -6984,7 +6984,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AgentPrune.pdf",
+    "relativePath": "MA_2025_ICLR_AgentPrune.pdf",
     "summary": "AgentPrune 是一种面向现有多智能体系统的通信剪枝框架，旨在减少冗余消息及其带来的成本。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7020,7 +7020,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_TestTimeCompute.pdf",
+    "relativePath": "MA_2025_ICLR_TestTimeCompute.pdf",
     "summary": "论文研究如何按题目难度分配推理时算力，并比较增加推理算力与扩大模型规模在推理任务中的效果。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7056,7 +7056,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICML_WhoWhen.pdf",
+    "relativePath": "MA_2025_ICML_WhoWhen.pdf",
     "summary": "Who&When 将多智能体任务失败拆成两个可评估的归因目标，即定位责任智能体与定位决定性的错误步骤。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7092,7 +7092,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_DebateOrVote.pdf",
+    "relativePath": "MA_2025_NeurIPS_DebateOrVote.pdf",
     "summary": "论文考察多智能体协作推理中，多数投票和智能体间辩论各自贡献了多少性能收益。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7128,7 +7128,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_MAST.pdf",
+    "relativePath": "MA_2025_NeurIPS_MAST.pdf",
     "summary": "论文提出多智能体系统失败分类体系 MAST 及配套轨迹数据集 MAST-Data，用于比较不同模型和任务中的失败模式。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7164,7 +7164,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2022_EMNLP_MuRAG.pdf",
+    "relativePath": "RAG_2022_EMNLP_MuRAG.pdf",
     "summary": "MuRAG 是面向开放问答的多模态检索增强生成模型，可从外部知识库检索图像和文本来支持答案生成。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7200,7 +7200,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2023_EMNLP_ALCE.pdf",
+    "relativePath": "RAG_2023_EMNLP_ALCE.pdf",
     "summary": "论文提出 ALCE，用于评测大语言模型检索证据并生成带引文回答的端到端系统。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7236,7 +7236,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2024_EMNLP_AdaptiveQA.pdf",
+    "relativePath": "RAG_2024_EMNLP_AdaptiveQA.pdf",
     "summary": "论文提出歧义情境下的带引文问答任务，要求系统为多个有效答案提供各自的来源。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7272,7 +7272,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2024_NAACL_ExpertQA.pdf",
+    "relativePath": "RAG_2024_NAACL_ExpertQA.pdf",
     "summary": "论文通过领域专家评估专业问答的事实性和来源归因，并构建长篇问答数据集 EXPERTQA。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7308,7 +7308,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_ACL_SetR.pdf",
+    "relativePath": "RAG_2025_ACL_SetR.pdf",
     "summary": "论文提出 SETR，以段落集合为单位为多跳问答选取证据。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7344,7 +7344,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_EMNLP_MMDocIR.pdf",
+    "relativePath": "RAG_2025_EMNLP_MMDocIR.pdf",
     "summary": "论文提出 MMDocIR，用于评测长文档中的多模态检索，覆盖段落、公式、图和表等元素。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7380,7 +7380,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_ICLR_SufficientContext.pdf",
+    "relativePath": "RAG_2025_ICLR_SufficientContext.pdf",
     "summary": "论文以检索上下文是否足以回答问题为依据分析 RAG 错误，并研究如何在证据不足时引导模型弃答。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7416,7 +7416,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_NAACL_IFIR.pdf",
+    "relativePath": "RAG_2025_NAACL_IFIR.pdf",
     "summary": "论文提出 IFIR，评测检索系统遵循专业领域定制指令的能力，覆盖金融、法律、医疗和科学文献。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7452,7 +7452,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_TACL_TANQ.pdf",
+    "relativePath": "RAG_2025_TACL_TANQ.pdf",
     "summary": "论文提出开放域问答数据集 TANQ，要求从多个来源汇集信息生成表格，并为每个单元格提供来源归因。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7488,7 +7488,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_ConfRAG.pdf",
+    "relativePath": "RAG_2026_ACL_ConfRAG.pdf",
     "summary": "论文提出 CONFRAG，用于评估大语言模型在真实网页材料相互矛盾时的问答推理能力。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7524,7 +7524,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_S2GRAG.pdf",
+    "relativePath": "RAG_2026_ACL_S2GRAG.pdf",
     "summary": "论文提出 S2G-RAG，将证据充分性判断和缺失信息识别纳入多跳问答的迭代检索。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7560,7 +7560,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_VisualUtility.pdf",
+    "relativePath": "RAG_2026_ACL_VisualUtility.pdf",
     "summary": "论文提出按下游推理效用筛选视觉证据的多模态 RAG 方法。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",
@@ -7596,7 +7596,7 @@
     ]
   },
   {
-    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ICLR_CFRAG.pdf",
+    "relativePath": "RAG_2026_ICLR_CFRAG.pdf",
     "summary": "论文提出反事实检索增强生成框架 CF-RAG，处理检索材料中高度相关却容易误导判断的信息。",
     "sourceNote": "导读草稿依据PDF 元数据摘要及版面文字层；未核对全文。",
     "reviewStatus": "codex_draft_unverified",

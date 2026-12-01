@@ -20,13 +20,27 @@ py -m http.server 8000 --directory dist
 - `dist/app.js`：目录筛选、阅读视图、批注、评论、笔记及导入导出。
 - `.openai/hosting.json`：Sites 部署配置。
 
-添加论文时，在 `papers.json` 增加一个对象。必需字段包括 `id`、原文和译文标题、作者、年份、来源、类型、标签、`paperUrl`、`pdfUrl`、简介，以及章节列表。每个章节可包含若干 `{id,page,original,translation,explanation}` 段落。`id` 在全站内应保持稳定，因为笔记会按论文 ID 和段落 ID 关联。
+添加论文时，先把 PDF 放入 `参考论文` 根目录，再更新元数据、来源和导读数据并运行 `scripts/build-catalog.mjs`；不要直接编辑会被重新生成的 `dist/data/papers.json`。每个章节可包含若干 `{id,page,original,translation,explanation}` 段落。`id` 在全站内应保持稳定，因为笔记会按论文 ID 和段落 ID 关联。
 
 更新目录后运行 `node scripts/validate-papers.mjs`，检查元数据、段落 ID、来源页码、PDF 路径与许可字段。
 
-论文页的“原文全文”显示 PDF；“逐段精读”显示已核对的双语段落与讲解。目录共 241 条（240 份不重复 PDF），均有双语题名、作者和来源，其中部分字段标明自动整理或待核对。现有 2 篇逐段精读、1 篇章节导读、25 篇依据首页与摘要编写的导读，以及 213 篇依据摘要和 PDF 版面文字生成、明确标为“导读草稿”的四层导读。草稿提供研究问题、方法、可见结果与课题迁移方向，不等于全文逐段译注。NeuSym-RAG 和 ChatExtract 提供许可允许的 PDF 副本及双语精读；南京大学论文提供学校原文入口与章节导读。
+论文页的“原文全文”显示 PDF；“章节讲解”显示按 PDF 主要章节编写的中文讲解与来源页码。目录共 241 条（240 份不重复 PDF），均有双语题名、作者、来源、具体标签和中文简介。内容包括 2 篇逐段双语精读、1 篇人工章节导读，以及 237 篇依据 PDF 全篇按页文字生成的章节讲解草稿；重复文件按哈希复用同一份讲解。章节草稿有来源页码，但尚未逐篇人工复核，也不等于全文逐段翻译。NeuSym-RAG 和 ChatExtract 提供许可允许的 PDF 副本及双语精读；南京大学论文提供学校原文入口与章节导读。
 
-点击网页左侧“连接本地论文文件夹”并选择 `参考论文` 目录，浏览器会在本机打开对应 PDF；文件不会上传到网站。未确认转载许可的 PDF 不随公开 GitHub 仓库发布。题录由本地 PDF 和已有索引批量整理，未校对字段在网页上明确标记。**目录收录和导读草稿不等于已经完成全文翻译与逐段讲解。** RAG 相关的 91 份文件另见 [RAG论文梳理.md](RAG论文梳理.md)。
+点击网页左侧“连接本地论文文件夹”并选择 `参考论文` 目录，浏览器会在本机打开对应 PDF；文件不会上传到网站。该目录中的文件已全部平铺到外层，网站目录以文件哈希和根目录相对路径核对。未确认转载许可的 PDF 不随公开 GitHub 仓库发布。题录与章节草稿中的自动整理部分在网页上明确标记。RAG 相关的 91 份文件另见 [RAG论文梳理.md](RAG论文梳理.md)。
+
+## 目录与内容核查
+
+`data/path-migration.json` 记录平铺前后的路径；`scripts/migrate-reference-paths.py` 把数据文件中的旧路径改为外层文件名。重新编目和核查可依次运行：
+
+```powershell
+py scripts/build-inventory.py
+node scripts/build-catalog.mjs
+node scripts/validate-papers.mjs
+py scripts/audit-chapter-guides.py
+py scripts/audit-library.py
+```
+
+`data/content-audit.json` 列出每条论文的文件、哈希、简介、标签和章节状态，并报告未收录 PDF、断链以及仍在子目录中的文件。章节草稿由 `scripts/draft-chapter-guides.py` 基于按页提取文本生成，再由 `scripts/resolve-chapter-headings.py` 标明无法确认的原文标题；`scripts/expand-summaries.py` 扩写过短的简介。生成内容始终保留待复核状态。
 
 ## 批量补全文本与精读草稿
 
