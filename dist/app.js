@@ -140,7 +140,7 @@ function renderParagraph(paragraph, section, index) {
   return `<article class="paragraph-card" id="${escapeHtml(paragraph.id)}" data-paragraph-id="${escapeHtml(paragraph.id)}">
     <div class="paragraph-top"><span class="paragraph-label">${escapeHtml(displaySectionTitle(section))} · 段落 ${index + 1}</span>${paragraph.page ? `<span class="paragraph-page">原文第 ${escapeHtml(paragraph.page)} 页</span>` : ""}</div>
     <div class="parallel-text"><div class="text-column"><span class="column-label">ORIGINAL · 原文</span><p class="paragraph-text">${escapeHtml(paragraph.original || "")}</p></div><div class="text-column"><span class="column-label">TRANSLATION · 翻译</span><p class="paragraph-text translation-text">${escapeHtml(paragraph.translation || "译文整理中")}</p></div></div>
-    ${paragraph.explanation ? `<div class="explanation"><strong>逐段讲解</strong><p>${escapeHtml(paragraph.explanation)}</p></div>` : ""}
+    ${paragraph.explanation ? `<div class="explanation"><strong>逐段讲解</strong><p>${escapeHtml(paragraph.explanation)}</p>${paragraph.issues?.length ? `<p class="source-note">待核对：${escapeHtml(paragraph.issues.join("；"))}</p>` : ""}</div>` : ""}
     <div class="paragraph-actions"><button class="small-button" type="button" data-note-paragraph="${escapeHtml(paragraph.id)}">笔记与评论</button><button class="small-button" type="button" data-annotate="${escapeHtml(paragraph.id)}">批注选中文字</button><span class="comment-count">${commentCount ? `${commentCount} 条评论` : ""}${commentCount && noteCount ? " · " : ""}${noteCount ? `${noteCount} 条批注` : ""}</span></div>
   </article>`;
 }
@@ -165,7 +165,7 @@ function renderMain() {
   if (!paper) return;
   state.paperId = paper.id;
   const paragraphTotal = (paper.sections || []).reduce((count, section) => count + (section.paragraphs || []).length, 0);
-  $("#paper-content").innerHTML = `<div class="paper-inner">${renderHero(paper)}<div class="reader-toolbar"><div class="segmented" role="group" aria-label="阅读视图"><button class="segment-button ${state.view === "read" ? "active" : ""}" type="button" data-view="read" aria-pressed="${state.view === "read"}">逐段精读</button><button class="segment-button ${state.view === "pdf" ? "active" : ""}" type="button" data-view="pdf" aria-pressed="${state.view === "pdf"}">原文全文</button><button class="segment-button ${state.view === "notes" ? "active" : ""}" type="button" data-view="notes" aria-pressed="${state.view === "notes"}">我的笔记</button></div><span class="reader-count">${paragraphTotal ? `${paragraphTotal} 段双语精读 · ` : (paper.sections || []).length ? "章节导读 · " : "逐段内容待整理 · "}${(paper.sections || []).length ? `${paper.sections.length} 个章节` : "可先阅读原文"}</span></div>${renderReader(paper)}</div>`;
+  $("#paper-content").innerHTML = `<div class="paper-inner">${renderHero(paper)}<div class="reader-toolbar"><div class="segmented" role="group" aria-label="阅读视图"><button class="segment-button ${state.view === "read" ? "active" : ""}" type="button" data-view="read" aria-pressed="${state.view === "read"}">逐段精读</button><button class="segment-button ${state.view === "pdf" ? "active" : ""}" type="button" data-view="pdf" aria-pressed="${state.view === "pdf"}">原文全文</button><button class="segment-button ${state.view === "notes" ? "active" : ""}" type="button" data-view="notes" aria-pressed="${state.view === "notes"}">我的笔记</button></div><span class="reader-count">${paragraphTotal ? paper.contentStatus === "待核对译注" ? `${paragraphTotal} 个待核对文本块 · ` : `${paragraphTotal} 段双语精读 · ` : (paper.sections || []).length ? "章节导读 · " : "逐段内容待整理 · "}${(paper.sections || []).length ? `${paper.sections.length} 个章节` : "可先阅读原文"}</span></div>${renderReader(paper)}</div>`;
   document.title = `${paper.titleTranslated || paper.titleOriginal} · 论文知识实验室`;
 }
 
@@ -340,6 +340,47 @@ document.addEventListener("click", (event) => {
 
 $("#paper-search").addEventListener("input", (event) => { state.search = event.target.value; renderSidebar(); });
 $("#connect-folder").addEventListener("click", () => $("#folder-input").click());
+$("#import-drafts-button").addEventListener("click", () => $("#drafts-input").click());
+$("#drafts-input").addEventListener("change", async (event) => {
+  const byHash = new Map();
+  for (const paper of state.papers) {
+    if (!byHash.has(paper.sha256)) byHash.set(paper.sha256, []);
+    byHash.get(paper.sha256).push(paper);
+  }
+  let matched = 0;
+  let failed = 0;
+  for (const file of event.target.files || []) {
+    try {
+      const draft = JSON.parse(await file.text());
+      const papers = byHash.get(draft.sha256);
+      if (!papers || !draft.blocks || typeof draft.blocks !== "object") { failed++; continue; }
+      const byPage = new Map();
+      for (const block of Object.values(draft.blocks)) {
+        if (!block.id || !Number.isInteger(block.page) || !block.original || !block.translation || !block.explanation) continue;
+        if (!byPage.has(block.page)) byPage.set(block.page, []);
+        byPage.get(block.page).push(block);
+      }
+      if (!byPage.size) { failed++; continue; }
+      const sections = [...byPage.entries()].sort(([a], [b]) => a - b).map(([page, blocks]) => ({
+        id: `draft-page-${page}`, titleOriginal: `PDF page ${page}`, titleTranslated: `PDF 第 ${page} 页`,
+        overview: "本页是依据 PDF 文字层整理的本地译注草稿。双栏顺序、图表和术语尚需对照原文核验。",
+        paragraphs: blocks.sort((a, b) => Number(a.id.split("-b").at(-1)) - Number(b.id.split("-b").at(-1)))
+          .map((block) => ({ id: block.id, page: block.page, original: block.original, translation: block.translation, explanation: block.explanation, issues: Array.isArray(block.issues) ? block.issues : [] }))
+      }));
+      for (const paper of papers) {
+        paper.sections = sections;
+        paper.contentStatus = "待核对译注";
+        matched++;
+      }
+    } catch {
+      failed++;
+    }
+  }
+  $("#drafts-status").textContent = `已在本机载入 ${matched} 篇精读草稿${failed ? `；${failed} 个文件未匹配或格式错误` : ""}。刷新网页后需重新导入。草稿不会上传。`;
+  renderSidebar(); renderMain();
+  toast(`已载入 ${matched} 篇本地精读草稿。`);
+  event.target.value = "";
+});
 $("#folder-input").addEventListener("change", (event) => {
   for (const url of localPdfUrls.values()) URL.revokeObjectURL(url);
   localPdfUrls = new Map();

@@ -34,6 +34,14 @@ py -m http.server 8000 --directory dist
 
 正文提取只为逐篇阅读和核对提供页码索引，不会自动生成翻译或讲解。知识库的介绍、译名和解读需对照对应论文核实，再写入网页目录；未经核对的提取文本不应标为“精读完成”。
 
+`scripts/codex-reading-drafts.py` 可以调用当前 Codex 账号，将指定论文的可读文本按页整理成双语精读草稿，输出到被 Git 忽略的 `data/private-drafts/codex-generated/`。例如：
+
+```powershell
+py scripts/codex-reading-drafts.py --path 43_Superalloy_TextMining_npjCompMat_2022.pdf --workers 3
+```
+
+脚本按 PDF 哈希和文本块 ID 断点续跑。网页的“导入本地精读草稿”可在当前浏览器载入这些 JSON，显示原文、译文、讲解和待核对问题；草稿只在本机显示，不上传、不随公开仓库发布。PDF 文字层可能有双栏错序、图表遗漏和 OCR 问题，草稿状态始终标为“待核对译注”，不能当作完成的全文精读。
+
 ## 笔记与评论
 
 笔记、划词批注、自定义标签和评论保存在使用者当前浏览器的 `localStorage` 中。它们不会自动写入 GitHub，也不会跨设备同步。页面顶部可导出 JSON 备份，并在另一个浏览器中合并导入。评论是个人阅读记录；站点目前没有公共讨论或账号系统。
