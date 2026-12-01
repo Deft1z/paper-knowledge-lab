@@ -8,3 +8,5 @@ node_modules/
 .env
 .env.*
 data/catalog-*.json
+data/private-drafts/
+scripts/__pycache__/

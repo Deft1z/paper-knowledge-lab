@@ -117,7 +117,7 @@ function renderHero(paper) {
   const tags = paperTags(paper);
   return `<div class="breadcrumb">论文知识实验室 <span>/</span> ${escapeHtml(paper.type || "论文")} <span>/</span> ${escapeHtml(paper.year)}</div>
     <header class="paper-hero">
-      <div class="paper-kind"><span class="kind-pill">${escapeHtml(paper.type || "论文")}</span>${paper.level ? `<span class="level-pill">${escapeHtml(paper.level)}</span>` : ""}<span class="paper-year">${escapeHtml(paper.year)}</span></div>
+      <div class="paper-kind"><span class="kind-pill">${escapeHtml(paper.type || "论文")}</span><span class="kind-pill">${escapeHtml(paper.contentStatus || "目录收录")}</span>${paper.level ? `<span class="level-pill">${escapeHtml(paper.level)}</span>` : ""}<span class="paper-year">${escapeHtml(paper.year)}</span></div>
       <h1>${escapeHtml(paper.titleOriginal)}</h1>
       <p class="translated-title"><span>${/[\u3400-\u9fff]/.test(paper.titleOriginal || "") ? "英文标题：" : "中文译名："}</span>${escapeHtml(paper.titleTranslated || "待翻译、待校对")}</p>
       <div class="metadata"><span><b>来源：</b>${escapeHtml(paper.venue || "待核对")}</span><span><b>作者：</b>${escapeHtml((paper.authors || []).join("、") || "待核对")}</span></div>

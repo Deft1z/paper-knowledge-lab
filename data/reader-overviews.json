@@ -1,0 +1,100 @@
+[
+  {
+    "relativePath": "30_SciREX_ACL_2020.pdf",
+    "titleTranslated": "SciREX：文档级信息抽取挑战数据集",
+    "venue": "ACL 2020",
+    "authors": ["Sarthak Jain", "Madeleine van Zuylen", "Hannaneh Hajishirzi", "Iz Beltagy"],
+    "summary": "论文针对科学论文中跨句、跨章节的实体与关系抽取，构建包含显著实体识别和文档级多元关系识别的 SciREX 数据集，并给出基线模型。它提示我们，35 表中的材料、样品、器件、测试条件和性能值常分散于全文，不能只靠单句抽取。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "传统信息抽取多局限于一句话或短段落；完整论文中的实体及其关系可能跨越章节。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "作者结合自动标注、人工标注和已有科学知识资源，建立文档级数据集，并训练神经网络基线。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告基线与人工表现仍有明显差距，因此该任务仍具挑战性；具体指标需要结合正文表格核对。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "设计标注集时应把同一器件跨段落出现的名称、结构、测试条件和性能记录关联起来，并单独评估跨章节关联正确率。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "42_SLM_MATRIX_npjCompMat_2025.pdf",
+    "titleTranslated": "SLM-MATRIX：面向材料数据抽取的多智能体轨迹推理与验证框架",
+    "venue": "npj Computational Materials, 2025",
+    "authors": ["Xin Li", "Zhixuan Huang", "Shu Quan", "Cheng Peng", "Xiaoming Ma"],
+    "summary": "论文使用小型语言模型，从材料文献中抽取材料名称、数值和物理单位，并比较多智能体协作、生成器—判别器和双重交叉验证等推理路径。摘要报告在 BulkModulus 和 MatSynTriplet 数据集上的准确率分别为 92.85% 和 77.68%。与本课题最相关的是数值、单位和材料实体的联合核验；该论文的指标不能直接代表 35 表整体抽取质量。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "材料文献中的物性数值必须与材料名称和单位准确配对，规则模板在复杂表述下容易失效。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "作者设计三条互补路径：多智能体协作、生成器与判别器、双重交叉验证，并研究智能体数量及模块设置的影响。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "首页摘要给出两个材料抽取数据集的准确率，并提到消融实验和推理基准；其适用范围仍需看正文任务定义。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "可针对 35 表中的“数值—单位—测量对象”关系设置独立核验环节，并与单次抽取基线比较误配率及调用开销。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_EMNLP_2026.emnlp-main.1381.pdf",
+    "titleTranslated": "SMADE-IE：基于证据驱动辩论的稀疏多智能体零样本信息抽取框架",
+    "venue": "EMNLP 2026",
+    "authors": ["Kenfeng Huang", "Yi Cai", "Xin Wu", "Zikun Deng", "Li Yuan"],
+    "summary": "论文让简单样本走轻量的全局抽取，复杂或有歧义的样本才进入类型专门抽取与证据驱动辩论。摘要报告在九个实体、关系与联合抽取基准上提升 Partial F1，并相对一个多智能体基线显著减少 token 用量。它提供了“何时值得启动多智能体复核”的可检验思路。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "一次性抽取易漏项或混淆类型；每类独立抽取会产生冲突；全量多智能体辩论又增加成本。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "自适应选择器按样本复杂度路由，只有跨类型冲突才触发证据驱动的辩论和置信度更新。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告九个基准上的 Partial F1 改善，并在 DocRED 与 CrossRE 上相对所选多智能体基线减少 85.1% 与 80.1% 的 token 消耗。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "35 表抽取可先用常规流程，对实体归属冲突、数值单位不一致或证据不足的记录再触发专门审查智能体；评估时同时统计准确率和成本。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/DB_2026_KDD_PDFTableBench.pdf",
+    "titleTranslated": "异构科学 PDF 文档表格抽取基准评测",
+    "venue": "KDD 2026",
+    "authors": ["Marijan Soric", "Cécile Gracianne", "Ioana Manolescu", "Pierre Senellart"],
+    "summary": "论文提出从 PDF 到最终结构化表格的端到端评测，覆盖 8.6 万页，并加入约 3.9 万个样本的异构数据集。作者比较传统工具、计算机视觉模型与视觉语言模型，指出跨版式泛化、鲁棒性和可解释性仍不足。对本课题来说，表格定位、结构识别与字段写入应分别评估，也应统计端到端错误传播。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "只评价表格检测或表格结构识别，不能反映从完整 PDF 到可用数据表的真实误差。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "作者设计异构 PDF 表格抽取基准与分阶段、端到端兼顾的评测方法，并比较不同类别的抽取工具。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要报告评测覆盖 8.6 万页，新增两组异构数据共约 3.9 万样本；现有方法在跨版式泛化和稳健性方面仍有问题。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "可针对红外文献的复杂表格建立小型人工金标准，分开测表格召回、单元格关系和最终 35 表字段正确率。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/IE_2022_ACL_UIE.pdf",
+    "titleTranslated": "面向通用信息抽取的统一结构生成",
+    "venue": "ACL 2022",
+    "authors": ["Yaojie Lu", "Qing Liu", "Dai Dai", "Xinyan Xiao", "Hongyu Lin", "Xianpei Han", "Le Sun", "Hua Wu"],
+    "summary": "UIE 将实体、关系、事件等不同信息抽取任务统一表示为文本到结构的生成问题，用结构化抽取语言和模式提示控制输出。摘要报告其在四类任务、13 个数据集和多种数据规模设置下表现较强。对 35 表项目而言，最值得参考的是把字段规范转为清晰的任务模式，同时保留不同表之间的约束。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "信息抽取目标、输出结构和领域模式各不相同，逐任务设计模型难以复用。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "UIE 用统一的结构化抽取语言表示多种任务，再通过模式提示指定当前需要的目标结构。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要称在四类信息抽取任务、13 个数据集以及监督、低资源和少样本设置上取得较强结果；具体比较应查正文实验表。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "可将 35 表字段规范拆成可调用的抽取模式，复用统一输出接口；跨表外键、实验对象归属仍需额外校验。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/IE_2022_EMNLP_ReSel.pdf",
+    "titleTranslated": "ReSel：通过检索与选择从科学文本和表格中抽取多元关系",
+    "venue": "EMNLP 2022",
+    "authors": ["Yuchen Zhuang", "Yinghao Li", "Jerry Junyang Cheung", "Yue Yu", "Yingjun Mou", "Xiang Chen", "Le Song", "Chao Zhang"],
+    "summary": "ReSel 处理科学论文里分散于段落和表格的多元关系：先检索相关段落或表格，再从中选择目标实体，并利用跨模态实体关联图建模语义和文档结构。摘要报告在三个科学信息抽取数据集上优于比较基线。它与 35 表任务中的“条件—器件—性能值”跨位置绑定直接相关。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "一条目标记录的各个实体可能出现在正文、表格和不同章节，不能仅用近邻词匹配。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "两阶段流程先定位相关段落或表格，再通过跨模态实体关联图选择需要组成关系的实体。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "首页摘要报告在三个科学信息抽取数据集上明显优于当时的比较方法，未在摘要中列出具体分数。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "对每个性能值先定位支持它的段落或表格，再确认同一行、图例或正文中的材料、器件结构和测试条件，避免跨样品误配。", "paragraphs": []}
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/IE_2025_NAACL_MatViX.pdf",
+    "titleTranslated": "MATVIX：从视觉信息丰富的论文中进行多模态信息抽取",
+    "venue": "NAACL 2025",
+    "authors": ["Ghazal Khalighinejad", "Sharon Scott", "Ollie Liu", "Kelly Anderson", "Rickard Stureborg", "Aman Tyagi", "Bhuwan Dhingra"],
+    "summary": "MATVIX 针对材料论文中分散在文字、表格和图中的结构化信息，构建了 324 篇完整论文和 1688 个复杂 JSON 标注的基准，并提出曲线相似性及层级结构对齐评测。零样本视觉语言模型仍有明显提升空间，专门的曲线解析模型能改善部分结果。对本课题，图表和正文的证据关联应被单独评价。",
+    "sourceNote": "导读依据本地 PDF 第 1 页摘要与引言；尚未完成全文逐段译注。",
+    "sections": [
+      {"id": "problem", "titleOriginal": "Research problem", "titleTranslated": "研究问题", "overview": "材料论文的关键实验条件和性质值可能分散于正文、表格与曲线图，纯文本流程会漏掉视觉证据。", "paragraphs": []},
+      {"id": "method", "titleOriginal": "Method", "titleTranslated": "方法", "overview": "作者建立专家标注的完整论文多模态抽取基准，包含层级 JSON 和曲线信息，并评估视觉语言模型及曲线专门模型。", "paragraphs": []},
+      {"id": "evidence", "titleOriginal": "Evidence", "titleTranslated": "结果证据", "overview": "摘要列出 324 篇论文、1688 个 JSON 标注，并指出现有零样本模型仍有较大提升空间。", "paragraphs": []},
+      {"id": "transfer", "titleOriginal": "For our project", "titleTranslated": "对本课题的启发", "overview": "若红外探测器性能只在图中报告，应记录图号、曲线、坐标单位和样品标签；评价指标需要覆盖图表值与结构化记录的对齐。", "paragraphs": []}
+    ]
+  }
+]

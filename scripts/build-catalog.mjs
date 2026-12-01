@@ -8,10 +8,16 @@ const curated = read("data/curated-papers.json");
 const inventory = read("data/catalog-inventory.json");
 const metadata = read("data/catalog-metadata.json");
 const sources = read("data/catalog-sources.json");
+const readerOverviews = read("data/reader-overviews.json");
 const byPath = (items) => new Map(items.map((item) => [item.relativePath, item]));
 const metadataByPath = byPath(metadata);
 const sourcesByPath = byPath(sources.papers || []);
 const inventoryByPath = byPath(inventory.papers || []);
+const overviewsByPath = byPath(readerOverviews);
+if (overviewsByPath.size !== readerOverviews.length) throw Error("摘要导读存在重复路径");
+for (const path of overviewsByPath.keys()) {
+  if (!inventoryByPath.has(path)) throw Error(`摘要导读找不到本地 PDF：${path}`);
+}
 const curatedPaths = new Map([
   ["neusym-rag-2025", "NeuSym-RAG_ACL2025.pdf"],
   ["polak-morgan-chatextract-2024", "27_ChatExtract_NatureCommunications_2024.pdf"],
@@ -39,8 +45,10 @@ function createEntry(file, duplicateOf = "") {
   const path = file.relativePath;
   const meta = metadataByPath.get(path) || {};
   const source = sourcesByPath.get(path) || {};
+  const overview = overviewsByPath.get(path) || {};
   const title = normalize(meta.titleOriginal) || normalize(file.title) || file.fileName;
-  const authors = Array.isArray(meta.authors) ? meta.authors.filter((value) => normalize(value)) : [];
+  const authors = Array.isArray(overview.authors) && overview.authors.length ? overview.authors : Array.isArray(meta.authors) ? meta.authors.filter((value) => normalize(value)) : [];
+  const sections = Array.isArray(overview.sections) ? overview.sections : [];
   const parsedYear = Number(meta.year);
   const year = Number.isInteger(parsedYear) && parsedYear >= 1900 && parsedYear <= 2027 ? parsedYear : "";
   const suffix = duplicateOf ? `-dup-${createHash("sha256").update(path).digest("hex").slice(0, 8)}` : "";
@@ -54,10 +62,10 @@ function createEntry(file, duplicateOf = "") {
   return {
     id: `local-${file.sha256.slice(0, 16)}${suffix}`,
     titleOriginal: title,
-    titleTranslated: normalize(meta.titleTranslated),
+    titleTranslated: normalize(overview.titleTranslated) || normalize(meta.titleTranslated),
     year,
     type: "论文",
-    venue: normalize(meta.venue),
+    venue: normalize(overview.venue) || normalize(meta.venue),
     level: normalize(meta.level),
     authors,
     paperUrl: isHttp(source.officialUrl) ? source.officialUrl : "",
@@ -65,14 +73,14 @@ function createEntry(file, duplicateOf = "") {
     license: "",
     licenseUrl: "",
     tags: [...new Set([...(file.tags || []), ...(duplicateOf ? ["重复文件"] : [])])],
-    summary: "目录已收录，详细内容与逐段讲解待整理。",
-    sourceNote: note,
-    sections: [],
+    summary: normalize(overview.summary) || "目录已收录，详细内容与逐段讲解待整理。",
+    sourceNote: [note, normalize(overview.sourceNote)].filter(Boolean).join(" "),
+    sections,
     sourcePath: path,
     sha256: file.sha256,
     sizeBytes: file.sizeBytes,
     pageCount: file.pageCount,
-    contentStatus: "目录收录",
+    contentStatus: sections.some((section) => section.paragraphs?.length) ? "逐段精读" : sections.length ? "摘要导读" : "目录收录",
     metadataStatus: meta.metadataStatus || {},
     ...(duplicateOf ? { duplicateOf } : {}),
   };
@@ -99,4 +107,4 @@ if (result.length !== inventory.counts.pdfFiles || seenPaths.size !== inventory.
   throw Error(`文件覆盖不完整：生成 ${result.length} / 清单 ${inventory.counts.pdfFiles}`);
 }
 writeFileSync(resolve(root, "dist/data/papers.json"), JSON.stringify(result, null, 2) + "\n", "utf8");
-console.log(`目录生成：${result.length} 条，${inventory.counts.uniquePdfs} 个唯一 PDF，${duplicates.length} 个重复文件；精读 ${curatedOutput.length} 篇。`);
+console.log(`目录生成：${result.length} 条，${inventory.counts.uniquePdfs} 个唯一 PDF，${duplicates.length} 个重复文件；精读 ${curatedOutput.length} 篇，新增摘要导读 ${readerOverviews.length} 篇。`);
