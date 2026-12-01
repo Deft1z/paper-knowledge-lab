@@ -1,0 +1,921 @@
+[
+  {
+    "relativePath": "06_Backer_2026_Metadata_Extraction_from_Scientific_Lab_Notebooks.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "Delft University of Technology 硕士学位论文"
+  },
+  {
+    "relativePath": "07_Meier_2025_Agentic_Verification_of_Large_Language_Model_Output.pdf",
+    "evidence": [
+      "来源：FHNW 学生项目原文页：https://studierendenprojekte.wirtschaft.fhnw.ch/view/4626"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "FHNW 商学院硕士学位论文"
+  },
+  {
+    "relativePath": "08_Gulikers_2026_Evaluating_LLM_Based_Extraction_of_Meta_Analytic_Data.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "Delft University of Technology 硕士学位论文"
+  },
+  {
+    "relativePath": "10_Wang_2024_Rainbow_RAG_Contract_Review.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "Delft University of Technology 硕士学位论文"
+  },
+  {
+    "relativePath": "11_Moshfegh_2026_Multi_Agent_LLM_Assistant_for_IAM.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "Friedrich-Alexander-Universität Erlangen-Nürnberg 硕士学位论文"
+  },
+  {
+    "relativePath": "12_Pokharel_2026_LLMs_Drug_Discovery_Extraction.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：汉堡大学原文 PDF：https://www.inf.uni-hamburg.de/en/inst/ab/lt/teaching/theses/completed-theses/2026-ma-pokharel.pdf"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Bishab Pokharel"
+    ],
+    "venue": "Universität Hamburg 硕士学位论文"
+  },
+  {
+    "relativePath": "13_Preda_2026_Iterative_Retrieval_Clause_Extraction.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "Delft University of Technology 硕士学位论文"
+  },
+  {
+    "relativePath": "14_Zhang_2024_Health_Monitoring_Generative_Models.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Yijing Zhang"
+    ],
+    "venue": "Vrije Universiteit Amsterdam 硕士学位论文"
+  },
+  {
+    "relativePath": "15_刘茂林_2026_面向长尾医学场景的检索增强方法研究及辅助诊断平台.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "刘茂林"
+    ],
+    "venue": "上海大学硕士学位论文"
+  },
+  {
+    "relativePath": "16_王慧_2025_面向科学文献的命名实体识别研究与应用.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "上海大学硕士学位论文"
+  },
+  {
+    "relativePath": "17_王常青_2025_人类阅读启发的强化学习阅读智能体研究.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "王常青"
+    ],
+    "venue": "上海大学硕士学位论文"
+  },
+  {
+    "relativePath": "18_陈夏华_2024_跨模态提示增强的视觉富文档理解方法研究.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "陈夏华"
+    ],
+    "venue": "上海大学硕士学位论文"
+  },
+  {
+    "relativePath": "19_李唐_2024_面向视觉富文档信息抽取任务的知识迁移方法研究.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "李唐"
+    ],
+    "venue": "上海大学硕士学位论文"
+  },
+  {
+    "relativePath": "2024_HgCdTe_Photodetector_ML.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Shonak Bansal",
+      "Arpit Jain",
+      "Sandeep Kumar",
+      "Ashok Kumar",
+      "Parvataneni Rajendra Kumar",
+      "Krishna Prakash",
+      "Mohamed S. Soliman",
+      "Mohamed Shabiul Islam",
+      "Mohammad Tariqul Islam"
+    ],
+    "venue": "Scientific Reports, 2024"
+  },
+  {
+    "relativePath": "2025_Zhang_Yilin_Material_Literature_Mining.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "张一琳"
+    ],
+    "venue": "上海大学硕士学位论文"
+  },
+  {
+    "relativePath": "20_USTC_Sun_2026_Property_Prediction.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "中国科学技术大学硕士学位论文"
+  },
+  {
+    "relativePath": "21_UCAS_Liu_2023_Knowledge_Enhanced_Dialogue.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "中国科学院计算技术研究所博士学位论文"
+  },
+  {
+    "relativePath": "22_NJU_Li_2026_Adaptive_RAG.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "南京大学硕士学位论文"
+  },
+  {
+    "relativePath": "23_NJU_Sun_2026_LLM_Tool_Calling.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "南京大学硕士学位论文"
+  },
+  {
+    "relativePath": "25_NJU_Li_2026_Data_Pruning.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "南京大学硕士学位论文"
+  },
+  {
+    "relativePath": "26_NJU_Li_2025_FewShot_Labeling.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "李若彤"
+    ],
+    "venue": "南京大学硕士学位论文"
+  },
+  {
+    "relativePath": "36_PaperQA_2023_preprint.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：arXiv 原文页：https://arxiv.org/abs/2312.07559"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Jakub Lála",
+      "Odhran O’Donoghue",
+      "Aleksandar Shtedritski",
+      "Sam Cox",
+      "Samuel G Rodriques",
+      "Andrew D White"
+    ],
+    "venue": "arXiv:2312.07559, 2023"
+  },
+  {
+    "relativePath": "37_MatSKRAFT_npjCompMat_2026.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Kausik Hira",
+      "Mohd Zaki",
+      "M. Mausam",
+      "N. M. Anoop Krishnan"
+    ],
+    "venue": "npj Computational Materials, 2026"
+  },
+  {
+    "relativePath": "46_HoB2_Magnetocaloric_NPG_Asia_Materials_2020.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "NPG Asia Materials, 2020"
+  },
+  {
+    "relativePath": "49_Shao_Wujun_Astronomy_Literature_Extraction_2024.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "中国科学院国家天文台硕士学位论文"
+  },
+  {
+    "relativePath": "53_MatGD_arXiv_2023.pdf",
+    "evidence": [
+      "来源：arXiv 原文页：https://arxiv.org/abs/2311.12806"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "arXiv:2311.12806, 2023"
+  },
+  {
+    "relativePath": "58_EventTopic_SocialNetwork_Thesis_SHZU_2024.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "石河子大学硕士学位论文"
+  },
+  {
+    "relativePath": "59_SocialGovernance_KG_Thesis_SHZU_2023.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "左昌鑫"
+    ],
+    "venue": "石河子大学硕士学位论文"
+  },
+  {
+    "relativePath": "60_SportsInjury_KG_Thesis_SHZU_2025.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "林龙鑫"
+    ],
+    "venue": "石河子大学硕士学位论文"
+  },
+  {
+    "relativePath": "AIDE_Agentic_intelligent_data_engine_for_scientific_large_language_models_2026.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Shufang Xie",
+      "Zequn Liu",
+      "Pan Deng",
+      "Renqian Luo",
+      "Yingce Xia",
+      "Tao Qin",
+      "Rui Yan"
+    ],
+    "venue": "Nature Communications, 2026"
+  },
+  {
+    "relativePath": "基于多智能体检索增强推理的测井领域智能问答系统设计与构建_张翕凯.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "张翕凯"
+    ],
+    "venue": "中国石油大学（北京）硕士学位论文"
+  },
+  {
+    "relativePath": "基于大模型多智能体的胶东金矿智能预测方法研究_李博文.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "李博文"
+    ],
+    "venue": "吉林大学硕士学位论文"
+  },
+  {
+    "relativePath": "基于大语言模型和机器学习的铁基非晶合金数据集建立及设计应用研究_范卓群.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：知网题录：https://cnki.istiz.org.cn/kcms/detail/detail.aspx?dbcode=CMFD&dbname=CMFD2026&filename=1025882085.nh"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "范卓群"
+    ],
+    "venue": "桂林电子科技大学硕士学位论文"
+  },
+  {
+    "relativePath": "基于智能体的多文档信息抽取系统设计与实现_刘沁仪.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "刘沁仪"
+    ],
+    "venue": "苏州大学硕士学位论文"
+  },
+  {
+    "relativePath": "基于检索增强生成的多智能体协作模型设计与评估_白志创.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "白志创"
+    ],
+    "venue": "华中师范大学硕士学位论文"
+  },
+  {
+    "relativePath": "多智能体协作与问答_补充阅读_20261130/ICLR2024_CoELA.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Hongxin Zhang",
+      "Weihua Du",
+      "Jiaming Shan",
+      "Qinhong Zhou",
+      "Yilun Du",
+      "Joshua B. Tenenbaum",
+      "Tianmin Shu",
+      "Chuang Gan"
+    ]
+  },
+  {
+    "relativePath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_CopiesOrSources.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "arXiv:2610.06192, 2026"
+  },
+  {
+    "relativePath": "多智能体协作与问答_补充阅读_20261130/Preprint2026_SPLICE.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "arXiv:2610.40186, 2026"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_ACL_2023.acl-long.446.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Xianjun Yang",
+      "Yujie Lu",
+      "Linda Petzold"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_SANTOS_3588689.pdf",
+    "evidence": [
+      "来源：Crossref DOI 题录：https://api.crossref.org/works/10.1145/3588689"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "Proceedings of the ACM on Management of Data, 2023"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2023_SIGMOD_Unicorn_3588938.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Jianhong Tu",
+      "Ju Fan",
+      "Nan Tang",
+      "Peng Wang",
+      "Guoliang Li",
+      "Xiaoyong Du",
+      "Xiaofeng Jia",
+      "Song Gao"
+    ],
+    "venue": "Proceedings of the ACM on Management of Data, 2023"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2024_KDD_MELD_3637528.3671873.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Mengyi Yan",
+      "Min Xie"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2025_EMNLP_2025.emnlp-main.732.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Decheng Duan",
+      "Yingyi Zhang",
+      "Jitong Peng",
+      "Chengzhi Zhang"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_EACL_2026.eacl-long.265.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Mathieu Sibue",
+      "Andres Muñoz Garza",
+      "Samuel Mensah",
+      "Pranav Shetty",
+      "Zhiqiang Ma",
+      "Xiaomo Liu",
+      "Manuela Veloso"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/IE_2026_SIGMOD_REVEAL_3769823.pdf",
+    "evidence": [
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 封面或首页核对",
+    "venue": "ACM SIGMOD 2026"
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.421.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Kunlun Zhu",
+      "Hongyi Du",
+      "Zhaochen Hong",
+      "Xiaocheng Yang",
+      "Shuyi Guo",
+      "Zhe Wang",
+      "Zhenhailong Wang",
+      "Cheng Qian",
+      "Xiangru Tang",
+      "Heng Ji",
+      "Jiaxuan You"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_ACL_2025.acl-long.757.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Yanwei Yue",
+      "Guibin Zhang",
+      "Boyang Liu",
+      "Guancheng Wan",
+      "Kun Wang",
+      "Dawei Cheng",
+      "Yiyan Qi"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_EMNLP_2025.emnlp-main.772.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Zengqing Wu",
+      "Takayuki Ito"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2025_NAACL_2025.naacl-long.498.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "David Wan",
+      "Justin Chih-Yao Chen",
+      "Elias Stengel-Eskin",
+      "Mohit Bansal"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/01_数据挖掘与多智能体/MA_2026_ACL_2026.acl-long.1234.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Dawei Zhu",
+      "Rui Meng",
+      "Jiefeng Chen",
+      "Sujian Li",
+      "Tomas Pfister",
+      "Jinsung Yoon"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_ACL_2025.acl-long.968.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Lovisa Hagström",
+      "Sara Vera Marjanović",
+      "Haeun Yu",
+      "Arnav Arora",
+      "Christina Lioma",
+      "Maria Maistro",
+      "Pepa Atanasova",
+      "Isabelle Augenstein"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/GEN_2025_EMNLP_2025.emnlp-main.1656.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Alex Laitenberger",
+      "Christopher D. Manning",
+      "Nelson F. Liu"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2023_EACL_2023.eacl-main.203.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Antoine Louis",
+      "Gijs van Dijck",
+      "Gerasimos Spanakis"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_EMNLP_2024.emnlp-main.1013.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Chao-Wei Huang",
+      "Yun-Nung Chen"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NAACL_2024.naacl-long.96.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Jiahao Zhang",
+      "Haiyang Zhang",
+      "Dongmei Zhang",
+      "Yong Liu",
+      "Shen Huang"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2024_NeurIPS_gretriever.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Xiaoxin He",
+      "Yijun Tian",
+      "Yifei Sun",
+      "Nitesh V. Chawla",
+      "Thomas Laurent",
+      "Yann LeCun",
+      "Xavier Bresson",
+      "Bryan Hooi"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2025_NAACL_2025.naacl-long.449.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Xiangrong Zhu",
+      "Yuexiang Xie",
+      "Yi Liu",
+      "Yaliang Li",
+      "Wei Hu"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2132.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Sunah O",
+      "Jay-Yoon Lee"
+    ]
+  },
+  {
+    "relativePath": "开题重设计_百篇增读/02_RAG/RET_2026_EMNLP_2026.emnlp-main.2549.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Subeen Ho",
+      "Hyeongu Kang",
+      "SeongKu Kang",
+      "Susik Yoon"
+    ]
+  },
+  {
+    "relativePath": "知识图谱驱动的大语言模型检索增强生成问答系统研究_郭震雨.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "郭震雨"
+    ],
+    "venue": "北京邮电大学硕士学位论文"
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/DB_2025_PVLDB_QUEST.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Zhaoze Sun",
+      "Xinyu Guo",
+      "Han Han"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/IE_2024_EMNLP_ArxivDIGESTables.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Benjamin Newman",
+      "Yoonjoo Lee",
+      "Aakanksha Naik",
+      "Pao Siangliulue",
+      "Raymond Fok",
+      "Juho Kim",
+      "Daniel S. Weld",
+      "Joseph Chee Chang",
+      "Kyle Lo"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AFlow.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Jiayi Zhang",
+      "Jinyu Xiang",
+      "Zhaoyang Yu",
+      "Fengwei Teng",
+      "Xiong-Hui Chen",
+      "Jiaqi Chen",
+      "Mingchen Zhuge",
+      "Xin Cheng",
+      "Sirui Hong",
+      "Jinlin Wang",
+      "Bingnan Zheng",
+      "Bang Liu",
+      "Yuyu Luo",
+      "Chenglin Wu"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_AgentPrune.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Guibin Zhang",
+      "Yanwei Yue",
+      "Zhixun Li",
+      "Sukwon Yun",
+      "Guancheng Wan",
+      "Kun Wang",
+      "Dawei Cheng",
+      "Jeffrey Xu Yu",
+      "Tianlong Chen"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_ICLR_TestTimeCompute.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Charlie Snell",
+      "Jaehoon Lee",
+      "Kelvin Xu",
+      "Aviral Kumar"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_DebateOrVote.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Hyeong Kyu Choi",
+      "Xiaojin Zhu",
+      "Sharon Li"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/MA_2025_NeurIPS_MAST.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Mert Cemri",
+      "Melissa Z. Pan",
+      "Shuyi Yang",
+      "Lakshya A Agrawal",
+      "Bhavya Chopra",
+      "Rishabh Tiwari",
+      "Kurt Keutzer",
+      "Aditya Parameswaran",
+      "Dan Klein",
+      "Kannan Ramchandran",
+      "Matei Zaharia",
+      "Joseph E. Gonzalez",
+      "Ion Stoica"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2023_EMNLP_ALCE.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Tianyu Gao",
+      "Howard Yen",
+      "Jiatong Yu",
+      "Danqi Chen"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_ICLR_SufficientContext.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Hailey Joren",
+      "Jianyi Zhang",
+      "Chun-Sung Ferng",
+      "Da-Cheng Juan",
+      "Ankur Taly",
+      "Cyrus Rashtchian"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_NAACL_IFIR.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Tingyu Song",
+      "Guo Gan",
+      "Mingsheng Shang",
+      "Yilun Zhao"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2025_TACL_TANQ.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Mubashara Akhtar",
+      "Chenxi Pang",
+      "Andreea Marzoca",
+      "Yasemin Altun",
+      "Julian Martin Eisenschlos"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ACL_VisualUtility.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Weiqing Luo",
+      "Zongye Hu",
+      "Xiao Wang",
+      "Zhiyuan Yu",
+      "Haofeng Zhang",
+      "Ziyi Huang"
+    ]
+  },
+  {
+    "relativePath": "近五年顶会顶刊_20261130/RAG_2026_ICLR_CFRAG.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "Huaiyu Qin",
+      "Chunyu Wei",
+      "Yueguo Chen",
+      "Yunhai Wang"
+    ]
+  },
+  {
+    "relativePath": "面向动态多任务场景的异构多智能体协作策略学习方法_杨龙.pdf",
+    "evidence": [
+      "作者：PDF 第 1 页",
+      "来源：PDF 第 1—3 页"
+    ],
+    "reviewStatus": "PDF 首页核对",
+    "authors": [
+      "杨龙"
+    ],
+    "venue": "上海大学硕士学位论文"
+  }
+]
